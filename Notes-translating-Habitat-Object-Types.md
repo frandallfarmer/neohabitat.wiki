@@ -1,6 +1,6 @@
 #Steps to port a class to Neoclassical Habitat Server
 
-0) Assumes you have a fully functional test environment up and stable and that you have selected a Habitat Object Type from the list to work on.
+0) Assumes you have a fully functional test environment up and stable and that you have [selected a Habitat Object Type from the list to work on.](https://github.com/frandallfarmer/neohabitat/wiki/Habitat-Types-aka-NeoHabitat-Classes)
 
 ## Modify Server Code
 
