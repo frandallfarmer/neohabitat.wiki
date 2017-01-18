@@ -30,14 +30,23 @@ All of the Types/Classes above are suitable for use in regions in outward facing
 
 ## Blocked [Reason]
 `Ghost [Ghost Support]`
+
 `Atm, Coke_machine, Credit_card, Parking_meter, Pawn_machine, Tokens, Vendo_front, Vendo_inside [Token Support]`
+
 `Bag, Box, Chest, Hole, Safe, Shovel [Opaque Container Support]`
+
 `Book, Mailbox, Matchbook, Paper [Text Support]`
+
 `Chair, Table, Countertop, Display_case [Containership Bug]`
+
 `Club [Weapon support]`
+
 `Elevator, Escape_dev, Teleport [Teleportation Support]`
+
 `Fence, River [Collision Detection Support]`
+
 `Flashlight, Floor_lamp, Streetlamp [Light Level Support] `
+
 `Garbage_can [Destroy Object Support]`
 
 ## Unknown Complexity
