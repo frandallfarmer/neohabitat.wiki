@@ -1,4 +1,4 @@
-# List of the current status of every Habitat Object Type/NeoHabitat (Elko) Java Class #
+#List of the current status of every Habitat Object Type/NeoHabitat (Elko) Java Class
 
 ---
 
@@ -8,7 +8,7 @@
 
 Region, Avatar
 
-## Complete ##
+## Complete
 
 Ground, Head, Knick_knack, Rock, Short_sign, Sign, Tree, Wall
 
@@ -16,11 +16,11 @@ Ground, Head, Knick_knack, Rock, Short_sign, Sign, Tree, Wall
 All of the Types/Classes above are suitable for use in outward facing NeoHabitat server deployments
 --- 
 
-## In development ##
+## In development
 
 Key
 
-## Easy Pickings [super] ##
+## Easy Pickings [super]
 
 Amulet, Crystal_ball, Magic_lamp, Magic_staff, Magic_wand [Magical]
 Aquarium, Ball, Bush, Changomatic, Compass, Die
@@ -34,7 +34,7 @@ Spray_can, Stereo, Street, Stun_gun
 Super_trapezoid, Switch, Tape, Teddy_bear
 Towel, Trapezoid, Water, Window, Windup_toy
 
-## Blocked [Reason] ##
+## Blocked [Reason]
 
 Ghost [Ghost Support]
 Atm, Coke_machine, Credit_card, Parking_meter, Pawn_machine, Tokens, Vendo_front, Vendo_inside [Token Support]
@@ -47,7 +47,7 @@ Fence, River [Collision Detection Support]
 Flashlight, Floor_lamp, Streetlamp [Light Level Support] 
 Garbage_can [Destroy Object Support]
 
-## Unknown Complexity ##
+## Unknown Complexity
 
 Bed, Beeper, Boat, Boomerang, Bottle, Bridge, Building, Bureaucrat
 Car, Couch, Dropbox, Hand_of_God, Hat, Instant_object, Jacket
