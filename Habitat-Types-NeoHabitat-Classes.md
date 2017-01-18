@@ -16,6 +16,7 @@ All of the Types/Classes above are suitable for use in regions in outward facing
 
 ## Easy Pickings [super]
 `Amulet, Crystal_ball, Magic_lamp, Magic_staff, Magic_wand [Magical]`
+
 `Aquarium, Ball, Bush, Changomatic, Compass, Die`
 `Door, Drugs, Fake_gun, Fish_food, Flag, Flat`
 `Fortune_machine, Fountain, Frisbee, Game_piece`
