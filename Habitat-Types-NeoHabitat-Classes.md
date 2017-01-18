@@ -7,8 +7,9 @@
 
 ## Complete
 `Ground, Head, Knick_knack, Rock, Short_sign, Sign, Tree, Wall`
+
 --- 
-All of the Types/Classes above are suitable for use in outward facing NeoHabitat server deployments
+All of the Types/Classes above are suitable for use in regions in outward facing NeoHabitat server deployments
 
 ## In development
 `Key`
