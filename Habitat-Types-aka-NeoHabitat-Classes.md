@@ -1,6 +1,6 @@
 #List of the current status of every Habitat Object Type/NeoHabitat (Elko) Java Class
 
-[Notes translating Habitat Object Types](https://github.com/frandallfarmer/neohabitat/wiki/Notes-translating-Habitat-Object-Types)
+[Notes translating Habitat Object Types](Notes-translating-Habitat-Object-Types)
 
 ---
 
