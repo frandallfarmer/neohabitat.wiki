@@ -1,5 +1,7 @@
 # List of the current status of every Habitat Object Type/NeoHabitat (Elko) Java Class #
 
+---
+
 ## Ongoing ## 
 
 **These classes are complex and are being worked on incrementally. They are to be kept operational at all times and no pull request that breaks these will be accepted.**
