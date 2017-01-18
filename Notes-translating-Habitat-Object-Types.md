@@ -1,6 +1,6 @@
 #Porting a Habitat Type to NeoHabitat
 
-0) Assumes you have a fully functional test environment up and stable and that you have [selected a Habitat Object Type from the list to work on.](https://github.com/frandallfarmer/neohabitat/wiki/Habitat-Types-aka-NeoHabitat-Classes)
+0) Assumes you have a fully functional test environment up and stable and that you have [selected a Habitat Object Type from the list to work on.](Habitat-Types-aka-NeoHabitat-Classes)
 
 ## Modify Server Code
 
