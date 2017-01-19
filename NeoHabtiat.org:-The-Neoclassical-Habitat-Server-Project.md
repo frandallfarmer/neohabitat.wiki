@@ -16,8 +16,8 @@
 * ###Platform and Toolchain Documentation
  * [API Root <small> (javadoc)</small>](https://frandallfarmer.github.io/neohabitat/apidocs/index.html) includes all java components.
   * [org.made.neohabitat](https://frandallfarmer.github.io/neohabitat/apidocs/org/made/neohabitat/package-summary.html) interfaces &amp; superclasses for the Neohabitat mod-objects
-  * [org.made.neohabitat.mods](ahttps://frandallfarmer.github.io/neohabitat/pidocs/org/made/neohabitat/mods/package-summary.html) Neohabitat Class-Mods for regions, avatars, and all the rest
- * [bridge/Habitat2ElkoBridge.js<small> (jsdoc)</small>](https://frandallfarmer.github.io/neohabitat/bridge/symbols/_global_.html) c64 client <-> server bridge service: spanning 30 years
+  * [org.made.neohabitat.mods](https://frandallfarmer.github.io/neohabitat/pidocs/org/made/neohabitat/mods/package-summary.html) Neohabitat Class-Mods for regions, avatars, and all the rest
+ * [bridge/Habitat2ElkoBridge.js<small> (jsdoc)</small>](https://frandallfarmer.github.io/neohabitat/bridge/symbols/_global_.html) c64 client <-> server service: spans 30yrs
  * [test/Telko.js<small> (jsdoc)</small>](https://frandallfarmer.github.io/neohabitat/test/symbols/_global_.html)  Telko.js testing tool - Paste JSON w/smart keyword substitution.
 
 * ###Supporting Platform and Tools
