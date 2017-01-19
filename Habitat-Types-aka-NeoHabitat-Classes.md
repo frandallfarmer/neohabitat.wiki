@@ -16,6 +16,11 @@ All of the Types/Classes above are suitable for use in regions in outward facing
 ## In development
 `Key`
 
+## Priority Classes
+`Door, Street, Window, Chair, Trapezoid, Super_trapezoid, Table, Glue, Plaque, Chest, Couch, Floor_lamp, Countertop, Display_case`
+
+Please check the Types/Classes listed below to see whether a priority class is currently blocked.
+
 ## Easy Pickings [super]
 `Amulet, Crystal_ball, Magic_lamp, Magic_staff, Magic_wand [Magical]`
 
