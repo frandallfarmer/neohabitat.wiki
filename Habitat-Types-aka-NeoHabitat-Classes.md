@@ -8,7 +8,7 @@
 `Region, Avatar` **These classes are complex and are being worked on incrementally. They are to be kept operational at all times and no pull request that breaks these will be accepted.**
 
 ## Complete
-`Ground, Head, Knick_knack, Rock, Short_sign, Sign, Tree, Wall`
+`Ground, Head, Knick_knack, Plaque Rock, Short_sign, Sign, Tree, Wall`
 
 --- 
 All of the Types/Classes above are suitable for use in regions in outward facing NeoHabitat server deployments
@@ -17,14 +17,14 @@ All of the Types/Classes above are suitable for use in regions in outward facing
 `Key`
 
 ## Priority Classes (1/20/17: Now tracked as [issues](https://github.com/frandallfarmer/neohabitat/issues))
-`Door, Street, Window, Chair, Trapezoid, Super_trapezoid, Table, Glue, Plaque, Chest, Couch, Floor_lamp, Countertop, Display_case`
+`Door, Street, Window, Chair, Trapezoid, Super_trapezoid, Table, Glue, Chest, Couch, Floor_lamp, Countertop, Display_case`
 
 Please check the Types/Classes listed below to see whether a priority class is currently blocked.
 
 ## Easy Pickings [super]
 `Amulet, Crystal_ball, Magic_lamp, Magic_staff, Magic_wand [Magical]`
 
-`Aquarium, Ball, Bush, Changomatic, Compass, Die`
+`Aquarium, Ball, Book, Bush, Changomatic, Compass, Die`
 `Door, Drugs, Fake_gun, Fish_food, Flag, Flat`
 `Fortune_machine, Fountain, Frisbee, Game_piece`
 `Gemstone, Glue, Grenade, Gun, Hot_Tub, House_cat`
@@ -42,7 +42,7 @@ Please check the Types/Classes listed below to see whether a priority class is c
 
 `Bag, Box, Chest, Hole, Safe, Shovel [Opaque Container Support]`
 
-`Book, Mailbox, Matchbook, Paper [Text Support]`
+`Mailbox, Matchbook, Paper [Text Support]`
 
 `Chair, Table, Countertop, Display_case [Containership Bug]`
 
