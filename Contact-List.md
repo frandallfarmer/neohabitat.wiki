@@ -1,0 +1,19 @@
+#Project Contact List
+
+Who should we contact about this project when we're up and running. It's ok to start with Screen Names and we can work as a group to find contact information (or reach out personally) when the time is right.
+
+| Screename | Game | Real Name | @twitter | FB | email | other | notes |
+|-----------|------|-----------|----------|----|-------|-------|-------|
+| MCSquirrel | Beta | Jon Purkey |  ?     |  ? |   _jon@room321.com_   | [web](https://textfiles.meulie.net/artifacts/Large%20Commercial%20Networks/Quantum%20Link/The%20Squirrel's%20Nest%20-%20Remembering%20Q-Link%20(071904)(Archive)/www2.ari.net/jpurkey/caribe.html) |  _room321.com email invalid_     |
+| Marianne G | CC  |     ?     |    ?     |  ? |   ?   |   ?   |  Contacted through Keith e2: 1/23/17     |
+| Cenbe     | CC   |     ?     |    ?     |  ? |   ?   | [web](https://www.lyonlabs.org/commodore/qlink/) | |
+| CCG ?     | CC   | David Zuckerman | ?  |  ? |   ?   | [web](http://members.calbar.ca.gov/fal/Member/Detail/195625) | |
+| Gary M    | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
+| Becky     | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
+| ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
+| ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
+| ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
+| ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
+| ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
+| ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
+
