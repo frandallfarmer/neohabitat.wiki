@@ -2,6 +2,16 @@
 
 Who should we contact about this project when we're up and running. It's ok to start with Screen Names and we can work as a group to find contact information (or reach out personally) when the time is right.
 
+You can find a directory of former Q-Link members here:
+
+[http://www.sillious.net/QLink/contact.asp](http://www.sillious.net/QLink/contact.asp)
+
+Other notable links:
+
+[https://groups.yahoo.com/neo/groups/qlinkreunion/info](https://groups.yahoo.com/neo/groups/qlinkreunion/info)
+
+[https://groups.yahoo.com/neo/groups/qlink_orphans/info](https://groups.yahoo.com/neo/groups/qlink_orphans/info)
+
 | Screename | Game | Real Name | @twitter | FB | email | other | notes |
 |-----------|------|-----------|----------|----|-------|-------|-------|
 | MCSquirrel | Beta | Jon Purkey |  ?     |  ? |   _jon@room321.com_   | [web](https://textfiles.meulie.net/artifacts/Large%20Commercial%20Networks/Quantum%20Link/The%20Squirrel's%20Nest%20-%20Remembering%20Q-Link%20(071904)(Archive)/www2.ari.net/jpurkey/caribe.html) |  _room321.com email invalid_     |
