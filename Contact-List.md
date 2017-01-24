@@ -20,7 +20,7 @@ Other notable links:
 | CCG ?     | CC   | David Zuckerman | ?  |  ? |   ?   | [web](http://members.calbar.ca.gov/fal/Member/Detail/195625) | |
 | Gary M    | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | Becky     | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
-| ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
+| JohnD39   |  ?   | Jon Deltuvia |    ?  |  ? | qlink-update@john-deltuvia.net | johnd39@john-deltuvia.net | Runs website with contact detais |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
