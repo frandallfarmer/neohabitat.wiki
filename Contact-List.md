@@ -16,7 +16,7 @@ Other notable links:
 |-----------|------|-----------|----------|----|-------|-------|-------|
 | MCSquirrel | Beta | Jon Purkey |  ?     |  ? |   _jon@room321.com_   | [web](https://textfiles.meulie.net/artifacts/Large%20Commercial%20Networks/Quantum%20Link/The%20Squirrel's%20Nest%20-%20Remembering%20Q-Link%20(071904)(Archive)/www2.ari.net/jpurkey/caribe.html) |  _room321.com email invalid_     |
 | Marianne G | CC  |     ?     |    ?     |  ? |   ?   |   ?   |  Contacted through Keith e2: 1/23/17     |
-| Cenbe     | CC   | cenbe@kolabnow.com |    ?     |  ? |   IRC:Cenbe#c64friends@Freenode  | [web](https://www.lyonlabs.org/commodore/qlink/) | |
+| Cenbe     | CC   | Glenn Holmer | ?     |  ? | cenbe@kolabnow.com |  ? |   IRC:Cenbe#c64friends@Freenode  | [web](https://www.lyonlabs.org/commodore/qlink/) | |
 | CCG ?     | CC   | David Zuckerman | ?  |  ? |   ?   | [web](http://members.calbar.ca.gov/fal/Member/Detail/195625) | |
 | Gary M    | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | Becky     | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
