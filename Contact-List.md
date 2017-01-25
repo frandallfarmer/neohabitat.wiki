@@ -27,3 +27,7 @@ Other notable links:
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 
+## Active Lucasfilm's Habitat Beta Testers:
+
+AGGIE, AndrewG2, Ariana1, Becky, Bonnie, CLB, Caterwaul, Celebrindl, Chameleon, Chip, Chip, Chris NH, Cimaron, Cornelius, DeanD, Del March, Doug Ba, DragonFyre, Dragonfish, EileenC, EileenC, Elven Mist, Eric, Fleximan, GRANNY1, Gary  M, GoldenWolf, Greg P, HaagenDasz, ICwhatUmin, IggY VoiD, JoeyT1, John Apple, John L, Kelly Daze, Ks Lass, Lady Beau, Laser Gyro, LynnS6, Mysterio, OSGOOD, Og1, Onyx, Paul H, QWOP, QZOOKEEPER, RAOULTFOOL, RJScott, RJScott, Rhapsody, SPBLives, SaltheartQ, SandraS, Sky Dragon, SkyLine, Soundman, Steffie, StephenT3, Swingseat, THE WALL, TempB, WOWW, WoodDragn, YvonneC, beren, frodob, ribbit, rjscott
+
