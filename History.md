@@ -1,5 +1,3 @@
-#History
-
 Information and links on general Q-Link / Habitat / Club Caribe history
 
 #Links
