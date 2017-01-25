@@ -23,8 +23,8 @@ Other notable links:
 | JohnD39   |  ?   | Jon Deltuvia |    ?  |  ? | qlink-update@john-deltuvia.net | johnd39@john-deltuvia.net | Runs website with contact detais |
 | Celebrindl | Beta | Scott D. Gries |  ? |  ? |   ?   |   ?   |       |
 | Caterwaul | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
-| Osgood    | Beta   |     ?     |    ?     |  ? |   ?   |   ?   | Rant Publisher |
-| ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
+| Osgood    | Beta |     ?     |    ?     |  ? |   ?   |   ?   | Rant Publisher |
+| Cornelius | Beta |     ?     |    ?     |  ? |   ?   |   ?   | Qlink Staff |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 
 ## Active Lucasfilm's Habitat Beta Testers:
