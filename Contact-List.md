@@ -26,7 +26,7 @@ Other notable links:
 | Osgood    | Beta |     ?     |    ?     |  ? |   ?   |   ?   | Rant Publisher |
 | Cornelius | Beta |     ?     |    ?     |  ? |   ?   |   ?   | Qlink Staff |
 | Greg P    | Beta | Ft. Gregory Pumroy | ? |  ? |  ?  |   ?   | Priest: OotHW |
-| ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
+| CLB       | Beta |     ?     |    ?     |  ? | putertechn@cox.net |   ?   |       |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 
