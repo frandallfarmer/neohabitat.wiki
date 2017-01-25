@@ -27,7 +27,7 @@ Other notable links:
 | Cornelius | Beta |     ?     |    ?     |  ? |   ?   |   ?   | Qlink Staff |
 | Greg P    | Beta | Ft. Gregory Pumroy | ? |  ? |  ?  |   ?   | Priest: OotHW |
 | CLB       | Beta |     ?     |    ?     |  ? | putertechn@cox.net |   ?   | Q Guide |
-| Dead D / CCG Kumi |  ?   |     ?     |    ?     |  ? | ddebolt@uwf.edu |   ?   |       |
+| DeanD / CCG Kumi |  ?   |     ?     |    ?     |  ? | ddebolt@uwf.edu |   ?   |       |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 
 ## Active Lucasfilm's Habitat Beta Testers:
