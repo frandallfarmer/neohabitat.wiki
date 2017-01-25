@@ -21,7 +21,7 @@ Other notable links:
 | Gary M    | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | Becky     | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | JohnD39   |  ?   | Jon Deltuvia |    ?  |  ? | qlink-update@john-deltuvia.net | johnd39@john-deltuvia.net | Runs website with contact detais |
-| ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
+| Celebrindl |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
