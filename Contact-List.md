@@ -25,6 +25,9 @@ Other notable links:
 | Caterwaul | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | Osgood    | Beta |     ?     |    ?     |  ? |   ?   |   ?   | Rant Publisher |
 | Cornelius | Beta |     ?     |    ?     |  ? |   ?   |   ?   | Qlink Staff |
+| Greg P    | Beta | Ft. Gregory Pumroy | ? |  ? |  ?  |   ?   | Priest: OotHW |
+| ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
+| ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 
 ## Active Lucasfilm's Habitat Beta Testers:
