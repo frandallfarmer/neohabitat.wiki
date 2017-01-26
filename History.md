@@ -1,7 +1,9 @@
 #Information and links on general Q-Link / Habitat / Club Caribe history
 
 ## 1988 Lucasfilm/Fujitsu Tech Transfer Documentation
-[Habitat Tech Transfer (pdf)](https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Habitat_Tech_Transfer_FULL.pdf)
+[Habitat Tech Transfer (pdf)]
+
+(https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Habitat_Tech_Transfer_FULL.pdf)
 <a href="https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/The_Contents_Vector_(Corrected).png"><img src="https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/The_Contents_Vector_(Corrected).png" alt="The Contents Vector" width=150px/></a>
 <a href="https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Habitat-C64_Color_Map.png"><img src="https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Habitat-C64_Color_Map.png" alt="Habitat/C64 Color Map" width=150px/></a>
 <a href="https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Habitat_Region_Design_Worksheet.png"><img src="https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Habitat_Region_Design_Worksheet.png" alt="Habitat Region Design Worksheet" width=150px/></a>
