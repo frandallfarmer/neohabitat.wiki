@@ -8,7 +8,7 @@
 `Region, Avatar` **These classes are complex and are being worked on incrementally. They are to be kept operational at all times and no pull request that breaks these will be accepted.**
 
 ## Complete
-`Ground, Head, Knick_knack, Plaque Rock, Short_sign, Sign, Tree, Wall`
+`Ground, Head, Knick_knack, Plaque, Rock, Short_sign, Sign, Tree, Wall, Door
 
 --- 
 All of the Types/Classes above are suitable for use in regions in outward facing NeoHabitat server deployments
@@ -24,8 +24,8 @@ Please check the Types/Classes listed below to see whether a priority class is c
 ## Easy Pickings [super]
 `Amulet, Crystal_ball, Magic_lamp, Magic_staff, Magic_wand [Magical]`
 
-`Aquarium, Ball, Book, Bush, Changomatic, Compass, Die`
-`Door, Drugs, Fake_gun, Fish_food, Flag, Flat`
+`Aquarium, Ball, Book, Building, Bush, Changomatic, Compass, Die`
+`Drugs, Fake_gun, Fish_food, Flag, Flat`
 `Fortune_machine, Fountain, Frisbee, Game_piece`
 `Gemstone, Glue, Grenade, Gun, Hot_Tub, House_cat`
 `Knife, Picture, Plant, Plaque, Pond, Ring,`
@@ -57,7 +57,7 @@ Please check the Types/Classes listed below to see whether a priority class is c
 `Garbage_can [Destroy Object Support]`
 
 ## Unknown Complexity
-`Bed, Beeper, Boat, Boomerang, Bottle, Bridge, Building, Bureaucrat`
+`Bed, Beeper, Boat, Boomerang, Bottle, Bridge, Bureaucrat`
 `Car, Couch, Dropbox, Hand_of_God, Hat, Instant_object, Jacket`
 `Jukebox, Microphone, Motorcycle, Movie_camera, Pencil`
 `Radio, Skateboard, Skirt, Telephone, Test, Ticket`
