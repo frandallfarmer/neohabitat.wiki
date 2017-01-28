@@ -8,7 +8,7 @@
 `Region, Avatar` **These classes are complex and are being worked on incrementally. They are to be kept operational at all times and no pull request that breaks these will be accepted.**
 
 ## Complete
-`Building, Door, Ground, Head, Knick_knack, Plaque, Rock, Short_sign, Sign, Tree, Wall
+`Building, Door, Ground, Head, Knick_knack, Plaque, Rock, Short_sign, Sign, Tree, Wall`
 
 --- 
 All of the Types/Classes above are suitable for use in regions in outward facing NeoHabitat server deployments
