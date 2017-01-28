@@ -8,7 +8,7 @@
 `Region, Avatar` **These classes are complex and are being worked on incrementally. They are to be kept operational at all times and no pull request that breaks these will be accepted.**
 
 ## Complete
-`Ground, Head, Knick_knack, Plaque, Rock, Short_sign, Sign, Tree, Wall, Door
+`Building, Door, Ground, Head, Knick_knack, Plaque, Rock, Short_sign, Sign, Tree, Wall
 
 --- 
 All of the Types/Classes above are suitable for use in regions in outward facing NeoHabitat server deployments
@@ -24,7 +24,7 @@ Please check the Types/Classes listed below to see whether a priority class is c
 ## Easy Pickings [super]
 `Amulet, Crystal_ball, Magic_lamp, Magic_staff, Magic_wand [Magical]`
 
-`Aquarium, Ball, Book, Building, Bush, Changomatic, Compass, Die`
+`Aquarium, Ball, Book, Bush, Changomatic, Compass, Die`
 `Drugs, Fake_gun, Fish_food, Flag, Flat`
 `Fortune_machine, Fountain, Frisbee, Game_piece`
 `Gemstone, Glue, Grenade, Gun, Hot_Tub, House_cat`
