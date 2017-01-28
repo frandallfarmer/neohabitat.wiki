@@ -17,7 +17,7 @@ All of the Types/Classes above are suitable for use in regions in outward facing
 `Key`
 
 ## Priority Classes (1/20/17: Now tracked as [issues](https://github.com/frandallfarmer/neohabitat/issues))
-`Street, Window, Chair, Trapezoid, Super_trapezoid, Table, Glue, Chest, Couch, Floor_lamp, Countertop, Display_case`
+`Window, Chair, Trapezoid, Super_trapezoid, Table, Glue, Chest, Couch, Floor_lamp, Countertop, Display_case`
 
 Please check the Types/Classes listed below to see whether a priority class is currently blocked.
 
