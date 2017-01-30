@@ -29,11 +29,11 @@ Please check the Types/Classes listed below to see whether a priority class is c
 `Fortune_machine, Fountain, Frisbee, Game_piece`
 `Gemstone, Glue, Grenade, Gun, Hot_Tub`
 `Knife, Picture, Plant, Ring,`
-`Road_pizza, Rubber_ducky, Security_dev`
-`Sensor, Sex_changer, Shoes, Sidewalk`
-`Spray_can, Stereo, Stun_gun`
-`Super_trapezoid, Switch, Tape, Teddy_bear`
-`Towel, Trapezoid, Water, Windup_toy`
+`Road_pizza, Rubber_ducky, Sensor`
+`Sex_changer, Shoes, Sidewalk`
+`Spray_can, Stun_gun, Super_trapezoid`
+`Switch, Teddy_bear, Towel`
+`Trapezoid, Water, Windup_toy`
 
 ## Blocked [Reason]
 `Ghost [Ghost Support]`
@@ -50,21 +50,17 @@ Please check the Types/Classes listed below to see whether a priority class is c
 
 `Elevator, Escape_dev, Teleport [Teleportation Support]`
 
-`River [Collision Detection Support?]`
-
 `Flashlight, Floor_lamp, Streetlamp [Light Level Support] `
 
 `Garbage_can [Destroy Object Support]`
 
 ## Unknown Complexity
-`Bed, Beeper, Boat, Boomerang, Bottle, Bridge, Bureaucrat`
-`Car, Couch, Dropbox, Hand_of_God, Hat, Instant_object, Jacket`
-`Jukebox, Microphone, Motorcycle, Movie_camera, Pencil`
+`Bed, Beeper, Boat, Bottle, Bridge, Bureaucrat`
+`Car, Couch, Dropbox, Hand_of_God, Jacket`
+`Microphone, Motorcycle, Movie_camera, Pencil`
 `Radio, Skateboard, Skirt, Telephone, Test, Ticket`
 `Truck, Walkie_talkie `
 
-
-
-
-
-
+## Potentially unfinished/broken
+`Boomerang, Hat, Instant_object, Security Device, Stereo`
+`Tape, Jukebox, River, Roof`
