@@ -8,16 +8,16 @@
 `Region, Avatar` **These classes are complex and are being worked on incrementally. They are to be kept operational at all times and no pull request that breaks these will be accepted.**
 
 ## Complete
-`Building, Bush, Door, Fence, Ground, Head, Knick_knack, Plaque, Rock, Short_sign, Sign, Street, Tree, Wall`
+`Building, Bush, Door, Fence, Ground, Head, House_cat, Knick_knack, Plaque, Pond, Roof, Short_sign, Sign, Sky, Street, Tree, Wall, Window`
 
 --- 
 All of the Types/Classes above are suitable for use in regions in outward facing NeoHabitat server deployments
 
 ## In development
-`Key`
+`Key, Couch, Chair, Floor_Lamp, Flashlight, Rock`
 
 ## Priority Classes (1/20/17: Now tracked as [issues](https://github.com/frandallfarmer/neohabitat/issues))
-`Window, Chair, Trapezoid, Super_trapezoid, Table, Glue, Chest, Couch, Floor_lamp, Countertop, Display_case`
+`Trapezoid, Super_trapezoid, Table, Glue, Countertop, Display_case`
 
 Please check the Types/Classes listed below to see whether a priority class is currently blocked.
 
@@ -27,13 +27,13 @@ Please check the Types/Classes listed below to see whether a priority class is c
 `Aquarium, Ball, Book, Changomatic, Compass, Die`
 `Drugs, Fake_gun, Fish_food, Flag, Flat`
 `Fortune_machine, Fountain, Frisbee, Game_piece`
-`Gemstone, Glue, Grenade, Gun, Hot_Tub, House_cat`
-`Knife, Picture, Plant, Plaque, Pond, Ring,`
-`Road_pizza, Roof, Rubber_ducky, Security_dev`
-`Sensor, Sex_changer, Shoes, Sidewalk, Sky`
+`Gemstone, Glue, Grenade, Gun, Hot_Tub`
+`Knife, Picture, Plant, Ring,`
+`Road_pizza, Rubber_ducky, Security_dev`
+`Sensor, Sex_changer, Shoes, Sidewalk`
 `Spray_can, Stereo, Stun_gun`
 `Super_trapezoid, Switch, Tape, Teddy_bear`
-`Towel, Trapezoid, Water, Window, Windup_toy`
+`Towel, Trapezoid, Water, Windup_toy`
 
 ## Blocked [Reason]
 `Ghost [Ghost Support]`
