@@ -1,1 +1,9 @@
-Welcome to the neohabitat wiki!
+#Neoclassical Habitat Server Project Wiki
+
+* If you want to try it out: See the detailed instructions in the [README.md](https://github.com/frandallfarmer/neohabitat/blob/master/README.md)
+* [Developers Documentation](https://github.com/frandallfarmer/neohabitat/wiki/Developers-Documentation)
+* What needs done? See [Issues](https://github.com/frandallfarmer/neohabitat/issues) for priority items, and the [class list](https://github.com/frandallfarmer/neohabitat/wiki/Habitat-Types-aka-NeoHabitat-Classes) for some additional options.
+* See the [Contact List](https://github.com/frandallfarmer/neohabitat/wiki/Contact-List) for a list (or to add to the list) of people we should contact about this project 
+* We couldn't do it without our wonderful [contributors](https://github.com/frandallfarmer/neohabitat/wiki/Contributors-List).
+* Join us! [Neoclassical Habitat Slack](https://neohabitat.slack.com)
+
