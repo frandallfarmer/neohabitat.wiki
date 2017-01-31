@@ -20,7 +20,7 @@ The pattern/color information uses 5 bits of the `orientation` property byte, as
 <a href="https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Habitat_Standard_Patterns.png"><img src="https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Habitat_Standard_Patterns.png" alt="Habitat Standard Patterns" width=300px/></a>
 
 ##Avatar Patterns
-Avatar cels may only be patterned. There are three color zones: arms, legs, and body.
+Avatar cels may only be patterned. NO COLORS. There are three pattern zones: arms, legs, and body.
 The `"customize": [0,1]"` field contains the pattern nibbles for these zones.
 
     customize[0] = bodyPatternNumber * 16 + legPatternNumber
