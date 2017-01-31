@@ -29,6 +29,7 @@ Other notable links:
 | CLB       | Beta |     ?     |    ?     |  ? | putertechn@cox.net |   ?   | Q Guide |
 | DeanD / CCG Kumi |  ?   |     ?     |    ?     |  ? | ddebolt@uwf.edu |   ?   |       |
 | ~~RJScott~~ |  Beta   |     ?     |    ?     |  ? |   ?   |   ?   | Deceased |
+| ?         | Dev | Bill Pytlovnay |  ?     |  ? |  ? |   ?   |   ?   | |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 
 ## Active Lucasfilm's Habitat Beta Testers:
