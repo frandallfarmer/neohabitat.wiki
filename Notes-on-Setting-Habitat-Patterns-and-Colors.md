@@ -15,7 +15,7 @@ The pattern/color information uses 5 bits of the `orientation` property byte, as
     COLOR_FLAG                 = 0b10000000;
 
 * For a pattern:  `patternNumber * 8`
-* For a color:    `colorNumber   * 8 + 128`   NOTE: Rendering with C64 color can BLEED. Do not use on portable objects.
+* For a color:    `colorNumber   * 8 + 128`   NOTE: Rendering with C64 color can BLEED. Do not use on portable objects, heads, or avatars.
 
 <a href="https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Habitat_Standard_Patterns.png"><img src="https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Habitat_Standard_Patterns.png" alt="Habitat Standard Patterns" width=300px/></a>
 
