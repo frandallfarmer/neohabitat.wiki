@@ -21,6 +21,7 @@
  * [bridge/Habitat2ElkoBridge.js<small> (jsdoc)</small>](https://frandallfarmer.github.io/neohabitat/bridge/symbols/_global_.html) c64 client <-> server service: spans 30yrs
  * [test/Telko.js<small> (jsdoc)</small>](https://frandallfarmer.github.io/neohabitat/test/symbols/_global_.html)  Telko.js testing tool - Paste JSON w/smart keyword substitution.
  * [beta.list](https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/beta.list) [new.list](https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/new.list), the resource lists of all the classes and the offsets to their resources. aka the `style` list. See [Object_data](https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Object_data) should help with `gr_state` data per iamge, check and habitat source archive for more. We are uncertain which of [beta|new].list is accurate for the available database.
+ * [How to set Patterns/Colors](https://github.com/frandallfarmer/neohabitat/wiki/Notes-on-Setting-Habitat-Patterns-and-Colors)
 
 * ###Supporting Platform and Tools
  * [Q-Link Reloaded, NeoHabitat fork](https://github.com/frandallfarmer/qlink) handles legacy xmit protocol and QLink front door/registration
