@@ -4,5 +4,6 @@
 | Chip Morningstar | Chip | Original Grand Poobah of Habitat. Elko Lord and Master |
 | Alex Handy | VonGuard | Instigator. Museum of Art and Digital Entertainment |
 | Stuart Cass | Stu | Virtual World Archaeologist. Tinkerer of things |
+| Keith Elkin | Keith | Virtual World Archivist. Habitat Addict. IT Geek. |
 
 ADD YOURSELF!
