@@ -6,5 +6,6 @@
 | Stuart Cass | Stu | Virtual World Archaeologist. Tinkerer of things |
 | Keith Elkin | Keith | Virtual World Archivist. Habitat Addict. IT Geek. |
 | Steve Salevan | Steve | Developer, SRE, not Phil Collins |
+| David McIntyre | Plugh | QA, ops, rememberer of things |
 
 ADD YOURSELF!
