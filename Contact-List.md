@@ -30,6 +30,9 @@ Other notable links:
 | DeanD / CCG Kumi |  ?   |     ?     |    ?     |  ? | ddebolt@uwf.edu |   ?   |       |
 | ~~RJScott~~ |  Beta   |     ?     |    ?     |  ? |   ?   |   ?   | Deceased |
 | ?         | Dev | Bill Pytlovnay |  ?     |  ? |  ? |   ?   |   ?   | |
+| JWFriendly| WA | John ?  |    ?     |  ? |   ?   |   ?   |       | 
+| WertPGumby |  WA   |     ?     |    ?     |  ? |   ?   |   ?   |       |
+| BillTheGalacticHero | WA |     ?     |    ?     |  ? |   ?   |   ?   | App Hacker  |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 
 ## Active Lucasfilm's Habitat Beta Testers:
