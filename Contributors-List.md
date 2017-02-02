@@ -5,5 +5,6 @@
 | Alex Handy | VonGuard | Instigator. Museum of Art and Digital Entertainment |
 | Stuart Cass | Stu | Virtual World Archaeologist. Tinkerer of things |
 | Keith Elkin | Keith | Virtual World Archivist. Habitat Addict. IT Geek. |
+| Steve Salevan | Steve | Developer, SRE, not Phil Collins |
 
 ADD YOURSELF!
