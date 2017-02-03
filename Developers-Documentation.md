@@ -3,11 +3,14 @@
 #API Documents for NeoHabitat
 
 * ###Get, Run and Develop NeoHabitat
- * [Play Habitat](https://github.com/frandallfarmer/neohabitat/blob/master/docs/getting_started.md)(TBD) For now, you need to run your own server.
- * [Habitat Manual](https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Habitat_Manual_1988.pdf)/ [Club Caribe Guidebook](https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Club_Caribe_Guidebook.pdf) How to control your avatar. 
- * [Dev Installation Instructions](https://github.com/frandallfarmer/neohabitat/blob/master/docs/getting_started.md) - current supports: Docker, Vagrant and Eclipse
- * [frandallfarmer/neohabitat](https://github.com/frandallfarmer/neohabitat) Project repository: Fork This! 
- * [NeoHabitat Slack](http://slack.neohabitat.org) We make up the documentation gap. Join This!
+  * Play <i>Neo</i>Habitat: [Getting Started](https://github.com/frandallfarmer/neohabitat/blob/master/docs/getting_started.md)
+    * UI [Quick Reference](https://github.com/frandallfarmer/neohabitat/wiki/Habitat-Quick-Reference)
+    * [Habitat Manual](https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Habitat_Manual_1988.pdf)
+    * [Club Caribe Guidebook](https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Club_Caribe_Guidebook.pdf) 
+  * Most contributors are expected to fork the repo, build, and run your own server...
+    * [frandallfarmer/neohabitat](https://github.com/frandallfarmer/neohabitat) Project repository: Fork This! 
+    * [Developer Installation/Build Instructions](https://github.com/frandallfarmer/neohabitat/blob/master/docs/getting_started.md) - current supports: Docker, Vagrant and Eclipse
+    * Join the [NeoHabitat Slack](http://slack.neohabitat.org) We make up the documentation gap.
 
 * ###The Work
  * [Issues](https://github.com/frandallfarmer/neohabitat/issues)
