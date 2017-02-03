@@ -10,11 +10,11 @@ To test a region that you have created, we recommend the use of Telko to test th
 Perform the following commands inside your neohabitat VM:
 
 * Use `node Telko.js --context=context-library` when you start the bridge it will put any c64 users into that region.
-* Bring the server and bridge up with your changes
+* Bring the server and bridge up with your changes.
 * `cd /test`  
 * `node Telko.js --context=context-library`
-* type `<chip` to login the chip bot 
+* type `<chip` to login the chip bot.
 * Look at the log by hand to see if all your objects were sent or not. If not, look closely at the bridge and server logs for clues.
 * If everything is fine, keep the bot connected, and bring up the c64 client.
 * If you aren't just translating a region with existing classes in, you'll be testing the behavior and your bridge translation once you're inworld.
-* If you have problems (black screen, no avatars, broken graphics) something is wrong - check your db entries and the logs
+* If you have problems (black screen, no avatars, broken graphics) something is wrong - check your db entries and the logs.
