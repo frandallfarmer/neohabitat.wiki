@@ -22,7 +22,7 @@ While pressing the **Fire** button:
 | F2               | Toggle Region Change Music | Toggles the region changing music on and off.|                                     |
 | F3               | Who’s Here?                | Displays the list of the last few avatars that logged into Habitat. |
 | F6               | Cycle Flesh Tones          | Cycles flesh tone colors of avatars      |
-| F7               | Help                       | Displays the help text of the object you are pointing at.\<br\>Displays the identity of the avatar you are pointing at.\<br\>Displays the key number of the key you are pointing at. |
+| F7               | Help                       | Displays the help text of the object you are pointing at.<br>Displays the identity of the avatar you are pointing at.<br>Displays the key number of the key you are pointing at. |
 
 CTRL-Keys
 =========
