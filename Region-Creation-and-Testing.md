@@ -1,0 +1,20 @@
+#Region Creation and Testing
+Notes on the creation of new regions, the translation of original Habitat regions and testing of said regions.
+
+#Region Creation
+Coming soon
+
+#Region Testing
+To test a region that you have created, we recommend the use of Telko to test the region with bots without logging in to speed up the process.
+
+Perform the following commands:
+
+* Use `node Telko.js --context=context-library` when you start the bridge it will put any c64 users into that region.
+* Bring the server and bridge up with your changes (edited)
+* cd /test  
+* `node Telko.js --context=context-library`
+* type `<chip` to login the chip bot 
+* Look at the log by hand to see if all your objects were sent or not. If not, look closely at the bridge and server logs for clues.
+* If everything is fine, keep the bot connected, and bring up the c64 client.
+* If you aren't just translating a region with existing classes in, you'll be testing the behavior and your bridge translation once you're inworld.
+* If you have problems (black screen, no avatars, broken graphics) something is wrong - check your db entries and the logs
