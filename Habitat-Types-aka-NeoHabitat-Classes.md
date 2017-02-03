@@ -31,9 +31,9 @@ Please check the Types/Classes listed below to see whether a priority class is c
 `Knife, Picture, Plant, Ring,`
 `Road_pizza, Rubber_ducky, Sensor`
 `Sex_changer, Shoes, Sidewalk`
-`Spray_can, Stun_gun, Super_trapezoid`
+`Spray_can, Stun_gun, Switch`
 `Switch, Teddy_bear, Towel`
-`Trapezoid, Water, Windup_toy`
+`Water, Windup_toy`
 
 ## Blocked [Reason]
 `Ghost [Ghost Support]`
