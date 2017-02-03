@@ -7,7 +7,7 @@
  * [Habitat Manual](https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Habitat_Manual_1988.pdf)/ [Club Caribe Guidebook](https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Club_Caribe_Guidebook.pdf) How to control your avatar. 
  * [Dev Installation Instructions](https://github.com/frandallfarmer/neohabitat/blob/master/docs/getting_started.md) - current supports: Docker, Vagrant and Eclipse
  * [frandallfarmer/neohabitat](https://github.com/frandallfarmer/neohabitat) Project repository: Fork This! 
- * [NeoHabitat Slack](http://neohabitat.slack.com) We make up the documentation gap. Join This!
+ * [NeoHabitat Slack](http://slack.neohabitat.org) We make up the documentation gap. Join This!
 
 * ###The Work
  * [Issues](https://github.com/frandallfarmer/neohabitat/issues)
