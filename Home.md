@@ -6,4 +6,5 @@
 * See the [Contact List](https://github.com/frandallfarmer/neohabitat/wiki/Contact-List) for a list (or to add to the list) of people we should contact about this project 
 * We couldn't do it without our wonderful [contributors](https://github.com/frandallfarmer/neohabitat/wiki/Contributors-List).
 * Join us! [Neoclassical Habitat Slack](https://neohabitat.slack.com)
+* Need a hand getting to grips with Habitat? Check out our [Habitat-Quick-Reference] guide!
 
