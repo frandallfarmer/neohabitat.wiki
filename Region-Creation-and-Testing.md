@@ -10,7 +10,7 @@ To test a region that you have created, we recommend the use of Telko to test th
 Perform the following commands inside your neohabitat VM:
 
 * Use `node Telko.js --context=context-library` when you start the bridge it will put any c64 users into that region.
-* Bring the server and bridge up with your changes (edited)
+* Bring the server and bridge up with your changes
 * cd /test  
 * `node Telko.js --context=context-library`
 * type `<chip` to login the chip bot 
