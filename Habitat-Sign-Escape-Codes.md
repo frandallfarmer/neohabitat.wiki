@@ -10,31 +10,31 @@ These are the character escape codes that you may use in an ASCII byte array to 
 | \r | carriage return | 13 | x0d |
 | \f | form feed | 12 | x0c  |
 | \e | escape | 27 | x1b  |
-| \\\ | backslash | 109 | 0x4D |
+| \\\ | backslash | 109 | x4D |
 | \' | apostrophe | 39 | x27 |
 | \" | quote | 34 | x22 |
 | \ | (backslash-space) half space | 128 | x80 |
-| \\# | double space | 143 | 0x8f |
+| \\# | double space | 143 | x8f |
 | \\+ | increment text width | 129 | x81 |
-| \\- | decrement text width | 130 | 0x82 | 
-| \\( | increment text height | 131 | 0x83 | 
-| \\) | decrement text height | 132 | 0x84 |
-| \h | half size characters | 133 | 0x85 |
-| \R | sign carriage return | 134 | 0x86
-| \d | move half character space down | 139 | 0x8b |
-| \i | shift to inverse video | 140 | 0x8c | 
-| \\> | cursor right | 135 | 0x87 |
-| \\< | cursor left | 136 | 0x88 | 
-| \\^ | cursor up | 137 | 0x89 |
-| \v | cursor down | 138 | 0x8a |
-| \c | CONTROL-c (where c is any character) | 1-26 | 0x01-0x1a |
+| \\- | decrement text width | 130 | x82 | 
+| \\( | increment text height | 131 | x83 | 
+| \\) | decrement text height | 132 | x84 |
+| \h | half size characters | 133 | x85 |
+| \R | sign carriage return | 134 | x86
+| \d | move half character space down | 139 | x8b |
+| \i | shift to inverse video | 140 | x8c | 
+| \\> | cursor right | 135 | x87 |
+| \\< | cursor left | 136 | x88 | 
+| \\^ | cursor up | 137 | x89 |
+| \v | cursor down | 138 | x8a |
+| \c | CONTROL-c (where c is any character) | 1-26 | x01-x1a |
 | \ddd | arbitrary byte (where ddd is one, two or three octal digits) | ddd<sub>10</sub> | ddd<sub>16</sub> |
 | \xhh| arbitrary byte (where hh is one or two hexadecimal digits) | hh<sub>10</sub> | hh |
 
 As an example, lets say your original text is represented as this in your griddle file where you'll encounter these escape characters:
 
 * GRI text: `"\hOrder\h of the \hHoly\h \hWalnut           "`
-* is the same as: `"\0x85Order\0x85 of the \0x85Holy\0x85 \0x85Walnut           "`
+* is the same as: `"\x85Order\x85 of the \x85Holy\x85 \x85Walnut           "`
 
 Strings are messy in JSON and Java, so we've got a special attribute name for these bytes on signs: `"ascii":[bytes]`, so the same sign text is stored in the database as:
 
