@@ -1,15 +1,15 @@
-#Habitat Sign Escape Codes
+#Habitat Sign Escape and Graphical Character Codes
 
 These are the character escape codes that you may use in an ASCII byte array to represent non-printing characters and Habitat sign formatting symbols:
 
 | Character | Description | ASCII code | hex |
 |-----------|-------------|------------|-----|
 | \n | newline | 10 | x0a |
-| \t | horizontal tab | 9 | x09 |
-| \b | backspace | 8 | x08 |
+| \t | horizontal tab | ? | ? |
+| \b | backspace | ? | ? |
 | \r | carriage return | 13 | x0d |
-| \f | form feed | 12 | x0c  |
-| \e | escape | 27 | x1b  |
+| \f | form feed | ? | ? |
+| \e | escape | ? | ?  |
 | \\\ | backslash | 109 | x4D |
 | \' | apostrophe | 39 | x27 |
 | \" | quote | 34 | x22 |
@@ -43,3 +43,35 @@ Strings are messy in JSON and Java, so we've got a special attribute name for th
   * No need to decode them using this table.
 
 [ASCII to Hex](http://www.asciitohex.com/) - A useful website for converting your plaintext into ASCII (decimal)
+
+| . | desc | d | h | o |
+|---|------|---|---|---|
+|  | Diag_DR | 9  | /x09 | /11 | 
+|  | Diag_DL | 31 | /x1f | /37 | 
+|  | Diag_UL | 11 | /x0b | /13 | 
+|  | Diag_UR | 12 | /x0c | /14 | 
+|  | Box_DR  | 13 | /x0d | /15 | 
+|  | Box_DL  | 14 | /x0e | /16 | 
+|  | Box_UL  | 15 | /x0f | /17 | 
+|  | Box_UR  | 16 | /x10 | /20 | 
+|  | Circ_DR | 17 | /x11 | /21 | 
+|  | Circ_DL | 18 | /x12 | /22 | 
+|  | Circ_UL | 19 | /x13 | /23 | 
+|  | Circ_UR | 20 | /x14 | /24 | 
+|  | Box_CR  | 21 | /x15 | /25 | 
+|  | Box_CL  | 22 | /x16 | /26 | 
+|  | Box_CU  | 23 | /x17 | /27 | 
+|  | Box_CD  | 24 | /x18 | /30 | 
+|  | Box_C   | 25 | /x19 | /31 | 
+|  | Line_UD | 26 | /x20 | /32 | 
+|  | Line_LR | 27 | /x21 | /33 | 
+|  | Ball    | 28 | /x22 | /34 | 
+|  | Ball_filled | 29 | /x23 | /35  | 
+|  | Ball_alternate | 30 | /x24 | /36 | 
+|  | Black_char | 96 | /x60 | /140  | 
+|  | Squiggle | 123 | /x7a  | /173  | 
+|  | Arrow_U | 124 | /x7c | /174 | 
+|  | Arrow_D | 125 | /x7d | /175 | 
+|  | Arrow_L | 126 | /x7e | /176 | 
+|  | Arrow_R | 127 | /x7f | /177 | 
+
