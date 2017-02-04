@@ -71,3 +71,5 @@ Or in an actual ASCII byte array it'll look like so:
 			117,
 			116
 			]`
+
+[http://www.asciitohex.com/](ASCII to Hex) - A useful website for converting your plaintext into ASCII (decimal)
