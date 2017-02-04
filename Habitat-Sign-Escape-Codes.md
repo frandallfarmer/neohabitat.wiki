@@ -1,6 +1,6 @@
 #Habitat Sign Escape Codes
 
-These are the character escape codes that you may use in an ascii byte array to represent non-printing characters and Habitat sign formatting symbols:
+These are the character escape codes that you may use in an ASCII byte array to represent non-printing characters and Habitat sign formatting symbols:
 
 | Character | Description | ASCII code (decimal) |
 |-----------|-------------|----------------------|
