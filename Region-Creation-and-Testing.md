@@ -15,6 +15,7 @@ Perform the following commands inside your neohabitat VM:
 * `node Telko.js --context=context-library`
 * type `<chip` to login the chip bot.
 * Look at the log by hand to see if all your objects were sent or not. If not, look closely at the bridge and server logs for clues.
+* If you have SSH'ed into your VM, you can use the `journalctl -f` to watch stdout in realtime
 * If everything is fine, keep the bot connected, and bring up the c64 client.
 * If you aren't just translating a region with existing classes in, you'll be testing the behavior and your bridge translation once you're inworld.
 * If you have problems (black screen, no avatars, broken graphics) something is wrong - check your db entries and the logs.
