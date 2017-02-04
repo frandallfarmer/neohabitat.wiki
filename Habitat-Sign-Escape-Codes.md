@@ -6,7 +6,7 @@ These are the character escape codes that you may use in an ASCII byte array to 
 |-----------|-------------|------------|-----|
 | \n | newline | 10 | x0a |
 | \t | horizontal tab | 9 | x09 |
-| \b | backspace | 8 | x09 |
+| \b | backspace | 8 | x08 |
 | \r | carriage return | 13 | x0d |
 | \f | form feed | 12 | x0c  |
 | \e | escape | 27 | x1b  |
