@@ -8,7 +8,7 @@
 `Region, Avatar` **These classes are complex and are being worked on incrementally. They are to be kept operational at all times and no pull request that breaks these will be accepted.**
 
 ## Complete
-`Building, Bush, Door, Fence, Ground, Head, House_cat, Knick_knack, Plaque, Pond, Roof, Short_sign, Sign, Sky, Street, Super_trapezoid, Trapezoid, Tree, Wall, Window`
+`Building, Bush, Door, Fence, Glue, Ground, Head, House_cat, Knick_knack, Plaque, Pond, Roof, Short_sign, Sign, Sky, Street, Super_trapezoid, Trapezoid, Tree, Wall, Window`
 
 --- 
 All of the Types/Classes above are suitable for use in regions in outward facing NeoHabitat server deployments
@@ -17,7 +17,7 @@ All of the Types/Classes above are suitable for use in regions in outward facing
 `Key, Couch, Chair, Floor_Lamp, Flashlight, Rock`
 
 ## Priority Classes (1/20/17: Now tracked as [issues](https://github.com/frandallfarmer/neohabitat/issues))
-`Table, Glue, Countertop, Display_case`
+`Table, Countertop, Display_case`
 
 Please check the Types/Classes listed below to see whether a priority class is currently blocked.
 
@@ -27,7 +27,7 @@ Please check the Types/Classes listed below to see whether a priority class is c
 `Aquarium, Ball, Book, Changomatic, Compass, Die`
 `Drugs, Fake_gun, Fish_food, Flag, Flat`
 `Fortune_machine, Fountain, Frisbee, Game_piece`
-`Gemstone, Glue, Grenade, Gun, Hot_Tub`
+`Gemstone, Grenade, Gun, Hot_Tub`
 `Knife, Picture, Plant, Ring,`
 `Road_pizza, Rubber_ducky, Sensor`
 `Sex_changer, Shoes, Sidewalk`
