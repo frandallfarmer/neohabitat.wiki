@@ -72,4 +72,4 @@ Or in an actual ASCII byte array it'll look like so:
 			116
 			]`
 
-[http://www.asciitohex.com/](ASCII to Hex) - A useful website for converting your plaintext into ASCII (decimal)
+[ASCII to Hex](http://www.asciitohex.com/) - A useful website for converting your plaintext into ASCII (decimal)
