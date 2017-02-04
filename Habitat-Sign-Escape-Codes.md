@@ -3,6 +3,7 @@
 These are the character escape codes that you may use in an ascii byte array to represent non-printing characters and Habitat sign formatting symbols:
 
 | character | description | ASCII code (decimal) |
+|-----------|-------------|----------------------|
 | \n | newline |
 | \t | horizontal tab |
 | \b | backspace |
