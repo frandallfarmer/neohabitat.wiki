@@ -2,7 +2,7 @@
 
 These are the character escape codes that you may use in an ascii byte array to represent non-printing characters and Habitat sign formatting symbols:
 
-| character | description | ASCII code (decimal) |
+| Character | Description | ASCII code (decimal) |
 |-----------|-------------|----------------------|
 | \n | newline |
 | \t | horizontal tab |
@@ -22,11 +22,11 @@ These are the character escape codes that you may use in an ascii byte array to 
 | \h | half size characters | 133 |
 | \R | sign carriage return |
 | \d | move half character space down |
-| \i | shift to inverse video |
-| \\> | cursor right |
-| \\< | cursor left |
-| \\^ | cursor up |
-| \v | cursor down |
+| \i | shift to inverse video | 140 |
+| \\> | cursor right | 135 |
+| \\< | cursor left | 136 |
+| \\^ | cursor up | 137 |
+| \v | cursor down | 138 |
 | \fC\\^\fIc\fR | CONTROL-\fIc\fR (where \fIc\fR is any character) |
 | \fC\\\fIddd\fR | arbitrary byte (where \fIddd\fR is one, two or three octal digits) |
 | \fC\\x\fIhh\fR | arbitrary byte (where \fIhh\fR is one or two hexadecimal digits) |
