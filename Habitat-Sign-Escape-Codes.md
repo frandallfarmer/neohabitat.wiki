@@ -7,7 +7,7 @@ These are the character escape codes that you may use in an ascii byte array to 
 | \n | newline |
 | \t | horizontal tab |
 | \b | backspace |
-| \r | carriage return |
+| \r | carriage return | 134 |
 | \f | form feed |
 | \e | escape |
 | \\\ | backslash |
