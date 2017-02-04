@@ -23,7 +23,7 @@ These are the character escape codes that you may use in an ascii byte array to 
 | \R | sign carriage return |
 | \d | move half character space down |
 | \i | shift to inverse video |
-| \> | cursor right |
+| \>\ | cursor right |
 | \< | cursor left |
 | \^ | cursor up |
 | \v | cursor down |
