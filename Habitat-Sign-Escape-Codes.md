@@ -21,7 +21,7 @@ These are the character escape codes that you may use in an ascii byte array to 
 | \\) | decrement text height | 132 |
 | \h | half size characters | 133 |
 | \R | sign carriage return |
-| \d | move half character space down |
+| \d | move half character space down | 139 |
 | \i | shift to inverse video | 140 |
 | \\> | cursor right | 135 |
 | \\< | cursor left | 136 |
