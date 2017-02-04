@@ -1,0 +1,30 @@
+#Habitat Sign Escape Codes
+
+These are the character escape codes that you may use in an ascii byte array to represent non-printing characters and Habitat sign formatting symbols:
+
+\n              newline
+\t		horizontal tab
+\b		backspace
+\r		carriage return
+\f		form feed
+\e		escape
+\\\		backslash
+\'		apostrophe
+\"		quote
+\ 		(backslash-space) half space
+\#		double space
+\+		increment text width
+\-		decrement text width
+\(		increment text height
+\)		decrement text height
+\h		half size characters
+\R		sign carriage return
+\d		move half character space down
+\i		shift to inverse video
+\>		cursor right
+\<		cursor left
+\^		cursor up
+\v		cursor down
+\^\fIc\fR		CONTROL-\fIc\fR (where \fIc\fR is any character).
+\\fIddd\fR		arbitrary byte (where \fIddd\fR is one, two or three octal digits).
+\x\fIhh\fR		arbitrary byte (where \fIhh\fR is one or two hexadecimal digits).
