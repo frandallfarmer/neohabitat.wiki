@@ -19,4 +19,4 @@ Perform the following commands inside your neohabitat VM:
 * If everything is fine, keep the bot connected, and bring up the c64 client.
 * If you aren't just translating a region with existing classes in, you'll be testing the behavior and your bridge translation once you're inworld.
 * If you have problems (black screen, no avatars, broken graphics) something is wrong - check your db entries and the logs.
-* If you are still struggling, come visit us in Slack and we'll try our best to help.
+* If you are still struggling, come visit us in [Slack](http://neohabitat.slack.com) and we'll try our best to help.
