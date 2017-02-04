@@ -5,11 +5,11 @@ These are the character escape codes that you may use in an ASCII byte array to 
 | Character | Description | ASCII code (decimal) |
 |-----------|-------------|----------------------|
 | \n | newline |
-| \t | horizontal tab |
-| \b | backspace |
+| \t | horizontal tab | 9 (Untested - may be incorrect) |
+| \b | backspace | 8 (Untested - may be incorrect) |
 | \r | carriage return | 134 |
-| \f | form feed |
-| \e | escape |
+| \f | form feed | 12 (Untested - may be incorrect) |
+| \e | escape | 27 (Untested - may be incorrect) |
 | \\\ | backslash |
 | \' | apostrophe |
 | \" | quote |
