@@ -13,12 +13,12 @@ These are the character escape codes that you may use in an ascii byte array to 
 | \\\ | backslash |
 | \' | apostrophe |
 | \" | quote |
-| \ | (backslash-space) half space |
-| \\# | double space |
-| \\+ | increment text width |
-| \\- | decrement text width |
+| \ | (backslash-space) half space | 128 |
+| \\# | double space | 143 |
+| \\+ | increment text width | 129 |
+| \\- | decrement text width | 130 |
 | \\( | increment text height | 131 |
-| \\) | decrement text height |
+| \\) | decrement text height | 132 |
 | \h | half size characters | 133 |
 | \R | sign carriage return |
 | \d | move half character space down |
