@@ -32,3 +32,42 @@ These are the character escape codes that you may use in an ascii byte array to 
 | \fC\\x\fIhh\fR | arbitrary byte (where \fIhh\fR is one or two hexadecimal digits) |
 
 **The original formatting needs stripping from the last three entries in the table.**
+
+As an example, lets say your original text is represented as this in your griddle file where you'll encounter these escape characters:
+`text: "\hOrder\h of the \hHoly\h \hWalnut           "`
+
+Using the table above, we know "\h" is represented in ASCII as 133 so you simply replace each instance of "\h" with that like so:
+`text: "133Order133 of the 133Holy133 133Walnut           "`
+
+Or in an actual ASCII byte array it'll look like so:
+`			"ascii": [
+			133,
+            79,
+			114,
+			100,
+			101,
+			114,
+			133,
+			32,
+			111,
+			102,
+			32,
+			116,
+			104,
+			101,
+			32,
+			133,
+			72,
+			111,
+			108,
+			121,
+			133,
+			32,
+			133,
+			87,
+			97,
+			108,
+			110,
+			117,
+			116
+			]`
