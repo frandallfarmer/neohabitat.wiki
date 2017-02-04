@@ -7,7 +7,7 @@ These are the character escape codes that you may use in an ASCII byte array to 
 | \n | newline |
 | \t | horizontal tab | 9 (Untested - may be incorrect) |
 | \b | backspace | 8 (Untested - may be incorrect) |
-| \r | carriage return | 134 |
+| \r | carriage return | 13 (Untested - may be incorrect) |
 | \f | form feed | 12 (Untested - may be incorrect) |
 | \e | escape | 27 (Untested - may be incorrect) |
 | \\\ | backslash |
@@ -20,7 +20,7 @@ These are the character escape codes that you may use in an ASCII byte array to 
 | \\( | increment text height | 131 |
 | \\) | decrement text height | 132 |
 | \h | half size characters | 133 |
-| \R | sign carriage return |
+| \R | sign carriage return | 134 (Untested - may be incorrect) |
 | \d | move half character space down | 139 |
 | \i | shift to inverse video | 140 |
 | \\> | cursor right | 135 |
