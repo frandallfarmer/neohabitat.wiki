@@ -24,8 +24,8 @@ These are the character escape codes that you may use in an ascii byte array to 
 | \d | move half character space down |
 | \i | shift to inverse video |
 | \\> | cursor right |
-| \< | cursor left |
-| \^ | cursor up |
+| \\< | cursor left |
+| \\^ | cursor up |
 | \v | cursor down |
 | \fC\\^\fIc\fR | CONTROL-\fIc\fR (where \fIc\fR is any character) |
 | \fC\\\fIddd\fR | arbitrary byte (where \fIddd\fR is one, two or three octal digits) |
