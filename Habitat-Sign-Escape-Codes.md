@@ -44,7 +44,7 @@ Strings are messy in JSON and Java, so we've got a special attribute name for th
 
 [ASCII to Hex](http://www.asciitohex.com/) - A useful website for converting your plaintext into ASCII (decimal)
 
-| . | desc | d | h | o |
+| . | desc | dec | hex | oct |
 |---|------|---|---|---|
 |  | Diag_DR | 9  | /x09 | /11 | 
 |  | Diag_DL | 31 | /x1f | /37 | 
