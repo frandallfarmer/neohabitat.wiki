@@ -9,3 +9,4 @@ The following is a list of original Habitat regions from the archives that we ha
 | Machuta's Magic Exterior | r9114 | machutas.json | Completed |
 | La Vous New Exterior | r9119 | la-vous-new-front.json | Completed |
 | Tivolli's Garden Exterior | r9128 | tivollis_garden.json | Completed |
+| Beach 2A | beach_2a.rdl | beach_2a.json | Completed |
