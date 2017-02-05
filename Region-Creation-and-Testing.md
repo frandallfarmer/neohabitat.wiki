@@ -22,7 +22,7 @@ Perform the following commands inside your neohabitat VM:
 * If you are still struggling, come visit us in [Slack](http://neohabitat.slack.com) and we'll try our best to help.
 
 #Logging
-If you are using a Docker or Vagrant build, you can use the following instructions to get logging working.
+If you are using a Docker or Vagrant build, you can use the following instructions to get logging working. We highly recommend having both Elko and Bridge output running at all time. If you do run into issues and need help troubleshooting, these will be major time savers.
 
 * SSH into your virtual machine
 * To view the Elko server output use `journalctl -fau neohabitat`
