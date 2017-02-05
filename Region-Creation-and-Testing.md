@@ -25,4 +25,5 @@ Perform the following commands inside your neohabitat VM:
 If you are using a Docker or Vagrant build, you can use the following instructions to get logging working.
 
 * SSH into your virtual machine
-* To view the Q-Link/Neohabitat bridge logs you only need to use this command `journalctl -f`
+* To view the Q-Link/Neohabitat bridge logs you only need to use the following command
+* `journalctl -f`
