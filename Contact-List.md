@@ -23,7 +23,7 @@ Other notable links:
 | JohnD39   |  ?   | Jon Deltuvia |    ?  |  ? | qlink-update@john-deltuvia.net | johnd39@john-deltuvia.net | Runs website with contact detais |
 | Celebrindl | Beta | Scott D. Gries |  ? |  ? |   ?   |   ?   |       |
 | Caterwaul | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
-| Osgood    | Beta |     ?     |    ?     |  ? |   ?   |   ?   | Rant Publisher |
+| OSGOOD    | Beta | Thomas Canaday |    ?     |  ? |   ?   |  518-438-8081?   | Rant Publisher |
 | Cornelius | Beta |     ?     |    ?     |  ? |   ?   |   ?   | Qlink Staff |
 | Greg P    | Beta | Ft. Gregory Pumroy | ? |  ? |  ?  |   ?   | Priest: OotHW |
 | CLB       | Beta |     ?     |    ?     |  ? | putertechn@cox.net |   ?   | Q Guide |
