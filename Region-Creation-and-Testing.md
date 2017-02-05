@@ -20,3 +20,9 @@ Perform the following commands inside your neohabitat VM:
 * If you aren't just translating a region with existing classes in, you'll be testing the behavior and your bridge translation once you're inworld.
 * If you have problems (black screen, no avatars, broken graphics) something is wrong - check your db entries and the logs.
 * If you are still struggling, come visit us in [Slack](http://neohabitat.slack.com) and we'll try our best to help.
+
+#Logging
+If you are using a Docker or Vagrant build, you can use the following instructions to get logging working.
+
+* SSH into your virtual machine
+* To view the Q-Link/Neohabitat bridge logs you only need to use this command `journalctl -f`
