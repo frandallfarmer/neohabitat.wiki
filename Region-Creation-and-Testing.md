@@ -25,5 +25,6 @@ Perform the following commands inside your neohabitat VM:
 If you are using a Docker or Vagrant build, you can use the following instructions to get logging working.
 
 * SSH into your virtual machine
-* To view the Q-Link/Neohabitat bridge logs you only need to use the following command
-* `journalctl -f`
+* To view the Elko server output use `journalctl -fau neohabitat`
+* To view the Bridge output use `journalctl -fau neohabitat-bridge`
+* You may need to precede these with a sudo if you're not logged in as root
