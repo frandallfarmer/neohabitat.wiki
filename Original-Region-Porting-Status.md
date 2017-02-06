@@ -10,3 +10,4 @@ The following is a list of original Habitat regions from the archives that we ha
 | La Vous New Exterior | r9119 | la-vous-new-front.json | Completed |
 | Tivolli's Garden Exterior | r9128 | tivollis_garden.json | Completed |
 | Beach 2A | beach_2a.rdl | beach_2a.json | Completed |
+| Costello's Exterior | r9140 | costellos.json | Completed |
