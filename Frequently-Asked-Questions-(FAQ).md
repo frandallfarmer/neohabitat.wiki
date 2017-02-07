@@ -27,20 +27,26 @@ https://archive.org/stream/run-magazine-71/Run_Issue_71_1989_Nov#page/n51
 
 Habitat is truly an amazing technical feat when you consider that it was all stuffed into a Commodore 64, which is a 64K computer running at 1 MHZ!
 
+The Commodore 64 (C64) was released in 1982 by Commodore Business Machines and became the most popular home computer of the 1980's. For most of the 1980's, the C64 platform was the entertainment standard, many games were designed on the C64 first and then ported to other machines later.
+
 Basic C64 stats:
 *64K of memory
 *6502 processor running at 1 MHZ clock speed
+*2 Joystick ports
 *SID chip - 3 voice music and sound chip
+*
 
 Some info on the VIC II graphic chip:
 *16 colors
 *40x24 text mode with the option of "re-definable" / custom character sets
 *Hi-Res Bitmap mode (320X200) with 2 colors per 8x8 pixel square (card)
 *Medium-Res AKA Multi-Color Bitmap mode (160x200) with 4 colors per 4x8 square (card)
+*All 16 colors can be used on a bitmap screen, but have to follow "card" restrictions
 *8 software sprites
 *Sprites can be 24x21 pixel Hi-Res or 12 (Medium-Res double wide pixels) by 21 pixels
 *Hi-res sprites can be 1 color and Medium-Res sprites can be 3 colors but 2 of them must be shared across all sprites and only 1 color can be independent / original
 *Sprites can also be "expanded" thus making them twice as large vertically, horizontally, or both ways - but at a loss of resolution as the sprite's pixels are doubled
 *"Raster splitting" is a technique used to "split" the screen on raster lines to produce effects like having split text / bitmap screens or having more than 8 sprites on a screen
 
-The backgrounds are in the C64's Multi-color Bitmap Mode (160x200). While the C64 has 16 colors, as a memory saving technique, the computer's graphic chip 
+So on one hand, the VIC II was pretty impressive for its day - remember at this time, most IBM PC's had 4 color CGA graphics! - but on the other hand, while it does have bitmap graphics and 16 colors there are color limitations to the bitmap screen that can make it hard to draw on.
+offering hardware sprites
