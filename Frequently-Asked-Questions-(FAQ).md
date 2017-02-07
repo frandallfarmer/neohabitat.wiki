@@ -32,6 +32,7 @@ The Commodore 64 (C64) was released in 1982 by Commodore Business Machines and b
 Basic C64 stats:
 *64K of memory
 *6502 processor running at 1 MHZ clock speed
+*Serial port
 *Cartridge port
 *User port (Used by modems - most Commodore users if they had a modem would either have a 300 or 1200 baud modem)
 *2 Joystick ports
@@ -50,3 +51,11 @@ Some info on the VIC II graphic chip:
 *"Raster splitting" is a technique used to "split" the screen on raster lines to produce effects like having split text / bitmap screens or having more than 8 sprites on a screen
 
 So on one hand, the VIC II was pretty impressive for its day - remember at this time, most IBM PC's had 4 color CGA graphics! - but on the other hand, while it does have bitmap graphics and 16 colors there are color limitations to the bitmap screen that can make it hard to exploit its full potential.
+
+1541 disk drive stats:
+*5.25 Floppy inch drive
+*Single sided drive - the back side of a disk can be used - but has to be manually "flipped" over
+*A standard 1541 formatted disk holds 170K per side
+*Most US users had at least one 1541 drive while there were other floppy drives - the 1541 was the most common
+*Up to four drives can be "daisy-chained" together
+*The 1541 drive is notorious for being slow - this is because of a cost saving measure by Commodore where they slowed the transfer rate between the drive and the computer in the standard DOS routines *By 1985-1986, most commercial games and programs used "fast-loaders" which are custom disk access routines designed to communicate with the drive faster (Habitat uses a custom "fast-loader" for faster disk access)
