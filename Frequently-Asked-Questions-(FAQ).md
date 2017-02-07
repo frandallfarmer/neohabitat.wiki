@@ -10,7 +10,7 @@ Back in 1988, it must gave seemed that the initial dream of Habitat was gone, re
 
 Club Caribe was a trimmed down version of Habitat that had a beach resort theme instead of Habitat's alternative on-line world theme. The map was smaller and many features of Habitat such as weapons and paper notes were removed. One of the major places were Club Caribe was trimmed down was in player housing, while in Habitat each "avatar" would get their own turf, in Club Caribe there wasn't places for each player to live. Also gone were Habitat's "avatars" now there were simply "guests".
 
-Habitat, because of marketing reasons, never made it past the beta stage (1986-1988). Habitat was seen as too ambitious, too large, and too "odd" due to fantasy elements, Club Caribe was seen as the more marketable alternative and it went public and was available to play on Q-Link from 1988 to 1994. It used the same technology as Habitat and even the player disk, with the exception of the Club Caribe logo replacing the Habitat one, was the same.
+Habitat, because of marketing reasons, never made it past the beta stage (1986-1988). Habitat was seen as too ambitious, too large, and too "odd" due to fantasy elements. Club Caribe was seen as the more marketable alternative and it went public and was available to play on Q-Link from 1988 to 1994. It used the same technology as Habitat and even the player disk, with the exception of the Club Caribe logo replacing the Habitat one, was the same.
 
 **WAS THERE ANY PRESS COVERAGE ON HABITAT BACK IN THE DAY?**
 
