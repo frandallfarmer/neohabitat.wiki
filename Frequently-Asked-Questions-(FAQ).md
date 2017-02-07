@@ -6,7 +6,10 @@ Many Commodore magazines back in the day ran articles on Habitat.
 
 Today, thanks to archiving efforts, many scans of Commodore magazines can be found online.
 
-Here are some links to Habitat articles from back in the day:
+_Here are some links to Habitat articles from back in the day:_
 
 Commodore Microcomputers Nov/Dec 1986:
 https://archive.org/stream/Commodore_Microcomputers_Volume_7_Number_6_Issue_44_1986-11_Commodore_US#page/n115/mode/2up
+
+_Also here is an article on Club Caribie from the Nov. 1989 issue of Run Magazine:_
+https://archive.org/stream/run-magazine-71/Run_Issue_71_1989_Nov#page/n51
