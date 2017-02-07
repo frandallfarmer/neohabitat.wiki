@@ -59,3 +59,9 @@ So on one hand, the VIC II was pretty impressive for its day - remember at this 
 *A standard 1541 formatted disk holds 170K per side
 *Up to four drives can be "daisy-chained" together
 *The 1541 drive is notorious for being slow - this is because of a cost saving measure by Commodore where they slowed the transfer rate between the drive and the computer in the standard DOS routines *By 1985-1986, most commercial games and programs used "fast-loaders" which are custom disk access routines designed to communicate with the drive faster (Habitat uses a custom "fast-loader" for faster disk access)
+
+**WHAT ARE SOME OF THE TECHNICAL DETAILS OF HABITAT?**
+
+*Avatars are made up of several C64 software sprites *There is a maximum of six avatars that can be on the screen at one time, though this may seem limiting, in fact getting that many sprites on the C64 screen is quite a feat. Normally there is a 8 sprite limit, but "raster-interrupts" can be used to split the screen up and allow more sprites, though this can be a tricky process to do especially without any flicker! *Because of the color limitations of the C64 sprites - multicolored sprites can be up to 3 colors but have to share 2 of them across all sprites - is why the Avatars have a limited color palette and use blue, pink and black.
+
+*The screen is split between a text mode screen and a multi-color bitmap (160x200) screen. The text mode is up top and the graphics window below uses the bitmap mode. A lot of C64 games used "redefined" / custom character sets to design their backgrounds from "character tiles". The later SCUMM system used in Maniac Mansion and Zak McKracken uses custom characters instead of a bitmap screen.
