@@ -1,3 +1,15 @@
+**WHAT HAPPENED TO HABITAT? HOW COME IT WAS NEVER RELEASED BACK IN THE DAY?**
+In 1986, a few brave souls sat down at their computers to draft a new exciting virtual world... Since then Habitat has become part of C64 and early online lore, and as such, there are a lot of stories and rumors that have popped up over time concerning it. First off, let's state that Habitat was tested from 1986 to 1988 in beta stage, so some players did indeed have the chance to actually experience it back in the day. What was its fate? Some state that it was too ambitious and that the servers handling the game began to overload when the numbers of players got to be around 200, forcing LucasFilm / Q-Link to cancel the product. The real story is the issue of marketing (The money! Always follow the money!), while it was an ambitious project, the rumors about it being a server issue are bunk. Q-Link was worried about how to market an open-ended world. Remember this was waaay before MMOG'S were a commonplace thing. Marketing an open-ended game without clearly defined goals was considered to a radical thing back in the day. (Will Wright, of Sim fame, would face similar issues a few years later in 1989 trying to find a publisher to market SimCity, an open ended city simulator) Of course, open ended games are common place now, but as with all pioneer ideas trying to convince the fat cats that it will actually be profitable, can be an extremely tough sell. Also, the fantasy elements - such as weapons and the abilities to play as non-human fantasy characters - were seen as not being very marketable. Also the concept of a player "avatar" was seen as weird, what in the world was an "avatar" anyways? Actually, it was Habitat that was the first online game to use the word "avatar' to describe a player's onscreen personage. Of course, the funny thing is now everyone and their grandmother knows what an avatar is!
+
+But the legacy of Habitat would live on for awhile... On the C64, it lived on until the mid '90's in what would become "Club Caribie" (See below for more info). In 1989, LucasFilm sold the technology rights to the Japanese company Fujitsu, and they developed their own version of Habitat for a Japanese audience. Later in the mid '90's, Fujitsu's Habitat would be ported back to English under the name WorldsAway and was a feature on the Compuserve network.
+
+Back in 1988, it must gave seemed that the initial dream of Habitat was gone, reduced to an obscure chapter closed in the records of computer history. But little did anyone realize back then, that almost 30 years later Habitat would be reborn and playable across the world over a revolutionary thing called the internet... But stranger things have happened... And as the new saying in the world of Habitat goes - "You can't keep a good avatar down..." 
+
+**WHAT WAS CLUB CARIBE?**
+Club Caribe was a trimmed down version of Habitat that had a beach resort theme instead of Habitat's alternative on-line world theme. The map was smaller and many features of Habitat such as weapons and paper notes were removed. One of the major places were Club Caribe was trimmed down was in player housing, while in Habitat each "avatar" would get their own turf, in Club Caribe there wasn't places for each player to live. Also gone were Habitat's "avatars" now there were simply "guests".
+
+Habitat, because of marketing reasons, never made it past the beta stage (1986-1988). Habitat was seen as too ambitious, too large, and too "odd" due to fantasy elements, Club Caribe was seen as the more marketable alternative and it went public and was available to play on Q-Link from 1988 to 1994. It used the same technology as Habitat and even the player disk, with the exception of the Club Caribe logo replacing the Habitat one, was the same.
+
 **WAS THERE ANY PRESS COVERAGE ON HABITAT BACK IN THE DAY?**
 
 Yes! Especially since LucasFilm Games' parent company - LucasFilm Ltd. - was so well known for the StarWars movies.
@@ -35,6 +47,12 @@ https://www.youtube.com/watch?v=KTtIzLZGNLw
 
 Live footage of Habitat / Club Caribie from Summer of 1988:
 https://www.youtube.com/watch?v=l7KwdqyyUO8
+
+**WHAT ABOUT OTHER PLACES ON THE INTERNET WITH HABITAT INFO?**
+*The C64 Games That Weren't Site has a page on Habitat. -- Though they might have to take it off soon, now that Habitat is being re-born. ;-) 
+http://www.gamesthatwerent.com/gtw64/habitat/
+*Wikipedia has a page on Habitat
+https://en.wikipedia.org/wiki/Habitat_(video_game)
 
 **WHAT ARE SOME OF THE TECHNICAL DETAILS OF THE COMMODORE 64 COMPUTER THAT HABITAT WAS DESIGNED FOR?**
 
