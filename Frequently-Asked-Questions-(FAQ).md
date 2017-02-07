@@ -53,9 +53,13 @@ https://www.youtube.com/watch?v=l7KwdqyyUO8
 
 **WHAT ABOUT OTHER PLACES ON THE INTERNET WITH HABITAT INFO?**
 *The C64 Games That Weren't Site has a page on Habitat. -- Though they might have to take it off soon, now that Habitat is being re-born. ;-) 
+
 http://www.gamesthatwerent.com/gtw64/habitat/
+
 *Habitat Chronicles http://habitatchronicles.com/2004/07/the-birth-of-habitat-with-many-digressions-on-the-early-history-of-lucasfilm-games-and-all-that/
+
 *Wikipedia has a page on Habitat
+
 https://en.wikipedia.org/wiki/Habitat_(video_game)
 
 **WHAT ARE SOME OF THE TECHNICAL DETAILS OF THE COMMODORE 64 COMPUTER THAT HABITAT WAS DESIGNED FOR?**
