@@ -38,8 +38,9 @@ Some info on the VIC II graphic chip:
 *Hi-Res Bitmap mode (320X200) with 2 colors per 8x8 pixel square (card)
 *Medium-Res AKA Multi-Color Bitmap mode (160x200) with 4 colors per 4x8 square (card)
 *8 software sprites
-*Sprites could be 24x21 pixel Hi-Res or 12 (Medium-Res double wide pixels) by 21 pixels 
-*Sprites could also be "expanded" and
-*"Raster splitting" was a technique used to "split" the screen on raster lines to produce effects like having split text / bitmap screens or having more than 8 sprites on a screen
+*Sprites can be 24x21 pixel Hi-Res or 12 (Medium-Res double wide pixels) by 21 pixels
+*Hi-res sprites can be 1 color and Medium-Res sprites can be 3 colors but 2 of them must be shared across all sprites and only 1 color can be independent / original
+*Sprites can also be "expanded" thus making them twice as large vertically, horizontally, or both ways - but at a loss of resolution as the sprite's pixels are doubled
+*"Raster splitting" is a technique used to "split" the screen on raster lines to produce effects like having split text / bitmap screens or having more than 8 sprites on a screen
 
 The backgrounds are in the C64's Multi-color Bitmap Mode (160x200). While the C64 has 16 colors, as a memory saving technique, the computer's graphic chip 
