@@ -27,7 +27,7 @@ https://archive.org/stream/run-magazine-71/Run_Issue_71_1989_Nov#page/n51
 
 Habitat is truly an amazing technical feat when you consider that it was all stuffed into a Commodore 64, which is a 64K computer running at 1 MHZ!
 
-The Commodore 64 (C64) was released in 1982 by Commodore Business Machines and became the most popular home computer of the 1980's. For most of the 1980's, the C64 platform was the entertainment standard, many games were designed on the C64 first and then ported to other machines later.
+The Commodore 64 (C64) was released in 1982 by Commodore Business Machines and became the most popular home computer of the 1980's. For most of the 1980's, the C64 platform was the entertainment standard, many games were designed on the C64 first and then ported to other machines later. Even though it was not the most powerful computer at the time, it was considered a low-end machine even in 1986, considering its popularity and its large user base, it was only natural that Habitat would be developed on the C64.
 
 Basic C64 stats:
 *64K of memory
