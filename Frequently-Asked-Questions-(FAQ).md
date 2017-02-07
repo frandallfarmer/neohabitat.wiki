@@ -23,6 +23,19 @@ https://archive.org/stream/run-magazine-32/Run_Issue_32_1986_Aug#page/n25
 _Also here is an article on Club Caribie from the Nov. 1989 issue of Run Magazine:_
 https://archive.org/stream/run-magazine-71/Run_Issue_71_1989_Nov#page/n51
 
+**WHAT ABOUT VIDEOS?**
+
+YouTube has a few Habitat / Club Caribie related videos.
+
+Q-Link / LucasFilm Habitat promotional video - Circa 1986:
+https://www.youtube.com/watch?v=VVpulhO3jyc
+
+Live footage of Habitat from summer of 1988:
+https://www.youtube.com/watch?v=KTtIzLZGNLw
+
+Live footage of Habitat / Club Caribie from Summer of 1988:
+https://www.youtube.com/watch?v=l7KwdqyyUO8
+
 **WHAT ARE SOME OF THE TECHNICAL DETAILS OF THE COMMODORE 64 COMPUTER THAT HABITAT WAS DESIGNED FOR?**
 
 Habitat is truly an amazing technical feat when you consider that it was all stuffed into a Commodore 64, which is a 64K computer running at 1 MHZ!
