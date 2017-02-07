@@ -23,4 +23,16 @@ https://archive.org/stream/run-magazine-32/Run_Issue_32_1986_Aug#page/n25
 _Also here is an article on Club Caribie from the Nov. 1989 issue of Run Magazine:_
 https://archive.org/stream/run-magazine-71/Run_Issue_71_1989_Nov#page/n51
 
-**What are some of the technical details of Habitat?**
+**WHAT ARE SOME OF THE TECHNICAL DETAILS OF HABITAT?**
+
+Habitat is truly an amazing technical feat when you consider that it was all stuffed into a Commodore 64, which is a 64K computer running at 1 MHZ!
+
+Basic C64 stats:
+64K of memory
+1 MHZ clock speed
+3 voice SID chip for music and sounds
+
+
+The graphics chip for 
+
+The backgrounds are in the C64's Multi-color Bitmap Mode (160x200). While the C64 has 16 colors, as a memory saving technique, the computer's graphic chip 
