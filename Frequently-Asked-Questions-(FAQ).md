@@ -42,6 +42,9 @@ YouTube has a few Habitat / Club Caribie related videos.
 Q-Link / LucasFilm Habitat promotional video - Circa 1986:
 https://www.youtube.com/watch?v=VVpulhO3jyc
 
+LucasFilm 1987 Company Meeting (Features Habitat along with other LucasFilm games)
+https://www.youtube.com/watch?v=UWI8f9QpnR8
+
 Live footage of Habitat from summer of 1988:
 https://www.youtube.com/watch?v=KTtIzLZGNLw
 
