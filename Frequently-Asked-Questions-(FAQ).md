@@ -22,3 +22,5 @@ https://archive.org/stream/run-magazine-32/Run_Issue_32_1986_Aug#page/n25
 
 _Also here is an article on Club Caribie from the Nov. 1989 issue of Run Magazine:_
 https://archive.org/stream/run-magazine-71/Run_Issue_71_1989_Nov#page/n51
+
+**What are some of the technical details of Habitat?**
