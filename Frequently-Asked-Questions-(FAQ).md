@@ -23,16 +23,20 @@ https://archive.org/stream/run-magazine-32/Run_Issue_32_1986_Aug#page/n25
 _Also here is an article on Club Caribie from the Nov. 1989 issue of Run Magazine:_
 https://archive.org/stream/run-magazine-71/Run_Issue_71_1989_Nov#page/n51
 
-**WHAT ARE SOME OF THE TECHNICAL DETAILS OF HABITAT?**
+**WHAT ARE SOME OF THE TECHNICAL DETAILS OF THE COMMODORE 64 COMPUTER THAT HABITAT WAS DESIGNED FOR?**
 
 Habitat is truly an amazing technical feat when you consider that it was all stuffed into a Commodore 64, which is a 64K computer running at 1 MHZ!
 
 Basic C64 stats:
-64K of memory
-1 MHZ clock speed
-3 voice SID chip for music and sounds
+*64K of memory
+*6502 processor running at 1 MHZ clock speed
+*SID chip - 3 voice music and sound chip
 
-
-The graphics chip for 
+Some info on the VIC II graphic chip:
+*16 colors
+*40x24 text mode with the option of "re-definable" / custom character sets
+*Hi-Res Bitmap mode (320X200) with 2 colors per 8x8 pixel square (card)
+*Medium-Res Bitmap mode (160x200) with 4 colors per 4x8 square (card)
+*"Raster splitting" was a technique used to "split" the screen on raster lines to produce effects like having split text / bitmap screens or having more than 8 sprites on a screen
 
 The backgrounds are in the C64's Multi-color Bitmap Mode (160x200). While the C64 has 16 colors, as a memory saving technique, the computer's graphic chip 
