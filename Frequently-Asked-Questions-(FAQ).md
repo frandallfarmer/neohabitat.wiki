@@ -1,7 +1,7 @@
 **WHAT HAPPENED TO HABITAT? HOW COME IT WAS NEVER RELEASED BACK IN THE DAY?**
 In 1986, a few brave souls sat down at their computers to draft a new exciting virtual world... Since then Habitat has become part of C64 and early online lore, and as such, there are a lot of stories and rumors that have popped up over time concerning it. First off, let's state that Habitat was tested from 1986 to 1988 in beta stage, so some players did indeed have the chance to actually experience it back in the day. What was its fate? Some state that it was too ambitious and that the servers handling the game began to overload when the numbers of players got to be around 200, forcing LucasFilm / Q-Link to cancel the product. The real story is the issue of marketing (The money! Always follow the money!), while it was an ambitious project, the rumors about it being a server issue are bunk. Q-Link was worried about how to market an open-ended world. Remember this was waaay before MMOG'S were a commonplace thing. Marketing an open-ended game without clearly defined goals was considered to be a radical thing back in the day. (Will Wright, of Sim fame, would face similar issues a few years later in 1989 trying to find a publisher to market SimCity, an open ended city simulator) Of course, open ended games are common place now, but as with all pioneer ideas trying to convince the fat cats that it will actually be profitable, can be an extremely tough sell. Also, the fantasy elements - such as weapons and the abilities to play as non-human fantasy characters - were seen as not being very marketable. Also the concept of a player "avatar" was seen as weird, what in the world was an "avatar" anyways? Actually, it was Habitat that was the first online game to use the word "avatar' to describe a player's onscreen personage. Of course, the funny thing is now everyone and their grandmother knows what an avatar is!
 
-But the legacy of Habitat would live on for awhile... On the C64, it lived on until the mid '90's in what would become "Club Caribie" (See below for more info). In 1989, LucasFilm sold the technology rights to the Japanese company Fujitsu, and they developed their own version of Habitat for a Japanese audience. Later in the mid '90's, Fujitsu's Habitat would be ported back to English under the name WorldsAway and was a feature on the Compuserve network.
+But the legacy of Habitat would live on for awhile... On the C64, it lived on until the mid '90's in what would become "Club Caribe" (See below for more info). In 1989, LucasFilm sold the technology rights to the Japanese company Fujitsu, and they developed their own version of Habitat for a Japanese audience. Later in the mid '90's, Fujitsu's Habitat would be ported back to English under the name WorldsAway and was a feature on the Compuserve network.
 
 Back in 1988, it must gave seemed that the initial dream of Habitat was gone, reduced to an obscure chapter closed in the records of computer history. But little did anyone realize back then, that almost 30 years later Habitat would be reborn and playable across the world over a revolutionary thing called the internet... But stranger things have happened... And as the new saying in the world of Habitat goes - "You can't keep a good avatar down..." 
 
@@ -32,12 +32,12 @@ https://archive.org/stream/1986-10-compute-magazine/Compute_Issue_077_1986_Oct#p
 Run - Nov. 1986:
 https://archive.org/stream/run-magazine-32/Run_Issue_32_1986_Aug#page/n25
 
-_Also here is an article on Club Caribie from the Nov. 1989 issue of Run Magazine:_
+_Also here is an article on Club Caribe from the Nov. 1989 issue of Run Magazine:_
 https://archive.org/stream/run-magazine-71/Run_Issue_71_1989_Nov#page/n51
 
 **WHAT ABOUT VIDEOS?**
 
-YouTube has a few Habitat / Club Caribie related videos.
+YouTube has a few Habitat / Club Caribe related videos.
 
 Q-Link / LucasFilm Habitat promotional video - Circa 1986:
 https://www.youtube.com/watch?v=VVpulhO3jyc
@@ -48,7 +48,7 @@ https://www.youtube.com/watch?v=UWI8f9QpnR8
 Live footage of Habitat from summer of 1988:
 https://www.youtube.com/watch?v=KTtIzLZGNLw
 
-Live footage of Habitat / Club Caribie from Summer of 1988:
+Live footage of Habitat / Club Caribe from Summer of 1988:
 https://www.youtube.com/watch?v=l7KwdqyyUO8
 
 **WHAT ABOUT OTHER PLACES ON THE INTERNET WITH HABITAT INFO?**
