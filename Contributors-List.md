@@ -9,5 +9,6 @@
 | David McIntyre | Plugh | QA, ops, rememberer of things |
 | Matt Post | Rassilon | Graphic Designer, Preferred the 90s Internet! |
 | Benj Edwards | RedWolf | Tech historian, journalist, tester |
+| Ricky Derocher | Ricky | Tester |
 
 ADD YOURSELF!
