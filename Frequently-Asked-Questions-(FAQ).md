@@ -53,6 +53,9 @@ https://www.youtube.com/watch?v=KTtIzLZGNLw
 Live footage of Habitat / Club Caribe from Summer of 1988:
 https://www.youtube.com/watch?v=l7KwdqyyUO8
 
+LGR Tech Tales - Quantum Link: Origins of AOL (Mentions Habitat) 
+https://www.youtube.com/watch?v=x7jLBOIvxhg
+
 **WHAT ABOUT OTHER PLACES ON THE INTERNET WITH HABITAT INFO?**
 
 *The C64 Games That Weren't Site has a page on Habitat. -- Though they might have to take it off soon, now that Habitat is being re-born. ;-) 
