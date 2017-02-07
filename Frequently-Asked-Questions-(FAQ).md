@@ -11,6 +11,9 @@ _Here are some links to Habitat articles from back in the day:_
 Commodore Microcomputers - Nov/Dec 1986:
 https://archive.org/stream/Commodore_Microcomputers_Volume_7_Number_6_Issue_44_1986-11_Commodore_US#page/n115/mode/2up
 
+Compute! - Oct. 1986:
+https://archive.org/stream/1986-10-compute-magazine/Compute_Issue_077_1986_Oct#page/n33
+
 Run - Nov. 1986:
 https://archive.org/stream/run-magazine-32/Run_Issue_32_1986_Aug#page/n25
 
