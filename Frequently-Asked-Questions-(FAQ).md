@@ -54,7 +54,7 @@ So on one hand, the VIC II was pretty impressive for its day - remember at this 
 
 1541 disk drive stats:
 *Most US users had at least one 1541 drive while there were other floppy drives - the 1541 was the most common
-*5.25 Floppy inch drive
+*5.25" Floppy drive
 *Single sided drive - the back side of a disk can be used - but has to be manually "flipped" over
 *A standard 1541 formatted disk holds 170K per side
 *Up to four drives can be "daisy-chained" together
