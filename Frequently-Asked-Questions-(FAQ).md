@@ -66,6 +66,10 @@ http://www.gamesthatwerent.com/gtw64/habitat/
 
 http://habitatchronicles.com/2004/07/the-birth-of-habitat-with-many-digressions-on-the-early-history-of-lucasfilm-games-and-all-that/
 
+*Eurogamer article on Habitat
+
+http://www.eurogamer.net/articles/2012-08-05-retrospective-habitat
+
 *Wikipedia has a page on Habitat
 
 https://en.wikipedia.org/wiki/Habitat_(video_game)
