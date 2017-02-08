@@ -70,6 +70,10 @@ http://habitatchronicles.com/2004/07/the-birth-of-habitat-with-many-digressions-
 
 http://www.eurogamer.net/articles/2012-08-05-retrospective-habitat
 
+*The Lessons of LucasFilm's Habitat by Chip Morningstar and F. Randall Farmer (Paper from 1990)
+
+http://www.fudco.com/chip/lessons.html
+
 *Wikipedia has a page on Habitat
 
 https://en.wikipedia.org/wiki/Habitat_(video_game)
