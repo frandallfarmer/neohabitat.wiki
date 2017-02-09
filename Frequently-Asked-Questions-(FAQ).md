@@ -86,6 +86,10 @@ https://en.wikipedia.org/wiki/Habitat_(video_game)
 
 http://vzn.eddcoates.com/clubcaribe/index.html
 
+*Room 321 Club Caribe Page
+
+https://textfiles.meulie.net/artifacts/Large%20Commercial%20Networks/Quantum%20Link/The%20Squirrel's%20Nest%20-%20Remembering%20Q-Link%20(071904)(Archive)/www2.ari.net/jpurkey/caribe.html
+
 **WHAT ARE SOME OF THE TECHNICAL DETAILS OF THE COMMODORE 64 COMPUTER THAT HABITAT WAS DESIGNED FOR?**
 
 Habitat is truly an amazing technical feat when you consider that it was all stuffed into a Commodore 64, which is a 64K computer running at 1 MHZ!
