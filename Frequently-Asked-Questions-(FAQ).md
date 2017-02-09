@@ -82,7 +82,7 @@ https://www.engadget.com/2012/01/10/the-game-archaeologist-moves-into-lucasfilms
 
 https://en.wikipedia.org/wiki/Habitat_(video_game)
 
-*Vzones Network's Guide to Club Carbie
+*Vzones Network's Guide to Club Caribe
 
 http://vzn.eddcoates.com/clubcaribe/index.html
 
