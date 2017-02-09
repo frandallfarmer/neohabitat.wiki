@@ -82,6 +82,10 @@ https://www.engadget.com/2012/01/10/the-game-archaeologist-moves-into-lucasfilms
 
 https://en.wikipedia.org/wiki/Habitat_(video_game)
 
+*Vzones Network's Guide to Club Carbie
+
+http://vzn.eddcoates.com/clubcaribe/index.html
+
 **WHAT ARE SOME OF THE TECHNICAL DETAILS OF THE COMMODORE 64 COMPUTER THAT HABITAT WAS DESIGNED FOR?**
 
 Habitat is truly an amazing technical feat when you consider that it was all stuffed into a Commodore 64, which is a 64K computer running at 1 MHZ!
