@@ -134,5 +134,3 @@ So on one hand, the VIC II was pretty impressive for its day - remember at this 
 *The screen is split between a text mode screen and a multi-color bitmap (160x200) screen. The text mode is used up top and the graphics window below uses the bitmap mode. A lot of C64 games used "redefined" / custom character sets to design their backgrounds from "character tiles". The later SCUMM system used in Maniac Mansion and Zak McKracken uses custom characters instead of a bitmap screen.
 
 *The player game disk fits on a single 1541 double sided disk. (Disk has to be manually flipped over to access the other side)
-
-*The in-between room music uses a random tune generator as a memory saving trick because memory was low
