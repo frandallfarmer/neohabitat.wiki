@@ -74,6 +74,10 @@ http://www.eurogamer.net/articles/2012-08-05-retrospective-habitat
 
 http://www.fudco.com/chip/lessons.html
 
+*Engadget article
+
+https://www.engadget.com/2012/01/10/the-game-archaeologist-moves-into-lucasfilms-habitat-part-1/
+
 *Wikipedia has a page on Habitat
 
 https://en.wikipedia.org/wiki/Habitat_(video_game)
