@@ -13,6 +13,7 @@
     * Join the [NeoHabitat Slack](http://slack.neohabitat.org) We make up the documentation gap.
 
 * ###The Work
+ * [The Lessons of Lucasfilm's Habitat](http://www.fudco.com/chip/lessons.html) I primer on the project. Read this.
  * [Issues](https://github.com/frandallfarmer/neohabitat/issues)
  * [Habitat Object Types/Classes - Current Status](Habitat-Types-aka-NeoHabitat-Classes)
  * [How to port a PL1 Habitat Type to a NeoHabitat "Elko Mod" Java Class](Notes-translating-Habitat-Object-Types)
