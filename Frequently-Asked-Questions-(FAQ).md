@@ -118,7 +118,7 @@ So on one hand, the VIC II was pretty impressive for its day - remember at this 
 
 **WHAT ARE SOME OF THE TECHNICAL DETAILS OF HABITAT?**
 
-*Avatars are drawn directly on the bitmap screen. This is why avatars have a limited color palette of black, blue, and pink.
+*Avatars are drawn directly on the bitmap screen. This is why avatars have a limited color palette.
 
 *The only sprites on the screen are the cursor and the "quip" then thing that hangs down from text balloons.
 
