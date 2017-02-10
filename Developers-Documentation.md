@@ -18,9 +18,9 @@
  * [How to port a PL1 Habitat Type to a NeoHabitat "Elko Mod" Java Class](Notes-translating-Habitat-Object-Types)
 
 * ###Platform and Toolchain Documentation
- * [API Root <small> (javadoc)</small>](https://frandallfarmer.github.io/neohabitat-doc/apidocs/index.html) includes all java components.
-  * [org.made.neohabitat](https://frandallfarmer.github.io/neohabitat-doc/apidocs/org/made/neohabitat/package-summary.html) interfaces &amp; superclasses for the Neohabitat mod-objects
-  * [org.made.neohabitat.mods](https://frandallfarmer.github.io/neohabitat-doc/pidocs/org/made/neohabitat/mods/package-summary.html) Neohabitat Class-Mods for regions, avatars, and all the rest
+ * [API Root <small> (javadoc)</small>](https://frandallfarmer.github.io/neohabitat-doc/docs/apidocs/index.html) includes all java components.
+  * [org.made.neohabitat](https://frandallfarmer.github.io/neohabitat-doc/docs/apidocs/org/made/neohabitat/package-summary.html) interfaces &amp; superclasses for the Neohabitat mod-objects
+  * [org.made.neohabitat.mods](https://frandallfarmer.github.io/neohabitat-doc/docs/pidocs/org/made/neohabitat/mods/package-summary.html) Neohabitat Class-Mods for regions, avatars, and all the rest
  * [bridge/Habitat2ElkoBridge.js<small> (jsdoc)</small>](https://frandallfarmer.github.io/neohabitat/bridge/symbols/_global_.html) c64 client <-> server service: spans 30yrs
  * [test/Telko.js<small> (jsdoc)</small>](https://frandallfarmer.github.io/neohabitat/test/symbols/_global_.html)  Telko.js testing tool - Paste JSON w/smart keyword substitution.
  * [beta.list](https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/beta.list) [new.list](https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/new.list), the resource lists of all the classes and the offsets to their resources. aka the `style` list. See [Object_data](https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Object_data) should help with `gr_state` data per iamge, check and habitat source archive for more. We are uncertain which of [beta|new].list is accurate for the available database.
