@@ -20,6 +20,9 @@ https://archive.org/stream/1986-10-compute-magazine/Compute_Issue_077_1986_Oct#p
 Run - Nov. 1986:
 https://archive.org/stream/run-magazine-32/Run_Issue_32_1986_Aug#page/n25
 
+CVG Magazine - Interview with Chip Morningstar - May 1987:
+http://archive.org/stream/cvg-magazine-067/CVG_067_May_1987#page/n77/mode/2up
+
 _Also here is an article on Club Caribe from the Nov. 1989 issue of Run Magazine:_
 https://archive.org/stream/run-magazine-71/Run_Issue_71_1989_Nov#page/n51
 
