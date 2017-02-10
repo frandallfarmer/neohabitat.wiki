@@ -25,7 +25,7 @@ Please check the Types/Classes listed below to see whether a priority class is c
 `Amulet, Crystal_ball, Magic_lamp, Magic_staff, Magic_wand [Magical]`
 
 `Aquarium, Ball, Book, Changomatic, Compass, Die`
-`Drugs, Fake_gun, Fish_food, Flat`
+`Dropbox, Drugs, Fake_gun, Fish_food, Flat`
 `Fortune_machine, Fountain, Frisbee, Game_piece`
 `Gemstone, Grenade, Gun, Hot_Tub`
 `Knife, Picture, Ring,`
@@ -56,7 +56,7 @@ Please check the Types/Classes listed below to see whether a priority class is c
 
 ## Unknown Complexity
 `Bed, Beeper, Boat, Bottle, Bridge, Bureaucrat`
-`Car, Couch, Dropbox, Hand_of_God, Jacket`
+`Car, Couch, Hand_of_God, Jacket`
 `Microphone, Motorcycle, Movie_camera, Pencil`
 `Radio, Skateboard, Skirt, Telephone, Test, Ticket`
 `Truck, Walkie_talkie `
