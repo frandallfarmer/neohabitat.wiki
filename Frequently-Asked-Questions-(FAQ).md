@@ -1,17 +1,3 @@
-**WHAT HAPPENED TO HABITAT? HOW COME IT WAS NEVER RELEASED BACK IN THE DAY?**
-
-In the 1980's, a few brave souls sat down at their computers to draft a new exciting virtual world... Since then Habitat has become part of C64 and early online lore, and as such, there are a lot of stories and rumors that have popped up over time concerning it. First off, let's state that Habitat was tested from 1986 to 1988 in beta stage, so some players did indeed have the chance to actually experience it back in the day. What was its fate? Some state that it was too ambitious and that the servers handling the game began to overload when the numbers of players got to be around 200, forcing LucasFilm / Q-Link to cancel the product. The real story is the issue of marketing (The money! Always follow the money!), while it was an ambitious project, the rumors about it being a server issue are bunk. Q-Link was worried about how to market an open-ended world. Remember this was waaay before MMOG'S were a commonplace thing. Marketing an open-ended game without clearly defined goals was considered to be a radical thing back in the day. (Will Wright, of Sim fame, would face similar issues a few years later in 1989 trying to find a publisher to market SimCity, an open ended city simulator) Of course, open ended games are common place now, but as with all pioneer ideas trying to convince the fat cats that it will actually be profitable, can be an extremely tough sell. Also, the fantasy elements - such as weapons and the abilities to play as non-human fantasy characters - were seen as not being very marketable. Also the concept of a player "avatar" was seen as weird, what in the world was an "avatar" anyways? Actually, it was Habitat that was the first online game to use the word "avatar' to describe a player's onscreen personage. Of course, the funny thing is now everyone and their grandmother knows what an avatar is!
-
-But the legacy of Habitat would live on for awhile... On the C64, it lived on until the mid '90's in what would become "Club Caribe" (See below for more info). In 1989, LucasFilm sold the technology rights to the Japanese company Fujitsu, and they developed their own version of Habitat for a Japanese audience. Later in the mid '90's, Fujitsu's Habitat would be ported back to English under the name WorldsAway and was a feature on the Compuserve network.
-
-Back in 1988, it must gave seemed that the initial dream of Habitat was gone, reduced to an obscure chapter closed in the records of computer history. But little did anyone realize back then, that almost 30 years later Habitat would be reborn and playable across the world over a revolutionary thing called the internet... But stranger things have happened... And as the new saying in the world of Habitat goes - "You can't keep a good avatar down..." 
-
-**WHAT WAS CLUB CARIBE?**
-
-Club Caribe was a trimmed down version of Habitat that had a beach resort theme instead of Habitat's alternative on-line world theme. The map was smaller and many features of Habitat such as weapons and paper notes were removed. One of the major places were Club Caribe was trimmed down was in player housing, while in Habitat each "avatar" would get their own turf, in Club Caribe there wasn't places for each player to live. Also gone were Habitat's "avatars" now there were simply "guests".
-
-Habitat, because of marketing reasons, never made it past the beta stage (1986-1988). Habitat was seen as too ambitious, too large, and too "odd" due to fantasy elements. Club Caribe was seen as the more marketable alternative and it went public and was available to play on Q-Link from 1988 to 1994. It used the same technology as Habitat and even the player disk, with the exception of the Club Caribe logo replacing the Habitat one, was the same.
-
 **WAS THERE ANY PRESS COVERAGE ON HABITAT BACK IN THE DAY?**
 
 Yes! Especially since LucasFilm Games' parent company - LucasFilm Ltd. - was so well known for the StarWars movies.
@@ -129,7 +115,9 @@ So on one hand, the VIC II was pretty impressive for its day - remember at this 
 
 **WHAT ARE SOME OF THE TECHNICAL DETAILS OF HABITAT?**
 
-*Avatars are made up of several C64 software sprites *There is a maximum of six avatars that can be on the screen at one time, though this may seem limiting, in fact getting that many sprites on the C64 screen is quite a feat. Normally there is a 8 sprite limit, but "raster-interrupts" can be used to split the screen up and allow more sprites, though this can be a tricky process to do especially without any flicker! *Due to the color limitations of the C64 sprites - multicolored sprites can be up to 3 colors but have to share 2 of them across all sprites - Avatars have a limited color palette and use blue, pink and black.
+*Avatars are drawn directly on the bitmap screen. This is why avatars have a limited color palette of black, blue, and pink.
+
+*The only sprites on the screen are the cursor and the "quip" then thing that hangs down from text balloons.
 
 *The screen is split between a text mode screen and a multi-color bitmap (160x200) screen. The text mode is used up top and the graphics window below uses the bitmap mode. A lot of C64 games used "redefined" / custom character sets to design their backgrounds from "character tiles". The later SCUMM system used in Maniac Mansion and Zak McKracken uses custom characters instead of a bitmap screen.
 
