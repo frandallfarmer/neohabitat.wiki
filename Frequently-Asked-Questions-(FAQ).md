@@ -68,6 +68,7 @@ http://www.fudco.com/chip/lessons.html
 https://www.engadget.com/2012/01/10/the-game-archaeologist-moves-into-lucasfilms-habitat-part-1/
 
 The Digital Antiquarian article
+
 http://www.filfre.net/2015/07/a-new-force-in-games-part-2-a-habitat-in-cyberspace/
 
 *Wikipedia has a page on Habitat
