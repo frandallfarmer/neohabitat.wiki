@@ -5,16 +5,16 @@
 ---
 
 ## Ongoing
-`Region, Avatar` **These classes are complex and are being worked on incrementally. They are to be kept operational at all times and no pull request that breaks these will be accepted.**
+`Region, Avatar, *magical*` **These classes are complex and are being worked on incrementally. They are to be kept operational at all times and no pull request that breaks these will be accepted.**
 
 ## Complete
-`Building, Bush, Door, Fence, Flag, Glue, Ground, Head, House_cat, Knick_knack, Plant, Plaque, Pond, Rock, Roof, Short_sign, Sign, Sky, Street, Super_trapezoid, Table, Trapezoid, Tree, Wall, Window`
+`Building, Bush, Chair, Compass, Couch Door, Fence, Flag, Glue, Ground, Head, House_cat, Knick_knack, Plant, Plaque, Pond, Rock, Roof, Short_sign, Sign, Sky, Street, Super_trapezoid, Table, Trapezoid, Tree, Wall, Window`
 
 --- 
 All of the Types/Classes above are suitable for use in regions in outward facing NeoHabitat server deployments
 
 ## In development
-`Key, Couch, Chair, Floor_Lamp, Flashlight`
+`Key, Floor_Lamp, Flashlight`
 
 ## Priority Classes (1/20/17: Now tracked as [issues](https://github.com/frandallfarmer/neohabitat/issues))
 `Countertop, Display_case`
@@ -24,7 +24,7 @@ Please check the Types/Classes listed below to see whether a priority class is c
 ## Easy Pickings [super]
 `Amulet, Crystal_ball, Magic_lamp, Magic_staff, Magic_wand [Magical]`
 
-`Aquarium, Ball, Book, Changomatic, Compass, Die`
+`Aquarium, Ball, Book, Changomatic, Die`
 `Dropbox, Drugs, Fake_gun, Fish_food, Flat`
 `Fortune_machine, Fountain, Frisbee, Game_piece`
 `Gemstone, Grenade, Gun, Hot_Tub`
