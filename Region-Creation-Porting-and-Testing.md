@@ -1,8 +1,33 @@
-#Region Creation and Testing
+#Region Creation/Porting and Testing
 Notes on the creation of new regions, the translation of original Habitat regions and testing of said regions.
 
 #Region Creation
 Coming soon
+
+#Region Porting using Regionator
+To use Regionator you must have the following installed in your build environment:
+
+* [Python](https://www.python.org/)
+* [Python Package Index](https://pypi.python.org/pypi/pip) (aka PIP)
+* [PyParsing](https://sourceforge.net/projects/pyparsing/)
+
+Ubuntu users can use the following commands to set up the necessary stuff for the operation of the Regionator.
+
+`sudo apt-get install python-pip`
+
+`sudo pip install pyparsing`
+
+Once these have been installed, change to the regionator directory if you aren't already there and type the following:
+
+`python app.py yourRegionName.rdl`
+
+Replacing "yourRegionName.rdl" with the name of the source file which should be in the same directory as regionator.
+
+You now have a converted Riddle file in JSON format. You should always manually check the output however as regionator is currently incomplete and may parse certain fields incorrectly.
+
+**Classes that commonly have parsing issues are (as of 02/16/2017):**
+
+`Door, Ground, Super Trapezoid, Trapezoid`
 
 #Region Testing
 To test a region that you have created, we recommend the use of Telko to test the region with bots without logging in to speed up the process.
