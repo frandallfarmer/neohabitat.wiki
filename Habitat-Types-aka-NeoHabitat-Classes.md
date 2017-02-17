@@ -14,7 +14,7 @@
 All of the Types/Classes above are suitable for use in regions in outward facing NeoHabitat server deployments
 
 ## In development
-`Key, Floor_Lamp, Flashlight, Die`
+`Key, Floor_Lamp, Flashlight, Die, Teleporter`
 
 ## Priority Classes (1/20/17: Now tracked as [issues](https://github.com/frandallfarmer/neohabitat/issues))
 `Countertop, Display_case`
