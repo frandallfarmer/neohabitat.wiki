@@ -5,7 +5,7 @@
 ---
 
 ## Ongoing/Partially functional
-`Region, Avatar, Tokens, Fountain, *opaque containers* *magical*` **These classes are complex and are being worked on incrementally. They are to be kept operational at all times and no pull request that breaks these will be accepted.**
+`Region, Avatar, Tokens, Fountain, *magical*` **These classes are complex and are being worked on incrementally. They are to be kept operational at all times and no pull request that breaks these will be accepted.**
 
 ## Complete
 `Building, Bush, Chair, Coke_machine, Compass, Couch Door, Fence, Flag, Flat, Glue, Ground, Gun, Head, Hot_tub, House_cat, Knick_knack, Knife, Plant, Plaque, Pond, Rock, Roof, Short_sign, Sign, Sky, Spray_can, Street, Stun_gun, Super_trapezoid, Table, Trapezoid, Tree, Wall, Window`
