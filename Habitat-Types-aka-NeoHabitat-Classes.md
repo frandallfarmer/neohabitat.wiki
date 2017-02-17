@@ -23,7 +23,7 @@ Please check the Types/Classes listed below to see whether a priority class is c
 
 ## Easy Pickings [super]
 `Amulet, Crystal_ball, Magic_lamp, Magic_staff, Magic_wand [Magical]`
-`Aquarium, Ball, Book, Changomatic`
+`Bed, Aquarium, Ball, Book, Changomatic`
 `Dropbox, Drugs, Fake_gun, Fish_food`
 `Fortune_machine Frisbee, Game_piece`
 `Gemstone, Grenade`
@@ -53,7 +53,7 @@ Please check the Types/Classes listed below to see whether a priority class is c
 `Garbage_can [Destroy Object Support]`
 
 ## Unknown Complexity
-`Bed, Beeper, Boat, Bottle, Bridge, Bureaucrat`
+`Beeper, Boat, Bottle, Bridge, Bureaucrat`
 `Car, Couch, Hand_of_God, Jacket`
 `Microphone, Motorcycle, Movie_camera, Pencil`
 `Radio, Skateboard, Skirt, Telephone, Test, Ticket`
