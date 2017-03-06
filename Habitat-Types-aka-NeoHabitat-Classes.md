@@ -8,7 +8,7 @@
 `Region, Avatar, Tokens, Fountain, *magical*` **These classes are complex and are being worked on incrementally. They are to be kept operational at all times and no pull request that breaks these will be accepted.**
 
 ## Complete
-`Atm, Bed, Bottle, Building, Bush, Chair, Club, Coke_machine, Compass, Countertop, Couch, Die, Display_case, Door, Dropbox, Fake_gun, Fence, Flag, Flat, Fortune_machine, Glue, Ground, Gun, Head, Hot_tub, House_cat, Knick_knack, Knife, Picture, Plant, Plaque, Pond, Rock, Roof, Sex_changer, Short_sign, Sign, Sky, Spray_can, Street, Stun_gun, Super_trapezoid, Table, Trapezoid, Teleport, Tree, Wall, Window`
+`Atm, Bed, Bottle, Building, Bush, Chair, Club, Coke_machine, Compass, Countertop, Couch, Die, Display_case, Door, Dropbox, Fake_gun, Fence, Flag, Flat, Fortune_machine, Garbage_can, Glue, Ground, Gun, Head, Hot_tub, House_cat, Knick_knack, Knife, Picture, Plant, Plaque, Pond, Rock, Roof, Sex_changer, Short_sign, Sign, Sky, Spray_can, Street, Stun_gun, Super_trapezoid, Table, Trapezoid, Teleport, Tree, Wall, Window`
 
 --- 
 All of the Types/Classes above are suitable for use in regions in outward facing NeoHabitat server deployments
@@ -46,7 +46,6 @@ Please check the Types/Classes listed below to see whether a priority class is c
 
 `Flashlight, Floor_lamp, Streetlamp [Light Level Support] `
 
-`Garbage_can [Destroy Object Support]`
 
 ## Unknown Complexity
 ` Bridge, Bureaucrat`
