@@ -51,15 +51,19 @@ Please check the Types/Classes listed below to see whether a priority class is c
 ## Unknown Complexity
 `Beeper, Boat, Bottle, Bridge, Bureaucrat`
 
-`Car, Couch, Hand_of_God, Jacket`
+`Couch, Hand_of_God, Jacket`
 
-`Microphone, Motorcycle, Movie_camera, Pencil`
+`Microphone, Movie_camera, Pencil`
 
 `Radio, Skateboard, Skirt, Telephone, Test, Ticket`
 
-`Truck, Walkie_talkie `
+`Walkie_talkie `
 
 ## Potentially unfinished/broken
 `Boomerang, Hat, Instant_object, Security Device, Stereo`
 
 `Tape, Jukebox, River, Roof`
+
+## Never Shipped (missing from C64 data)
+`Car, Motorcycle, Truck`
+ 
