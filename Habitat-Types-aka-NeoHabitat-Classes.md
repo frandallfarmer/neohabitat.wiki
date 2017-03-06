@@ -49,15 +49,11 @@ Please check the Types/Classes listed below to see whether a priority class is c
 `Garbage_can [Destroy Object Support]`
 
 ## Unknown Complexity
-`Beeper, Boat, Bridge, Bureaucrat`
+` Bridge, Bureaucrat`
 
-`Hand_of_God, Jacket`
+`Hand_of_God`
 
-`Microphone, Movie_camera, Pencil`
-
-`Radio, Skateboard, Skirt, Telephone, Test, Ticket`
-
-`Walkie_talkie `
+` Movie_camera`
 
 ## Potentially unfinished/broken
 `Boomerang, Hat, Instant_object, Security Device, Stereo`
@@ -65,5 +61,13 @@ Please check the Types/Classes listed below to see whether a priority class is c
 `Tape, Jukebox, River, Roof`
 
 ## Never Shipped (missing from C64 data)
-`Car, Motorcycle, Truck`
+`Beeper, Boat`
+
+`Car, Jacket, Microphone, Motorcycle`
+
+`Pencil, Radio`
+
+`Skateboard, Skirt, Telephone, Test, Ticket, Truck`
+
+`Walkie_talkie`
  
