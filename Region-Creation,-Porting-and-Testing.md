@@ -10,12 +10,15 @@ To use Regionator you must have the following installed in your build environmen
 * [Python](https://www.python.org/)
 * [Python Package Index](https://pypi.python.org/pypi/pip) (aka PIP)
 * [PyParsing](https://sourceforge.net/projects/pyparsing/)
+* [PyYAML] (http://pyyaml.org/)
 
 Ubuntu users can use the following commands to set up the necessary stuff for the operation of the Regionator.
 
 `sudo apt-get install python-pip`
 
 `sudo pip install pyparsing`
+
+`sudo pip install pyyaml`
 
 Once these have been installed, change to the regionator directory if you aren't already there and type the following:
 
