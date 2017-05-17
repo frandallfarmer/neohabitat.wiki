@@ -11,14 +11,14 @@ class_amulet, class_aquarium, class_atm, class_avatar, class_bag, class_ball, cl
 `Region, Avatar, Tokens, Fountain, *magical*` **These classes are complex and are being worked on incrementally. They are to be kept operational at all times and no pull request that breaks these will be accepted.**
 
 ## Complete
-`Amulet, Atm, Bag, Bed, Book, Bottle, Box, Building, Bush, Chair, Club, Chest, Coke_machine, Countertop, Compass, Countertop, Couch, Die, Display_case, Door, Dropbox, Drugs, Elevator, Escape_dev, Fake_gun, Fence, Flag, Flat, Fortune_machine, Garbage_can, Gemstone, Ghost, Glue, Ground, Gun, Head, Hole, Hot_tub, House_cat, Knick_knack, Knife, Key, Magic_immobile (aka Switch)  Magic_staff, Magic_wand, Matchbook, Pawn_machine, Paper, Picture, Plant, Plaque, Pond, Ring, Rock, Roof, Safe, Sex_changer, Short_sign, Shovel, Sign, Sky, Spray_can, Street, Stun_gun, Super_trapezoid, Table, Trapezoid, Teleport, Tree, Vendo_front, Vendo_inside, Wall, Window, Windup_toy`
+`Amulet, Atm, Bag, Bed, Book, Bottle, Box, Building, Bush, Chair, Club, Chest, Coke_machine, Countertop, Compass, Countertop, Couch, Crystal_ball, Die, Display_case, Door, Dropbox, Drugs, Elevator, Escape_dev, Fake_gun, Fence, Flag, Flat, Fortune_machine, Garbage_can, Gemstone, Ghost, Glue, Ground, Gun, Head, Hole, Hot_tub, House_cat, Knick_knack, Knife, Key, Magic_immobile (aka Switch), Magic_lamp, Magic_staff, Magic_wand, Matchbook, Pawn_machine, Paper, Picture, Plant, Plaque, Pond, Ring, Rock, Roof, Safe, Sex_changer, Short_sign, Shovel, Sign, Sky, Spray_can, Street, Stun_gun, Super_trapezoid, Table, Trapezoid, Teleport, Tree, Vendo_front, Vendo_inside, Wall, Window, Windup_toy`
 
 --- 
 All of the Types/Classes above are suitable for use in regions in outward facing NeoHabitat server deployments
 
 ## Remaining Types/Classes
 
-`Aquarium, Ball, Changomatic, Crystal_ball, Frisbee, Game_piece, Grenade, Magic_lamp, Sensor`
+`Aquarium, Ball, Changomatic, Frisbee, Game_piece, Grenade, Sensor`
 
 ## Blocked [Reason]
 `Mailbox [Text Support]`
