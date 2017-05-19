@@ -1,10 +1,8 @@
 # Was there any press coverage on Habitat back in the day?
 
-Yes! Especially since LucasFilm Games' parent company - LucasFilm Ltd. - was so well known for the StarWars movies.
+Yes! Especially since LucasFilm Games' parent company - LucasFilm Ltd. - was so well known for the Star Wars movies.
 
-Many Commodore magazines back in the day ran articles on Habitat.
-
-Today, thanks to archiving efforts, many scans of Commodore magazines can be found online.
+Many Commodore magazines back in the day ran articles on Habitat. Today, thanks to archiving efforts, many scans of Commodore magazines can be found online.
 
 **Habitat Articles**
 
@@ -25,20 +23,15 @@ Today, thanks to archiving efforts, many scans of Commodore magazines can be fou
 # What about videos?
 YouTube has a few Habitat / Club Caribe related videos.
 
-Q-Link / LucasFilm Habitat promotional video - Circa 1986:
-https://www.youtube.com/watch?v=VVpulhO3jyc
+[Q-Link / LucasFilm Habitat promotional video - Circa 1986](https://www.youtube.com/watch?v=VVpulhO3jyc)
 
-LucasFilm 1987 Company Meeting (Features Habitat along with other LucasFilm games)
-https://www.youtube.com/watch?v=UWI8f9QpnR8
+[LucasFilm 1987 Company Meeting (Features Habitat along with other LucasFilm games)](https://www.youtube.com/watch?v=UWI8f9QpnR8)
 
-Live footage of Habitat from summer of 1988:
-https://www.youtube.com/watch?v=KTtIzLZGNLw
+[Live footage of Habitat from summer of 1988](https://www.youtube.com/watch?v=KTtIzLZGNLw)
 
-Live footage of Habitat / Club Caribe from Summer of 1988:
-https://www.youtube.com/watch?v=l7KwdqyyUO8
+[Live footage of Habitat / Club Caribe from Summer of 1988](https://www.youtube.com/watch?v=l7KwdqyyUO8)
 
-LGR Tech Tales - Quantum Link: Origins of AOL (Mentions Habitat) 
-https://www.youtube.com/watch?v=x7jLBOIvxhg
+[LGR Tech Tales - Quantum Link: Origins of AOL (Mentions Habitat)](https://www.youtube.com/watch?v=x7jLBOIvxhg)
 
 # What about other places online that have Habitat info?
 
