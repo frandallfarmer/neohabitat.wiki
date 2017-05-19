@@ -1,4 +1,4 @@
-#Information and links on general Q-Link / Habitat / Club Caribe history
+# Information and links on general Q-Link / Habitat / Club Caribe history
 
 ## 1988 Lucasfilm/Fujitsu Tech Transfer Documentation
 [Habitat Tech Transfer (pdf)](https://github.com/frandallfarmer/neohabitat/blob/master/docs/historical/Habitat_Tech_Transfer_FULL.pdf)
@@ -9,7 +9,7 @@
 <a href="https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/historical/The_Habitat_Message_Packet.png"><img src="https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/historical/The_Habitat_Message_Packet.png" alt="The Habitat Message Packet" width=150px/></a>
 <a href="https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/historical/Habitat_Standard_Patterns.png"><img src="https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/historical/Habitat_Standard_Patterns.png" alt="Habitat Standard Patterns" width=150px/></a>
 
-##Links
+## Links
 
 | Website Name | URL | About |
 |--------------|-----|---------|
