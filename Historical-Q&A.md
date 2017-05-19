@@ -22,3 +22,7 @@ It was Janet Hunter, the lead developer on the Q-Link side, who on a whim named 
 ## Was it always planned that the Ghost class would be so restrictive? Or was there ever a plan to add the ability to interact more as a ghost at a later date? (For example, the ability to send ESP as a Ghost)
 
 **Randy**: They were originally intended only as a work around for traffic jams, hence the limited options. I revisited those choices when designing WorldsAway. Special consideration was given to Habitat beta feedback.
+
+## How were Habitat regions usually created back in development? Was Fred always the tool of choice or did some people write riddle/griddle by hand to build regions, upload and test?
+
+**Randy**: FRED was the way - it let us move the objects around and change state in an entirely offline environment, then just suck the data (via fastlink) into griddle (I think it was griddle). Things like super_traps might have required more iteration, I'm not sure.
