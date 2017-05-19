@@ -4,6 +4,9 @@ Here you will find notes on the creation of new regions, the translation of orig
 Coming soon
 
 # Region Porting using Regionator
+
+Regionator is a tool that converts riddle format region files into JSON for use in Neohabitat. Riddle was the format used in Habitat for region creation and we have an archive of these files from the original world. Regionator is handy for translating these into something usable for our project.
+
 To use Regionator you must have the following installed in your build environment:
 
 * [Python](https://www.python.org/)
