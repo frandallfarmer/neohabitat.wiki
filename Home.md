@@ -1,4 +1,4 @@
-#Neoclassical Habitat Server Project Wiki
+# Neoclassical Habitat Server Project Wiki
 
 * If you want to try it out: See the detailed instructions in the [README.md](https://github.com/frandallfarmer/neohabitat/blob/master/README.md)
 * [Developers Documentation](https://github.com/frandallfarmer/neohabitat/wiki/Developers-Documentation)
