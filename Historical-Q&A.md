@@ -18,3 +18,7 @@ Here are a selection of questions and answers from the Neohabitat slack, answere
 **Chip**: Yes. The Hatchery may actually have been the first thing that worked on the server side, because it was a prerequisite to having avatars to associate with Q-Link user accounts.
 
 It was Janet Hunter, the lead developer on the Q-Link side, who on a whim named it the Hatchery, thus yielding the conceit that avatars are hatched rather than born. I regard this as a major creative contribution to the Habitat world’s backstory.
+
+## Was it always planned that the Ghost class would be so restrictive? Or was there ever a plan to add the ability to interact more as a ghost at a later date? (For example, the ability to send ESP as a Ghost)
+
+**Randy**: They were originally intended only as a work around for traffic jams, hence the limited options. I revisited those choices when designing WorldsAway. Special consideration was given to Habitat beta feedback.
