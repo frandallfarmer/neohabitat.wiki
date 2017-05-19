@@ -1,8 +1,8 @@
 [NeoHabitat Web Page](http://neohabitat.org)
 
-#API Documents for NeoHabitat
+# API Documents for NeoHabitat
 
-* ###Get, Run and Develop NeoHabitat
+* ### Get, Run and Develop NeoHabitat
   * Play <i>Neo</i>Habitat: [Getting Started](https://github.com/frandallfarmer/neohabitat/blob/master/docs/getting_started.md)
     * UI [Quick Reference](https://github.com/frandallfarmer/neohabitat/wiki/Habitat-Quick-Reference)
     * [Habitat Manual](https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/historical/Habitat_Manual_1988.pdf)
@@ -12,13 +12,13 @@
     * [Developer Installation/Build Instructions](https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/getting_started.md) - current supports: Docker, Vagrant and Eclipse
     * Join the [NeoHabitat Slack](http://slack.neohabitat.org) We make up the documentation gap.
 
-* ###The Work
+* ### The Work
  * [The Lessons of Lucasfilm's Habitat](http://www.fudco.com/chip/lessons.html) I primer on the project. Read this.
  * [Issues](https://github.com/frandallfarmer/neohabitat/issues) If you want to work on priority items, take one of these.
  * [Habitat Object Types/Classes - Current Status](Habitat-Types-aka-NeoHabitat-Classes)
  * [How to port a PL1 Habitat Type to a NeoHabitat "Elko Mod" Java Class](Notes-translating-Habitat-Object-Types)
 
-* ###Platform and Toolchain Documentation
+* ### Platform and Toolchain Documentation
  * [API Root <small> (javadoc)</small>](https://frandallfarmer.github.io/neohabitat-doc/docs/apidocs/index.html) includes all java components.
   * [org.made.neohabitat](https://frandallfarmer.github.io/neohabitat-doc/docs/apidocs/org/made/neohabitat/package-summary.html) interfaces &amp; superclasses for the Neohabitat mod-objects
   * [org.made.neohabitat.mods](https://frandallfarmer.github.io/neohabitat-doc/docs/apidocs/org/made/neohabitat/mods/package-summary.html) Neohabitat Class-Mods for regions, avatars, and all the rest
@@ -27,7 +27,7 @@
  * [beta.list](https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/historical/beta.list) [new.list](https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/historical/new.list), the resource lists of all the classes and the offsets to their resources. aka the `style` list. See [Object_data](https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/historical/Object_data) should help with `gr_state` data per image, check and habitat source archive for more. We are uncertain which of [beta|new].list is accurate for the available database.
  * [How to set Patterns/Colors](https://github.com/frandallfarmer/neohabitat/wiki/Notes-on-Setting-Habitat-Patterns-and-Colors)
 
-* ###Supporting Platform and Tools
+* ### Supporting Platform and Tools
  * [Q-Link Reloaded, NeoHabitat fork](https://github.com/frandallfarmer/qlink) handles legacy xmit protocol and QLink front door/registration
  * [Manual/Docs for Elko](http://fudco.github.io/Elko/), the open source platform underpinning the Neoclassical Habitat Server Project
 
