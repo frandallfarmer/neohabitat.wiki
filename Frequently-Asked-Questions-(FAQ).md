@@ -1,4 +1,4 @@
-**WAS THERE ANY PRESS COVERAGE ON HABITAT BACK IN THE DAY?**
+# Was there any press coverage on Habitat back in the day?
 
 Yes! Especially since LucasFilm Games' parent company - LucasFilm Ltd. - was so well known for the StarWars movies.
 
@@ -26,8 +26,7 @@ http://archive.org/stream/cvg-magazine-067/CVG_067_May_1987#page/n77/mode/2up
 _Also here is an article on Club Caribe from the Nov. 1989 issue of Run Magazine:_
 https://archive.org/stream/run-magazine-71/Run_Issue_71_1989_Nov#page/n51
 
-**WHAT ABOUT VIDEOS?**
-
+# What about videos?
 YouTube has a few Habitat / Club Caribe related videos.
 
 Q-Link / LucasFilm Habitat promotional video - Circa 1986:
@@ -45,7 +44,7 @@ https://www.youtube.com/watch?v=l7KwdqyyUO8
 LGR Tech Tales - Quantum Link: Origins of AOL (Mentions Habitat) 
 https://www.youtube.com/watch?v=x7jLBOIvxhg
 
-**WHAT ABOUT OTHER PLACES ON THE INTERNET WITH HABITAT INFO?**
+# What about other places online that have Habitat info?
 
 *The C64 Games That Weren't Site has a page on Habitat. -- Though they might have to take it off soon, now that Habitat is being re-born. ;-) 
 
@@ -86,8 +85,7 @@ http://vzn.eddcoates.com/clubcaribe/index.html
 
 https://textfiles.meulie.net/artifacts/Large%20Commercial%20Networks/Quantum%20Link/The%20Squirrel's%20Nest%20-%20Remembering%20Q-Link%20(071904)(Archive)/www2.ari.net/jpurkey/caribe.html
 
-**WHAT ARE SOME OF THE TECHNICAL DETAILS OF THE COMMODORE 64 COMPUTER THAT HABITAT WAS DESIGNED FOR?**
-
+# What are some of the technical details of the Commodore 64 computer that Habitat was designed for?
 Habitat is truly an amazing technical feat when you consider that it was all stuffed into a Commodore 64, which is a 64K computer running at 1 MHZ!
 
 The Commodore 64 (C64) was released in 1982 by Commodore Business Machines and became the most popular home computer of the 1980's. For most of the 1980's, the C64 platform was the entertainment standard, many games were designed on the C64 first and then ported to other machines later. Even though it was not the most powerful computer at the time, it was considered a low-end machine even in 1986, considering its popularity and its large user base, it was only natural that Habitat would be developed on the C64.
@@ -123,7 +121,7 @@ So on one hand, the VIC II was pretty impressive for its day - remember at this 
 *Up to four drives can be "daisy-chained" together
 *The 1541 drive is notorious for being slow - this is because of a cost saving measure by Commodore where they slowed the transfer rate between the drive and the computer in the standard DOS routines *By 1985-1986, most commercial games and programs used "fast-loaders" which are custom disk access routines designed to communicate with the drive faster (Habitat uses a custom "fast-loader" for faster disk access)
 
-**WHAT ARE SOME OF THE TECHNICAL DETAILS OF HABITAT?**
+# What are some of the technical details of Habitat?
 
 *Avatars are drawn directly on the bitmap screen. This is why avatars have a limited color palette.
 
