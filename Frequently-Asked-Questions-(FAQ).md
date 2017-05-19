@@ -8,23 +8,18 @@ Today, thanks to archiving efforts, many scans of Commodore magazines can be fou
 
 _Here are some links to Habitat articles from back in the day:_
 
-Ahoy! - Nov. 1986
-https://archive.org/stream/ahoy-magazine-35/Ahoy_35_November_1986#page/n43
+[Ahoy! - Nov. 1986](https://archive.org/stream/ahoy-magazine-35/Ahoy_35_November_1986#page/n43)
 
-Commodore Microcomputers - Nov/Dec 1986:
-https://archive.org/stream/Commodore_Microcomputers_Volume_7_Number_6_Issue_44_1986-11_Commodore_US#page/n115/mode/2up
+[Commodore Microcomputers - Nov/Dec 1986](https://archive.org/stream/Commodore_Microcomputers_Volume_7_Number_6_Issue_44_1986-11_Commodore_US#page/n115/mode/2up)
 
-Compute! - Oct. 1986:
-https://archive.org/stream/1986-10-compute-magazine/Compute_Issue_077_1986_Oct#page/n33
+[Compute! - Oct. 1986](https://archive.org/stream/1986-10-compute-magazine/Compute_Issue_077_1986_Oct#page/n33)
 
-Run - Nov. 1986:
-https://archive.org/stream/run-magazine-32/Run_Issue_32_1986_Aug#page/n25
+[Run - Nov. 1986](https://archive.org/stream/run-magazine-32/Run_Issue_32_1986_Aug#page/n25)
 
-CVG Magazine - Interview with Chip Morningstar - May 1987:
-http://archive.org/stream/cvg-magazine-067/CVG_067_May_1987#page/n77/mode/2up
+[CVG Magazine - Interview with Chip Morningstar - May 1987](http://archive.org/stream/cvg-magazine-067/CVG_067_May_1987#page/n77/mode/2up)
 
-_Also here is an article on Club Caribe from the Nov. 1989 issue of Run Magazine:_
-https://archive.org/stream/run-magazine-71/Run_Issue_71_1989_Nov#page/n51
+Club Caribe articles:
+[Nov. 1989 issue of Run Magazine](https://archive.org/stream/run-magazine-71/Run_Issue_71_1989_Nov#page/n51)
 
 # What about videos?
 YouTube has a few Habitat / Club Caribe related videos.
