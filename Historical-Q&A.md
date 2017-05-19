@@ -1,0 +1,15 @@
+Here are a selection of questions and answers from the Neohabitat slack, answered by the folks who were directly involved with the development of Habitat.
+
+## What is the image from? A concept art picture? It is too high of a resolution to be from the C64.
+![Habitat](http://www.fudco.com/chip/habitat.gif)
+
+Randy: This is a retouched screen shot, distributed as part of a press kit about Lucasfilm's Habitat. Chip might be able to provide details of exactly how it was created, but I do know we captured pixel-perfect images using our FastLink technology - there were screen dumps that were not distorted. I don't ever use this image. Though it is finer resolution, at least it is color-true. There are shots of shark-headed people in purple jumpsuits that we much more synthetic (and colorful).
+
+![Habitat](http://www.renoproject.org/habitat/habitatdemo.jpg)
+
+Chip: The very sharp picture above was done to produce an illustration for the print version of The Lessons of Lucasfilm's Habitat. It started out as a photograph shot off of a CRT of the live game, but going from CRT->photo->prepress resulted in a really crappy image. So I manually cleaned it up in Studio 8. I tried to preserve the pixel boundaries accurately, but since it was a manual edit this was less than perfect.
+
+Randy: How was the tracksuit sharks image made? Do you recall?
+
+Chip: I think the tracksuit sharks image was done by hand by Gary.
+
