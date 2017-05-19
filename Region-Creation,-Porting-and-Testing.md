@@ -1,10 +1,10 @@
-#Region Creation, Porting and Testing
+# Region Creation, Porting and Testing
 Notes on the creation of new regions, the translation of original Habitat regions and testing of said regions.
 
-#Region Creation
+# Region Creation
 Coming soon
 
-#Region Porting using Regionator
+# Region Porting using Regionator
 To use Regionator you must have the following installed in your build environment:
 
 * [Python](https://www.python.org/)
@@ -28,11 +28,7 @@ Replacing "yourRegionName.rdl" with the name of the source file which should be 
 
 You now have a converted Riddle file in JSON format. You should always manually check the output however as regionator is currently incomplete and may parse certain fields incorrectly.
 
-**Classes that commonly have parsing issues are (as of 02/16/2017):**
-
-`Door, Ground, Super Trapezoid, Trapezoid`
-
-#Region Testing
+# Region Testing
 To test a region that you have created, we recommend the use of Telko to test the region with bots without logging in to speed up the process.
 
 Perform the following commands inside your neohabitat VM:
@@ -49,7 +45,7 @@ Perform the following commands inside your neohabitat VM:
 * If you have problems (black screen, no avatars, broken graphics) something is wrong - check your db entries and the logs.
 * If you are still struggling, come visit us in [Slack](http://neohabitat.slack.com) and we'll try our best to help.
 
-#Logging
+# Logging
 If you are using a Docker or Vagrant build, you can use the following instructions to get logging working. We highly recommend having both Elko and Bridge output running at all time. If you do run into issues and need help troubleshooting, these will be major time savers.
 
 * SSH into your virtual machine
