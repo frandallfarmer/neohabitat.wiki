@@ -6,7 +6,7 @@ Many Commodore magazines back in the day ran articles on Habitat.
 
 Today, thanks to archiving efforts, many scans of Commodore magazines can be found online.
 
-_Here are some links to Habitat articles from back in the day:_
+**Habitat Articles**
 
 [Ahoy! - Nov. 1986](https://archive.org/stream/ahoy-magazine-35/Ahoy_35_November_1986#page/n43)
 
@@ -18,7 +18,7 @@ _Here are some links to Habitat articles from back in the day:_
 
 [CVG Magazine - Interview with Chip Morningstar - May 1987](http://archive.org/stream/cvg-magazine-067/CVG_067_May_1987#page/n77/mode/2up)
 
-Club Caribe articles:
+**Club Caribe Articles**
 
 [Nov. 1989 issue of Run Magazine](https://archive.org/stream/run-magazine-71/Run_Issue_71_1989_Nov#page/n51)
 
