@@ -27,8 +27,8 @@ While pressing the **Fire** button:
 CTRL-Keys
 =========
 
-| CTRL-Key | Posture                 |
-|---|---|---|
+| **CTRL-Key** | Posture                 |
+|---|---|
 | CTRL-1   | Wave Hand               |
 | CTRL-2   | Point                   |
 | CTRL-3   | Hold Out Hands          |
