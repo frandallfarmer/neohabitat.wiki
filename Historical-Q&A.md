@@ -13,3 +13,8 @@ Here are a selection of questions and answers from the Neohabitat slack, answere
 
 **Chip**: I think the tracksuit sharks image was done by hand by Gary.
 
+## Did Habitat ever have a fully functioning Hatchery? I see mention of it in the code and definitely saw it in use for Caribe but no idea about Habitat
+
+**Chip**: Yes. The Hatchery may actually have been the first thing that worked on the server side, because it was a prerequisite to having avatars to associate with Q-Link user accounts.
+
+It was Janet Hunter, the lead developer on the Q-Link side, who on a whim named it the Hatchery, thus yielding the conceit that avatars are hatched rather than born. I regard this as a major creative contribution to the Habitat world’s backstory.
