@@ -1,6 +1,6 @@
-#Porting a Habitat Type to NeoHabitat
+# Porting a Habitat Type to NeoHabitat
 
-0) Assumes you have a fully functional test environment up and stable and that you have [selected a Habitat Object Type from the list to work on.](Habitat-Types-aka-NeoHabitat-Classes)
+To port an object class, this guide assumes you have a fully functional test environment up and stable and that you have [selected a Habitat Object Type from the list to work on.](Habitat-Types-aka-NeoHabitat-Classes)
 
 ## Modify Server Code
 
