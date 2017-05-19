@@ -1,5 +1,6 @@
 
-Habitat graphics 2-bits per pixel: Blue, Black, [Skin], and [Wild]
+Habitat graphics 2-bits per pixel:
+Blue, Black, [Skin], and [Wild]
 
 [Skin] is usually Light Red, and can only be changed locally on the client under user control. ALL [Skin] pixels are the same color.
 
