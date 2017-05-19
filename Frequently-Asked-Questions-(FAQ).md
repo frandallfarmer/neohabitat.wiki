@@ -19,6 +19,7 @@ _Here are some links to Habitat articles from back in the day:_
 [CVG Magazine - Interview with Chip Morningstar - May 1987](http://archive.org/stream/cvg-magazine-067/CVG_067_May_1987#page/n77/mode/2up)
 
 Club Caribe articles:
+
 [Nov. 1989 issue of Run Magazine](https://archive.org/stream/run-magazine-71/Run_Issue_71_1989_Nov#page/n51)
 
 # What about videos?
