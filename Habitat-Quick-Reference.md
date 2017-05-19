@@ -22,7 +22,7 @@ While pressing the **Fire** button:
 | F2               | Toggle Region Change Music | Toggles the region changing music on and off.|                                     |
 | F3 & F4              | Who’s Here?                | Displays the list of the last few avatars that logged into Habitat. |
 | F5 & F6              | Current light level/heap   | Displays regions light level and current heap size. |
-| F7               | Help                       | Displays the help text of the object you are pointing at.<br> Displays the identity of the avatar you are pointing at.<br> Displays the key number of the key you are pointing at. |
+| F7               | Help                       | Displays the help text of the object you are pointing at.<br><br> Displays the identity of the avatar you are pointing at.<br><br> Displays the key number of the key you are pointing at. |
 | F8               | Current Build              | Displays information on the current server build you are using. |
 
 CTRL-Keys
