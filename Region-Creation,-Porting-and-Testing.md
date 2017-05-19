@@ -1,5 +1,4 @@
-# Region Creation, Porting and Testing
-Notes on the creation of new regions, the translation of original Habitat regions and testing of said regions.
+Here you will find notes on the creation of new regions, the translation of original Habitat regions and testing of said regions.
 
 # Region Creation
 Coming soon
