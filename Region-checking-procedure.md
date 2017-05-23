@@ -15,6 +15,8 @@ When you press F7 on the ground, you get a message telling you the name of the r
 
 * **Doors**
 
+![connections](http://www.renoproject.org/habitat/doors.gif)
+
 Is the door in the region open or locked? If it's locked, is it meant to be? Check where the door is meant to be connected to and make sure that it works.
 
 * **Vending Machines**
