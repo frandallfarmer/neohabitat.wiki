@@ -9,6 +9,8 @@ Is the region linked up to the correct places? Does it make sense logically? Or 
 
 * **Region Help**
 
+![regionhelp](http://www.renoproject.org/habitat/regionhelp.png)
+
 When you press F7 on the ground, you get a message telling you the name of the region, the direction to the nearest town and the direction to the nearest teleporter. We need to make sure everything is named appropriately and has the correct port_dir and town_dir.
 
 * **Doors**
