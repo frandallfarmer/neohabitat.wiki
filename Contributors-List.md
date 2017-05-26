@@ -10,5 +10,6 @@
 | Matt Post | Rassilon | Graphic Designer, Preferred the 90s Internet! |
 | Benj Edwards | RedWolf | Tech historian, journalist, tester |
 | Ricky Derocher | Ricky | Tester & FAQ Wrangler |
+| Jason Goodman | Sagan | Contributor, breaks everything |
 
 ADD YOURSELF!
