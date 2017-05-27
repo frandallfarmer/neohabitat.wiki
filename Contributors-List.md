@@ -11,5 +11,6 @@
 | Benj Edwards | RedWolf | Tech historian, journalist, tester |
 | Ricky Derocher | Ricky | Tester & FAQ Wrangler |
 | Jason Goodman | Sagan | Contributor, breaks everything |
+| Gary Lake | Brataccas | C64 Coder |
 
 ADD YOURSELF!
