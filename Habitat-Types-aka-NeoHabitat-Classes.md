@@ -11,7 +11,7 @@ class_amulet, class_aquarium, class_atm, class_avatar, class_bag, class_ball, cl
 `Region, Avatar, Tokens, Fountain, *magical*` **These classes are complex and are being worked on incrementally. They are to be kept operational at all times and no pull request that breaks these will be accepted.**
 
 ## Complete
-`Amulet, Aquarium (lite), Atm, Bag, Ball, Bed, Book, Bottle, Box, Building, Bush, Chair, Changomatic, Club, Chest, Coke_machine, Countertop, Compass, Countertop, Couch, Crystal_ball, Die, Display_case, Door, Dropbox, Drugs, Elevator, Escape_dev, Fake_gun, Fence, Flag, Flat, Flashlight, Floor_lamp, Fortune_machine, Frisbee, Game_piece, Garbage_can, Gemstone, Ghost, Glue, Ground, Gun, Head, Hole, Hot_tub, House_cat, Knick_knack, Knife, Key, Magic_immobile (aka Switch), Magic_lamp, Magic_staff, Magic_wand, Movie_camera, Matchbook, Pawn_machine, Paper, Picture, Plant, Plaque, Pond, Ring, Rock, Roof, Safe, Sex_changer, Short_sign, Shovel, Sign, Sky, Spray_can, Street, Streetlamp, Stun_gun, Super_trapezoid, Table, Trapezoid, Teleport, Tree, Vendo_front, Vendo_inside, Wall, Window, Windup_toy`
+`Amulet, Aquarium (lite), Atm, Bag, Ball, Bed, Book, Bottle, Box, Building, Bush, Chair, Changomatic, Club, Chest, Coke_machine, Countertop, Compass, Countertop, Couch, Crystal_ball, Die, Display_case, Door, Dropbox, Drugs, Elevator, Escape_dev, Fake_gun, Fence, Flag, Flat, Flashlight, Floor_lamp, Fortune_machine, Frisbee, Game_piece, Garbage_can, Gemstone, Ghost, Glue, Ground, Gun, Head, Hole, Hot_tub, House_cat, Knick_knack, Knife, Key, Magic_immobile (aka Switch), Magic_lamp, Magic_staff, Magic_wand, Mailbox, Movie_camera, Matchbook, Pawn_machine, Paper, Picture, Plant, Plaque, Pond, Ring, Rock, Roof, Safe, Sex_changer, Short_sign, Shovel, Sign, Sky, Spray_can, Street, Streetlamp, Stun_gun, Super_trapezoid, Table, Trapezoid, Teleport, Tree, Vendo_front, Vendo_inside, Wall, Window, Windup_toy`
 
 --- 
 All of the Types/Classes above are suitable for use in regions in outward facing NeoHabitat server deployments
@@ -19,9 +19,6 @@ All of the Types/Classes above are suitable for use in regions in outward facing
 ## Remaining Types/Classes
 
 `Grenade, Sensor`
-
-## Blocked [Reason]
-`Mailbox [Text Support]`
 
 ## Unknown Complexity
 `Bridge, Bureaucrat, Hand_of_God`
