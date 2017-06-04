@@ -11,13 +11,14 @@ To port an object class, this guide assumes you have a fully functional test env
 
 2) create a java class in `org.made.habitat.mods` using the Java standard class name conventions (capitalizing the first character)
 
-2a) Find the `org.made.habitat` superclass that best applies for the inherited functionality for this habitat type.
-
-	Example: public class Table extends Openable {
+    1) Find the `org.made.habitat` superclass that best applies for the inherited functionality for this habitat type.
+	
+          Example: `public class Table extends Openable {`
 
 3) Copy the publics in the first block from an existing Mod, and customize them with the appropriate values from the `.pl1` file.
 
 	Example:
+```java
 	public int      HabitatClass 	 () { return CLASS_TABLE; } // See Constants.java
 	public String   HabitatModName	 () { return "Table"; }
 	public int      capacity         () { return 5; }
@@ -25,9 +26,11 @@ To port an object class, this guide assumes you have a fully functional test env
 	public boolean  known            () { return true; }
 	public boolean  opaque_container () { return false; }
 	public boolean  filler           () { return false; }
+```
 
 4) Implement the Constructor (using `@JSONMethod`), encode, and decode methods. Don't forget to declare and copy out any instance variables.
 	
+```java
 	@JSONMethod({ "style", "x", "y", "orientation", "gr_state", "open_flags", "key_lo", "key_hi" })  
 	public Box(OptInteger style, OptInteger x, OptInteger y, 
 			OptInteger orientation, OptInteger gr_state,
@@ -41,14 +44,17 @@ To port an object class, this guide assumes you have a fully functional test env
 	    result.finish();
 	    return result;
 	}
-    
+```
+
 5) Implement any custom verbs, based on behaviors defined in the .`pl1` file.
 
 	Example:
+```java
 	@JSONMethod({"someInt", "someString"})
 	public void VERBNAME (User from, OptInteger someInt, OptString someString) {
 	    /** behavior code here, referencing someInt.value() and someString.value() */
 	}
+```
 
 6) Make sure it compiles.
 
@@ -58,11 +64,14 @@ To port an object class, this guide assumes you have a fully functional test env
 7) Add the class to the classes-habitat.json "classes" table:
 
 	Example:
+```json
 		{ "type": "class", "tag": "Table", "name": "org.made.habitat.mods.Table"},
+```
 
 8) Create an item to put in a context-region someplace, setting the appropriate state variables.
 
 	Example [a table placed in "context-test", stored in the file "item-table.json"]:
+```json
 	{
 		"type": "item",
 		"ref": "item-table",
@@ -83,7 +92,8 @@ To port an object class, this guide assumes you have a fully functional test env
 			}
 		]
 	}
-	
+```
+
 9) Stop any running server. Execute 'refresh.sh' which will load all the .json files in the current directory into the MongoDB.
 
 10) Start the server to confirm that the` classes-habitat` loads. Use `Telko.js` or `Telnet` to login to the server to the `test-region` and make sure that the server is loading the new item correctly.
@@ -95,15 +105,18 @@ NOTE: There is still more work to do, and most likely the C64 client won't yet l
 11) Working in `Habitat2Elko.js` - add an encoding function for the new class to `encodeState()`, translating any json state variables to bytes.
 
 	Example
+```js
 	var encodeState = {
 		...
 		Table: function (state, container, buf) { return (this.openable(state, container, buf)); },
 		...
 	}
+```
 
 12) Working in `hcode.js` - add an object to handle the legal client messages for this type. See the `Class_Table[]` assignments in the .pl1 file.
 
 	Example:
+```js
 	this.Table	= { 		
 		clientMessages: {
 			0:{ op:"HELP" },
@@ -111,10 +124,12 @@ NOTE: There is still more work to do, and most likely the C64 client won't yet l
 			5:{ op:"OPENCONTAINER" }
 		}
 	};
+```
 
 13) Working in `hcode.js` - add synchronous message encoders/decoders for any messages that this mod/type uses that aren't already coded...
 
 	Example:
+```js
 	this.translate = {
 			...
 			VERBNAME:     {
@@ -128,11 +143,12 @@ NOTE: There is still more work to do, and most likely the C64 client won't yet l
 			},
 			...
 	}
-		
+```	
 
 14) Working in `hcode.js` - define any missing asynchronous message handlers using a similar method, but only `toClient`.
 
 	Example:
+```js
 	this.SERVER_OPS = {
 		...
 		"WALK$": {
@@ -145,7 +161,8 @@ NOTE: There is still more work to do, and most likely the C64 client won't yet l
 		},
 		...
 	}
-	
+```
+
 15) You should be finished. Test by bringing up server and bridge. First connect with a `Telko.js` connection to see if there are any errors.
 
 16) Reset and connect with the C64 client and try out your new object/verbs. Test with `Telko.js` clients as observers. Test with `Telko.js` clients generating the new events.
