@@ -12,5 +12,6 @@
 | Ricky Derocher | Ricky | Tester & FAQ Wrangler |
 | Jason Goodman | Sagan | Contributor, breaks everything |
 | Gary Lake | Brataccas | C64 Coder |
+| Christian A. Schiller | Goethe | "Real C64" tester |
 
 ADD YOURSELF!
