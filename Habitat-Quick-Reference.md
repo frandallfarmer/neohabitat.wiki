@@ -8,8 +8,8 @@ While pressing the **Fire** button:
 |---|---|---|
 | UP | GO  | Moves your avatar to the area of the screen your cursor is pointing to. <BR>Makes your avatar walk through the door you are pointing at.<br>When activated at edge of any region, your avatar will walk to the neighboring region if one exists. |
 | DOWN                   | DO           | **DO** activates the object you are pointing at. It also selects any menu item you are pointing at.|
-| LEFT                   | PUT          | Places any object in your hand at the location, Avatar, or container you are pointing at, or puts the object from your hand into your pocket when pointing at your Avatar.|
-| RIGHT                  | GET          | Picks up the object that you are pointing at when not glued down, or shows the contents of your pocket when pointing at your Avatar.|
+| LEFT                   | PUT          | Places any object in your hand at the location, Avatar, or container you are pointing at, or puts the object from your hand into your pocket when pointing at your Avatar's body.|
+| RIGHT                  | GET          | Picks up the object that you are pointing at when not glued down (note, your Avatar's head is not glued down), or shows the contents of your pocket when pointing at your Avatar's body.|
 
 
 
