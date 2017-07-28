@@ -13,5 +13,6 @@
 | Jason Goodman | Sagan | Contributor, breaks everything |
 | Gary Lake | Brataccas | C64 Coder |
 | Christian A. Schiller | Goethe | "Real C64" tester |
+| Martin Brunner | Flexman | Tester (also real C64) & HowTo Contributor |
 
 ADD YOURSELF!
