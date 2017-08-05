@@ -16,5 +16,5 @@
 | Martin Brunner | Flexman | Tester (also real C64) & HowTo Contributor |
 | Taylor Nodell| nodes777 | WebDev |
 | Christian Schindler | Herpes | Area mapper |
-
+| Michael Fraley | Lucky_Strikez | Raspberry Pi Tester |
 ADD YOURSELF!
