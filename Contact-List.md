@@ -19,7 +19,7 @@ Other notable links:
 | Laser Gyro | Beta | Brian Heyboer |    ?     |  ? |   ?   |   ?   | Q-Link ID: MOSFET |
 | ~~Cenbe~~ | CC   | Glenn Holmer | gholmer |  ? | cenbe@kolabnow.com | IRC:Cenbe#c64friends@Freenode [web](https://www.lyonlabs.org/commodore/qlink/) | Informed, no interest. |
 | CCG ?     | CC   | David Zuckerman | ?  |  ? |   ?   | [web](http://members.calbar.ca.gov/fal/Member/Detail/195625) | |
-| Gary M    | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
+| Gary M    | Beta |     ?     |    ?     |  ? |   ?   |   ?   |    Populopolis Sheriff   |
 | Becky     | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | JohnD39   |  ?   | Jon Deltuvia |    ?  |  ? | qlink-update@john-deltuvia.net | johnd39@john-deltuvia.net | Runs website with contact detais |
 | Celebrindl | Beta | Scott D. Gries |  ? |  https://www.facebook.com/scott.gries |   ?   |   ?   |       |
