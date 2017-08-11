@@ -22,7 +22,7 @@ Other notable links:
 | Gary M    | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | Becky     | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | JohnD39   |  ?   | Jon Deltuvia |    ?  |  ? | qlink-update@john-deltuvia.net | johnd39@john-deltuvia.net | Runs website with contact detais |
-| Celebrindl | Beta | Scott D. Gries |  ? |  ? |   ?   |   ?   |       |
+| Celebrindl | Beta | Scott D. Gries |  ? |  https://www.facebook.com/scott.gries |   ?   |   ?   |       |
 | Caterwaul | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | OSGOOD    | Beta | Thomas Canaday |    ?     |  ? |   ?   |  518-438-8081?   | Rant Publisher |
 | Cornelius | Beta |     ?     |    ?     |  ? |   ?   |   ?   | Qlink Staff |
