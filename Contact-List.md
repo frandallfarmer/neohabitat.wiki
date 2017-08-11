@@ -26,7 +26,7 @@ Other notable links:
 | Caterwaul | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | OSGOOD    | Beta | Thomas Canaday |    ?     |  ? |   ?   |  518-438-8081?   | Rant Publisher |
 | Cornelius | Beta |     ?     |    ?     |  ? |   ?   |   ?   | Qlink Staff |
-| Greg P    | Beta | Ft. Gregory Pumroy | ? |  ? |  ?  |  https://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=27844409   | Priest: OotHW - potentially deceased |
+| ~~Greg P~~    | Beta | Ft. Gregory Pumroy | ? |  ? |  ?  |  https://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=27844409   | Priest: OotHW - potentially deceased |
 | CLB       | Beta |     ?     |    ?     |  ? | putertechn@cox.net |   ?   | Q Guide |
 | DeanD / CCG Kumi |  ?   |     ?     |    ?     |  ? | ddebolt@uwf.edu |   ?   |       |
 | ~~RJScott~~ |  Beta   |     ?     |    ?     |  ? |   ?   |   ?   | Deceased |
