@@ -33,7 +33,6 @@ Other notable links:
 | ?         | Dev | Bill Pytlovnay |  ?     |  ? |  ? |   ?   |   ?   | |
 | JWFriendly| WA | John ?  |    ?     |  ? |   ?   |   ?   |       | 
 | WertPGumby |  WA   |     ?     |    ?     |  ? |   ?   |   ?   |       |
-| BillTheGalacticHero | WA |     ?     |    ?     |  ? |   ?   |   ?   | App Hacker  |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 
 ## Active Lucasfilm's Habitat Beta Testers:
