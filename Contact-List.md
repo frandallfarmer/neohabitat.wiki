@@ -33,6 +33,8 @@ Other notable links:
 | ?         | Dev | Bill Pytlovnay |  ?     |  ? |  ? |   ?   |   ?   | |
 | JWFriendly| WA | John ?  |    ?     |  ? |   ?   |   ?   |       | 
 | WertPGumby |  WA   |     ?     |    ?     |  ? |   ?   |   ?   |       |
+| Eric ?         |  CC   |     ?     |    ?     |  ? |   ?   |   ?   |   Programmer for Club Caribe   |
+| Cindy Guberman ?         |  CC   |     ?     |    ?     |  ? |   ?   |   ?   |   Programmer for Club Caribe. Role played as Tahiba   |
 | ?         |  ?   |     ?     |    ?     |  ? |   ?   |   ?   |       |
 
 ## Active Lucasfilm's Habitat Beta Testers:
