@@ -11,19 +11,13 @@ class_amulet, class_aquarium, class_atm, class_avatar, class_bag, class_ball, cl
 `Region, Avatar, Tokens, Bureaucrat, Fountain, *magical*` **These classes are complex and are being worked on incrementally. They are to be kept operational at all times and no pull request that breaks these will be accepted.**
 
 ## Complete
-`Amulet, Aquarium (lite), Atm, Bag, Ball, Bed, Book, Bottle, Box, Bridge, Building, Bush, Chair, Changomatic, Club, Chest, Coke_machine, Countertop, Compass, Countertop, Couch, Crystal_ball, Die, Display_case, Door, Dropbox, Drugs, Elevator, Escape_dev, Fake_gun, Fence, Flag, Flat, Flashlight, Floor_lamp, Fortune_machine, Frisbee, Game_piece, Garbage_can, Gemstone, Ghost, Glue, Grenade, Ground, Gun, Head, Hole, Hot_tub, House_cat, Knick_knack, Knife, Key, Magic_immobile (aka Switch), Magic_lamp, Magic_staff, Magic_wand, Mailbox, Movie_camera, Matchbook, Pawn_machine, Paper, Picture, Plant, Plaque, Pond, Ring, Rock, Roof, Safe, Sex_changer, Short_sign, Shovel, Sign, Sky, Spray_can, Street, Streetlamp, Stun_gun, Super_trapezoid, Table, Trapezoid, Teleport, Tree, Vendo_front, Vendo_inside, Wall, Window, Windup_toy`
+`Amulet, Aquarium (lite), Atm, Bag, Ball, Bed, Book, Bottle, Box, Bridge, Building, Bush, Chair, Changomatic, Club, Chest, Coke_machine, Countertop, Compass, Countertop, Couch, Crystal_ball, Die, Display_case, Door, Dropbox, Drugs, Elevator, Escape_dev, Fake_gun, Fence, Flag, Flat, Flashlight, Floor_lamp, Fortune_machine, Frisbee, Game_piece, Garbage_can, Gemstone, Ghost, Glue, Grenade, Ground, Gun, Head, Hole, Hot_tub, House_cat, Knick_knack, Knife, Key, Magic_immobile (aka Switch), Magic_lamp, Magic_staff, Magic_wand, Mailbox, Movie_camera, Matchbook, Pawn_machine, Paper, Picture, Plant, Plaque, Pond, Ring, Rock, Roof, Safe, Sensor, Sex_changer, Short_sign, Shovel, Sign, Sky, Spray_can, Street, Streetlamp, Stun_gun, Super_trapezoid, Table, Trapezoid, Teleport, Tree, Vendo_front, Vendo_inside, Wall, Window, Windup_toy`
 
 --- 
 All of the Types/Classes above are suitable for use in regions in outward facing NeoHabitat server deployments
 
-## Remaining Types/Classes
-
-`Sensor`
-
 ## Unknown Complexity
 `Hand_of_God`
-
-## Broken (attempted server-only implementation failed.)
 
 ## Never Shipped (missing from C64 data - see list at top of document.)
 `Beeper, Boat, Boomerang, Car, Credit_card, Fish_food, Hat, Instant_object, Jacket, Jukebox, Microphone, Motorcycle, Parking_meter, Pencil, Radio, River, Road_pizza, Roof, Rubber_ducky, Security_Device, Shirt, Shoes, Sidewalk, Skateboard, Skirt, Stereo, Switch, Tape, Teddy_bear, Telephone, Test, Ticket, Towel, Truck, Walkie_talkie, Water`
