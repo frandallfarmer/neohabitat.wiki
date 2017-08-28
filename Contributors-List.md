@@ -10,7 +10,7 @@
 | Matt Post | Rassilon | Graphic Designer, Preferred the 90s Internet! |
 | Benj Edwards | RedWolf | Tech historian, journalist, tester |
 | Ricky Derocher | Ricky | Tester & FAQ Wrangler |
-| Jason Goodman | Sagan | Contributor, breaks everything |
+| Jason Goodman | Jason | Junior Developer, usually breaks things |
 | Gary Lake | Brataccas | C64 Coder |
 | Christian A. Schiller | Goethe | "Real C64" tester |
 | Martin Brunner | Flexman | Tester (also real C64) & HowTo Contributor |
