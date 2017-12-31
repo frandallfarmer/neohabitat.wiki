@@ -22,7 +22,7 @@ Other notable links:
 | Gary M    | Beta |     ?     |    ?     |  ? |   ?   |   ?   |    Populopolis Sheriff   |
 | Becky     | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | JohnD39   |  ?   | Jon Deltuvia |    ?  |  ? | qlink-update@john-deltuvia.net | johnd39@john-deltuvia.net | Runs website with contact detais |
-| Celebrindl | Beta & CC | Scott D. Gries |  ? |   |   ?   |   ?   |    Club Caribe Producer   |
+| Celebrindl | Beta & CC | Scott D. Gries |  ? |   ? |   ?   |   ?   |    Club Caribe Producer   |
 | Caterwaul | Beta |     ?     |    ?     |  ? |   ?   |   ?   |       |
 | OSGOOD    | Beta | Thomas Canaday |    ?     |  ? |   ?   |  518-438-8081?   | Rant Publisher |
 | Cornelius | Beta |     ?     |    ?     |  ? |   ?   |   ?   | Qlink Staff |
