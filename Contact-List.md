@@ -12,7 +12,7 @@ Other notable links:
 
 [https://groups.yahoo.com/neo/groups/qlink_orphans/info](https://groups.yahoo.com/neo/groups/qlink_orphans/info)
 
-| Screename | Game | Real Name | @twitter | FB | email | other | notes |
+| Screen Name | Game | Real Name | @twitter | FB | email | other | notes |
 |-----------|------|-----------|----------|----|-------|-------|-------|
 | MCSquirrel | Beta | Jon Purkey |  ?     |  ? |   _jon@room321.com_   | [web](https://textfiles.meulie.net/artifacts/Large%20Commercial%20Networks/Quantum%20Link/The%20Squirrel's%20Nest%20-%20Remembering%20Q-Link%20(071904)(Archive)/www2.ari.net/jpurkey/caribe.html) |  _room321.com email invalid_     |
 | Marianne G | CC  |     ?     |    ?     |  ? |   ?   |   ?   |  Contacted through Keith e2: 1/23/17     |
