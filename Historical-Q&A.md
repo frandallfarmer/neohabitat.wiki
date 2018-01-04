@@ -26,3 +26,9 @@ It was Janet Hunter, the lead developer on the Q-Link side, who on a whim named 
 ## How were Habitat regions usually created back in development? Was Fred always the tool of choice or did some people write riddle/griddle by hand to build regions, upload and test?
 
 **Randy**: FRED was the way - it let us move the objects around and change state in an entirely offline environment, then just suck the data (via fastlink) into griddle (I think it was griddle). Things like super_traps might have required more iteration, I'm not sure.
+
+## What region is this? It's from the archives and listed as "Hyway1".
+
+![Habitat](http://www.renoproject.org/habitat/Hyway1.png)
+
+**Randy**: That was a prototype region for the Long Road, which wrapped around the world at the N-S equator. It was meant to be mostly procedural, with periodic exits for other towns, area's of interest, etc. This was before we'd worked out that there would be no "fast" per-region travel (aka vehicles). It was set aside early on - the Quantumgrad release would have provided a walkable path between towns, this might have been it.
