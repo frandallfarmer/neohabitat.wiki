@@ -1,6 +1,6 @@
 Here are a selection of questions and answers from the Neohabitat slack, answered by the folks who were directly involved with the development of Habitat.
 
-## What is the image from? A concept art picture? It is too high of a resolution to be from the C64.
+## What is the image from? A concept art picture? It's too high of a resolution to be from the C64.
 ![Habitat](http://www.fudco.com/chip/habitat.gif)
 
 **Randy**: This is a retouched screen shot, distributed as part of a press kit about Lucasfilm's Habitat. Chip might be able to provide details of exactly how it was created, but I do know we captured pixel-perfect images using our FastLink technology - there were screen dumps that were not distorted. I don't ever use this image. Though it is finer resolution, at least it is color-true. There are shots of shark-headed people in purple jumpsuits that we much more synthetic (and colorful).
@@ -31,4 +31,6 @@ It was Janet Hunter, the lead developer on the Q-Link side, who on a whim named 
 
 ![Habitat](http://www.renoproject.org/habitat/Hyway1.png)
 
-**Randy**: That was a prototype region for the Long Road, which wrapped around the world at the N-S equator. It was meant to be mostly procedural, with periodic exits for other towns, area's of interest, etc. This was before we'd worked out that there would be no "fast" per-region travel (aka vehicles). It was set aside early on - the Quantumgrad release would have provided a walkable path between towns, this might have been it.
+**Randy**: That was a prototype region for the Long Road, which wrapped around the world at the N-S equator. It was meant to be mostly procedural, with periodic exits for other towns, area's of interest, etc.
+
+This was before we'd worked out that there would be no "fast" per-region travel (aka vehicles). It was set aside early on - the Quantumgrad release would have provided a walkable path between towns, this might have been it.
