@@ -1,1 +1,41 @@
-We are going to GDC again this year, to 
+We are going to GDC again this year (March 19-23 2018), unveil the Habitat Permanent Public Exhibit for The MADE. 
+
+We need to get some things done in order to make Habitat an always-on, always interesting historical exhibit.
+
+## Proposed: Three project teams
+
+  Team Station: The Physical Exhibit (station details - manufacture, hardware, configuration, etc.)
+
+  Team Stability: A stable public NeoHabitat server - available to the public 24x7. 
+
+  Team Experience: Make the world a rich and self-guided place, even if only one human is online at any time. This includes reworking any regions and server code required to optimize for a new user experience, as well as the creation of bots to suggest what the world was like back in the day...
+
+
+## Tasks, by team:
+
+### TEAM STATION
+
+Until he otherwise delegates this task, Alex will lead this team
+
+(TBD) So far we know we are going to be emulator based, to avoid difficult to diagnose and repair hardware problems using 30 year old OEM. Lots of stuff to unpack here, but some thoughts Randy has: Include photos from the original Habitat video showing one of the frames of someone "using" habitat that include the C64.
+
+### TEAM STABILITY
+
+Randy (Server code) and Steve (Ops) will lead this team.
+
+- Critical repair required: Region Capacity is not working properly (Randy is hoping for some client-side help from Gary on this.)
+
+- Missing infrastructure required: All verb entry points must now have arguments sanity- (and security-)checked. The bots will be coming in and must be assumed to be misbehaving (even if not maliciously). Jason - are you up to this task?
+ 
+
+### TEAM EXPERIENCE
+
+Randy proposes Stu to lead this team, with Steve heading up the Robot subproject.
+
+We need a complete new-user experience proposal broken down to tasks.
+
+We need a backgrounder for the bot framework, and any server changes required to support the bots efficiently.
+
+Suggested bot types are at https://docs.google.com/document/d/1dfYZv-8iBiKm_qexuOKQ-h9LHvMsLK3DNbJYFwMinuU/edit and should be moved into the git project wiki.
+
+
