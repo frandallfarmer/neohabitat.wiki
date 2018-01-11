@@ -34,6 +34,8 @@ Randy proposes Stu to lead this team, with Steve heading up the Robot subproject
 
 We need a complete new-user experience proposal broken down to tasks.
 
+It'd help if real user logins were alerts available on a SLACK channel so that any folks wanting to hang out and get alerted when a new person arrives could join them.
+
 We need a backgrounder for the bot framework, and any server changes required to support the bots efficiently.
 
 Suggested bot types are at https://docs.google.com/document/d/1dfYZv-8iBiKm_qexuOKQ-h9LHvMsLK3DNbJYFwMinuU/edit and should be moved into the git project wiki.
