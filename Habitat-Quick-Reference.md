@@ -54,6 +54,6 @@ Take a piece of paper out of your pocket and on the first line type “To:(*Avat
 Exiting
 =======
 
-To exit Habitat and return to Q-Link, press **SHIFT-ESC**. Please note, this may cause issues if you are using an emulator and so we recommend just closing out completely. Currently, it has not been tested with real hardware.
+To exit Habitat and return to Q-Link, press **SHIFT-ESC**. Please note, this can sometimes cause issues if you are using an emulator and so we recommend just closing out completely. Currently, it has not been tested with real hardware.
 
 **Note:** Not all features have been implemented at the time of this writing, attempting to use an unimplemented feature will result in a warning message.
