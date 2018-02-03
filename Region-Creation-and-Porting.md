@@ -10,7 +10,7 @@ We recommend exploring the NeoHabitat world to get an idea of the kind of region
 1. Draw a map using any method you feel comfortable with and get an idea of how you want it to look. You could go old school and put pencil to paper or use any image editing software of your choice.
 
 ![regdesignworksheet](https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/historical/Habitat_Region_Design_Worksheet.png)
-_The Habitat Region Design Worksheet as used in development_
+**_The Habitat Region Design Worksheet as used in development_**
 
 2. You can copy an existing regions JSON file and modify it.
 
