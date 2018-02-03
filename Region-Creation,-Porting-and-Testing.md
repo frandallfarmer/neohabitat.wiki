@@ -63,6 +63,8 @@ Here are a couple of common issues to look out for when creating a region:
 
 * Ensure that each object's ref is unique. We recommend using the following as a naming scheme: **"item-objectClass.letterNumberLetterNumber.regionName"** so if we had a door in a region named foon, the object ref for the door could be **"item-door.n2m5.foon"**.
 
+* When you add a connection to another region context, the direction you exit the region in will be different depending on your regions orientation. If you are holding a God tool and have the correct permissions set on your avatar, when you enter a region it will tell you which connections go in which direction on your clients screen.
+
 # Region Porting using Regionator
 
 Regionator is a tool that converts riddle format region files into JSON for use in Neohabitat. Riddle was the format used in Habitat for region creation and we have an archive of these files from the original world. Regionator is handy for translating these into something usable for our project.
