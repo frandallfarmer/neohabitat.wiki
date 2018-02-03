@@ -22,6 +22,7 @@ If you are using a Docker or Vagrant build, you can use the following instructio
 * To view the Bridge output use `journalctl -fau neohabitat-bridge`
 * You may need to precede these with a sudo if you're not logged in as root
 
+# Inworld checks
 In order to ensure a region is setup properly, the following checks also need to be made before a region can be considered "final".
 
 * **Connections**
