@@ -23,17 +23,17 @@ Say we would like to add a choke machine to this region, search the [db](https:/
 
 ```json
   {
-    "ref": "item-choke.d9k1.empty",
-    "mods": [
+    "ref": "item-choke.d9k1.empty", // The unique identifier of this object in the database
+    "mods": [ // The object mods. Object specific properties and values are listed here
       {
-        "y": 30,
-        "x": 120,
-        "type": "Coke_machine",
+        "y": 30, // The items y-coordinate as displayed in Habitat
+        "x": 120, // The items x-coordinate as displayed in Habitat
+        "type": "Coke_machine", // The items object class
       }
     ],
-    "type": "item",
-    "name": "Choke Machine",
-    "in": "context-empty"
+    "type": "item", // This identifies the object as an item as opposed to a context (the Elko name for a region)
+    "name": "Choke Machine", // The objects name in the database
+    "in": "context-empty" // The region/context this item will appear in
   }
 ```
 
