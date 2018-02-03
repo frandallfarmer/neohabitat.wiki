@@ -65,6 +65,8 @@ Here are a couple of common issues to look out for when creating a region:
 
 * When you add a connection to another region context, the direction you exit the region in will be different depending on your regions orientation. If you are holding a God tool and have the correct permissions set on your avatar, when you enter a region it will tell you which connections go in which direction on your clients screen.
 
+* To see the different styles and gr_states available to you for each object class, please check out this [guide](https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/devdocs/objman.pdf) written by Chip that lists all of the variations at your disposal. If you use a value that isn't correct, your region will be glitchy and may not even load. If you experience any glitching, it's often due to an incorrect property value in one or more of the objects in your region JSON.
+
 * Be sure to give your region a name and remember it will be seen when a user presses F7 on the ground.
 
 If you would like help with your new region creations, please join the #geography channel on [Slack](http://neohabitat.slack.com)
