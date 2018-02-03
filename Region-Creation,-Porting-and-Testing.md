@@ -1,7 +1,15 @@
 Here you will find notes on the creation of new regions, the translation of original Habitat regions and testing of said regions.
 
 # Region Creation
-Coming soon
+Creating a new region from scratch is pretty simple, however you need a little imagination!
+
+First of all, we recommend reading this [Region Design](https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/devdocs/regdesign.pdf) document written by Chip back in December 1987. It goes into more technical detail than we will be covering here and will give you a solid grounding in how a region works. For our purposes however, we are going to simpify things.
+
+We recommend exploring the NeoHabitat world to get an idea of the kind of regions that already exist and the artwork available to you. Once you've got an idea, you have two options.
+
+1. Draw a map using any method you feel comfortable with and get an idea of how you want it to look. You could go old school and put pencil to paper or use any image editing software of your choice.
+
+2. You can copy an existing regions JSON file and modify it.
 
 # Region Porting using Regionator
 
