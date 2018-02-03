@@ -79,7 +79,7 @@ Here are a few common issues to bear in mind when creating a region:
 
 * When recompiling your new region, ensure that nobody is currently inside it including yourself otherwise it will error out.
 
-* When you modify an objects unique ref and recompile a region, there will still be an entry in the database for the objects old unique ref as the NeoHabitat server will not delete this for you. If you want to ensure all objects inworld actually exist, issue a `make clean` command in the db folder to force a fresh compile.
+* When you modify an objects unique ref and recompile a region, there will still be an entry in the database for the objects old unique ref as the NeoHabitat server will not delete this for you. If you want to get rid of any old objects, issue a `make clean` command in the db folder to force a fresh compile.
 
 * When you want to fill in the port_dir or town_dir for a region, you can write in UP, DOWN, LEFT or RIGHT and the NeoHabitat server will parse it for you. However, it will not be JSONLint compliant as you do not need to enclose the direction in quotation marks.
 
