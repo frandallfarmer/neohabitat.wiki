@@ -2,7 +2,7 @@
 
 To port an object class, this guide assumes you have a fully functional test environment up and stable and that you have [selected a Habitat Object Type from the list to work on](Habitat-Types-aka-NeoHabitat-Classes).
 
-Please ensure you have a copy of the original Habitat source code also which you can obtain [here](https://github.com/Museum-of-Art-and-Digital-Entertainment/habitat)
+Please ensure you have a copy of the original Habitat source code also which you can obtain [here](https://github.com/Museum-of-Art-and-Digital-Entertainment/habitat).
 
 ## Modify Server Code
 
