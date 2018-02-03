@@ -13,7 +13,7 @@ We recommend exploring the NeoHabitat world to get an idea of the kind of region
 
 3. Once you become more acquainted with things, you could create a region from scratch with nothing more than a text editor and experiment on the fly.
 
-Break down what objects your region will consist of. For example, every region will require either a wall or a sky object and a ground. What else do you want to add to make your region more interesting? An ATM? Door? Fountain?
+Break down what objects your region will consist of. For example, every region will require either a wall or a sky object and a ground object. What else do you want to add to make your region more interesting? An ATM? Door? Fountain? You can check out all the available classes [here](https://github.com/frandallfarmer/neohabitat/tree/master/src/main/java/org/made/neohabitat/mods). 
 
 Currently, the fastest way to build a region is to copy pre-existing JSON for an object and copy it into your regions JSON file.
 
