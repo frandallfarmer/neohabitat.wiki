@@ -57,7 +57,7 @@ If you copy this example into your empty.json region file and recompile it, you 
 
 That is pretty much all creating NeoHabitat regions consists of. Find an existing object in the other JSON files, copy it into your file and modify the properties as necessary in order to place/color it.
 
-#Recompiling your region to test in real time
+# Recompiling your region to test in real time
 NeoHabitat makes testing your changes in real time simple. First of all, if you are in the region you wish to modify, exit it first and ensure no other avatars are in there. Do the following.
 
 * SSH into your NeoHabitat VM
@@ -67,7 +67,7 @@ NeoHabitat makes testing your changes in real time simple. First of all, if you 
 
 Once you re-enter the region, your changes should appear. If they don't then please read below for some common issues you can experience with region creation.
 
-#Common issues
+# Common issues
 Here are a few common issues to bear in mind when creating a region:
 
 * Ensure your JSON is correct by using something like [JSONLint](https://jsonlint.com/).
