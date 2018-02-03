@@ -1,4 +1,4 @@
-To test a region that you have created, we recommend the use of Telko to test the region with bots without logging in to speed up the process.
+To test a region that you have created, we recommend the use of Telko to test the region with bots without logging in to speed up the process at first.
 
 Perform the following commands inside your neohabitat VM:
 
