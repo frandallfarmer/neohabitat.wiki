@@ -1,7 +1,7 @@
 Here you will find notes on the creation of new regions, the translation of original Habitat regions and testing of said regions.
 
 # Region Creation
-Creating a new region from scratch is pretty simple, however you need a little imagination!
+Creating a new region from scratch is pretty simple, all you need is a little imagination and a text editor of your choice!
 
 First of all, we recommend reading this [Region Design](https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/devdocs/regdesign.pdf) document written by Chip back in December 1987. It goes into more technical detail than we will be covering here and will give you a solid grounding in how a region works. For our purposes however, we are going to simpify things.
 
