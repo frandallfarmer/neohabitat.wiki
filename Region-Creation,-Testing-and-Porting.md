@@ -59,7 +59,7 @@ That is pretty much all creating NeoHabitat regions consists of. Find an existin
 
 Here are a few common issues to bear in mind when creating a region:
 
-* Ensure your JSON is correct by using something like [JSONLint](https://jsonlint.com/)
+* Ensure your JSON is correct by using something like [JSONLint](https://jsonlint.com/).
 
 * When you want to fill in the port_dir or town_dir for a region, you can write in UP, DOWN, LEFT or RIGHT and the NeoHabitat server will parse it for you. However, it will not be JSONLint compliant as you do not need to enclose the direction in quotation marks.
 
