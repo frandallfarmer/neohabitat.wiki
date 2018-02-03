@@ -30,7 +30,7 @@ In order to ensure a region is setup properly, the following checks also need to
 ![connections](http://www.renoproject.org/habitat/connections.gif)
 
 
-Is the region linked up to the correct places? Does it make sense logically? Or does it match the original connections as listed in the RDL file for that region if applicable.
+Is the region linked up to the correct places? Does it make sense logically? Are you using an appropriate orientation for it? Does it match the original connections as listed in the Riddle file for that region if applicable?
 
 * **Region Help**
 
