@@ -1,4 +1,4 @@
-Here are a selection of questions and answers from the Neohabitat slack, answered by the folks who were directly involved with the development of Habitat.
+Here are a selection of questions and answers from the Neohabitat slack, answered by the folks who were directly involved with the development of Habitat. If you would like to ask a question about how Habitat was made, join our [Slack](http://neohabitat.slack.com) and head over to the #q_and_a channel.
 
 ## What is the image from? A concept art picture? It's too high of a resolution to be from the C64.
 ![Habitat](http://www.fudco.com/chip/habitat.gif)
