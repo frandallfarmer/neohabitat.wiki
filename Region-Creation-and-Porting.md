@@ -3,7 +3,7 @@ Here you will find a guide on how to create new regions and how to perform the t
 # Region Creation
 Creating a new region from scratch is pretty simple, all you need is a little imagination and a text editor of your choice!
 
-First of all, we recommend reading this [Region Design](https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/devdocs/regdesign.pdf) document written by Chip back in December 1987. It goes into more technical detail than we will be covering here and will give you a solid grounding in how a region works. For our purposes however, we are going to simpify things.
+First of all, we recommend reading this [Region Design](https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/devdocs/regdesign.pdf) document written by Chip back in December 1987. It goes into more technical detail than we will be covering here and will give you a solid grounding in how a region works. We're going to keep it simple here though for the most part.
 
 We recommend exploring the NeoHabitat world to get an idea of the kind of regions that already exist and the artwork available to you. Once you've got an idea, you have three options.
 
