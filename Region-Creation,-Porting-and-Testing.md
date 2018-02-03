@@ -5,11 +5,21 @@ Creating a new region from scratch is pretty simple, however you need a little i
 
 First of all, we recommend reading this [Region Design](https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/devdocs/regdesign.pdf) document written by Chip back in December 1987. It goes into more technical detail than we will be covering here and will give you a solid grounding in how a region works. For our purposes however, we are going to simpify things.
 
-We recommend exploring the NeoHabitat world to get an idea of the kind of regions that already exist and the artwork available to you. Once you've got an idea, you have two options.
+We recommend exploring the NeoHabitat world to get an idea of the kind of regions that already exist and the artwork available to you. Once you've got an idea, you have three options.
 
 1. Draw a map using any method you feel comfortable with and get an idea of how you want it to look. You could go old school and put pencil to paper or use any image editing software of your choice.
 
 2. You can copy an existing regions JSON file and modify it.
+
+3. Once you become more acquainted with things, you could create a region from scratch with nothing more than a text editor and experiment on the fly.
+
+Break down what objects your region will consist of. For example, every region will require either a wall or a sky object and a ground. What else do you want to add to make your region more interesting? An ATM? Door? Fountain?
+
+If you would like a basic region to use as a base, we have included a (**Put link here once PR'ed**) blank region JSON file in the repo named "empty.json". If you teleport to this region ingame, it'll look like this:
+
+
+
+Currently, the fastest way to build a region is to copy pre-existing JSON for an object and copy it into your fresh region file. 
 
 # Region Porting using Regionator
 
