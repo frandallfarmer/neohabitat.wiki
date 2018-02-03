@@ -65,6 +65,10 @@ Here are a couple of common issues to look out for when creating a region:
 
 * When you add a connection to another region context, the direction you exit the region in will be different depending on your regions orientation. If you are holding a God tool and have the correct permissions set on your avatar, when you enter a region it will tell you which connections go in which direction on your clients screen.
 
+* Be sure to give your region a name and remember it will be seen when a user presses F7 on the ground.
+
+If you would like help with your new region creations, please join the #geography channel on [Slack](http://neohabitat.slack.com)
+
 # Region Porting using Regionator
 
 Regionator is a tool that converts riddle format region files into JSON for use in Neohabitat. Riddle was the format used in Habitat for region creation and we have an archive of these files from the original world. Regionator is handy for translating these into something usable for our project.
