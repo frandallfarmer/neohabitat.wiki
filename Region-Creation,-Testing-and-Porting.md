@@ -15,7 +15,7 @@ We recommend exploring the NeoHabitat world to get an idea of the kind of region
 
 Break down what objects your region will consist of. For example, every region will require either a wall or a sky object and a ground. What else do you want to add to make your region more interesting? An ATM? Door? Fountain?
 
-Currently, the fastest way to build a region is to copy pre-existing JSON for an object and copy it into your regions JSON file. If you would like a basic region to use as a base, we have included a (**Put link here once PR'ed**) blank region JSON file in the repo named "empty.json". If you teleport to this region ingame, it'll look like this:
+Currently, the fastest way to build a region is to copy pre-existing JSON for an object and copy it into your regions JSON file. If you would like a basic region to use as a base, we have included a blank region JSON file in the repo named "empty.json" which you can grab [here](https://github.com/frandallfarmer/neohabitat/tree/master/db/Empty/empty.json). If you teleport to this region ingame, it'll look like this:
 
 ![empty region](http://www.renoproject.org/habitat/emptyRegion.png)
 
