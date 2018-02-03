@@ -25,7 +25,7 @@ While pressing the **Fire** button:
 | F7               | Help                       | Displays the help text of the object you are pointing at.<br><br> Displays the identity of the avatar you are pointing at.<br><br> Displays the key number of the key you are pointing at. |
 | F8               | Current Build | Displays general tips that may prove useful to you during your time inworld. |
 
-CTRL-Keys
+CTRL-Keys (Tab if using VICE)
 =========
 
 | **CTRL-Key** | Posture                 |
