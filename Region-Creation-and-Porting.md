@@ -67,6 +67,8 @@ NeoHabitat makes testing your changes in real time simple. First of all, if you 
 
 Once you re-enter the region, your changes should appear. If they don't then please read below for some common issues you can experience with region creation.
 
+It's also highly recommended to read the [Region testing procedure](https://github.com/frandallfarmer/neohabitat/wiki/Region-testing-procedure) section of our wiki for more indepth information on testing. Especially if you intend on submitting your new creations to the NeoHabitat repository.
+
 # Common issues
 Here are a few common issues to bear in mind when creating a region:
 
