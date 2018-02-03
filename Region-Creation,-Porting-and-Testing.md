@@ -36,6 +36,18 @@ Say we would like to add a choke machine to this region, search the [db](https:/
     "in": "context-empty"
   }
 ```
+Lets break this object down so you know what each thing means. For the most part, the only things you'll often need to modify are the objects specific property values and the region/context the object will appear in but it's good to have an understanding of how an object is constructed.
+
+This list follows the same order as the object, so although a couple of names are identical they have different meanings depending on where they are placed.
+
+* ref = The unique identifier of this object in the database
+* mods = The object mods. Object specific properties and values are listed here
+* y = The items y-coordinate as displayed in Habitat
+* x = The items x-coordinate as displayed in Habitat
+* type = The items object class
+* type = This identifies the object as an item as opposed to a context (the Elko name for a region)
+* name = The objects name in the database
+* in =  The region/context this item will appear in
 
 # Region Porting using Regionator
 
