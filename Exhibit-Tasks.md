@@ -34,7 +34,7 @@ Randy proposes Stu to lead this team, with Steve heading up the Robot subproject
 
 We need a complete new-user experience proposal broken down to tasks.
 
-EDIT (02/03/2018): Here is a Google doc created to try and plan our the New User Experience for the Exhibit, you can view it here but if you'd like access to edit it please contact Stu on SLACK: https://docs.google.com/document/d/1UzUEjYOYvx4pIu3W-iwytytTkF3WOxzetMgmogEzV9I/edit?usp=sharing
+**EDIT (02/03/2018):** Here is a Google doc created to try and plan our the New User Experience for the Exhibit, you can view it here but if you'd like access to edit it please contact Stu on SLACK: https://docs.google.com/document/d/1UzUEjYOYvx4pIu3W-iwytytTkF3WOxzetMgmogEzV9I/edit?usp=sharing
 
 If you have any ideas on what could create a great experience for a newbie, we'd love to hear it!
 
