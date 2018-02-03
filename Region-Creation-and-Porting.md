@@ -1,4 +1,4 @@
-Here you will find notes on the creation of new regions, the translation of original Habitat regions and testing of said regions.
+Here you will find a guide on how to create new regions and how to perform the translation of original Habitat regions from their source files.
 
 # Region Creation
 Creating a new region from scratch is pretty simple, all you need is a little imagination and a text editor of your choice!
