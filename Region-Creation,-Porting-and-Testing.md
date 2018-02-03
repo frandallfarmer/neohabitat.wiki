@@ -40,14 +40,14 @@ Lets break this object down so you know what each thing means. For the most part
 
 This list follows the same order as the object, so although a couple of names are identical they have different meanings depending on where they are placed.
 
-* ref = The unique identifier of this object in the database
-* mods = The object mods. Object specific properties and values are listed here
-* y = The items y-coordinate as displayed in Habitat
-* x = The items x-coordinate as displayed in Habitat
-* type = The items object class
-* type = This identifies the object as an item as opposed to a context (the Elko name for a region)
-* name = The objects name in the database
-* in =  The region/context this item will appear in
+* ref - _The unique identifier of this object in the database_
+* mods - _The object mods. Object specific properties and values are listed here_
+* y - _The items y-coordinate as displayed in Habitat_
+* x - _The items x-coordinate as displayed in Habitat_
+* type - _The items object class_
+* type - _This identifies the object as an item as opposed to a context (the Elko name for a region)_
+* name - _The objects name in the database_
+* in - _The region/context this item will appear in_
 
 # Region Porting using Regionator
 
