@@ -49,6 +49,10 @@ This list follows the same order as the object, so although a couple of names ar
 * name - _The objects name in the database_
 * in - _The region/context this item will appear in_
 
+If you copy this example into your empty.json region file and recompile it, you should see it inworld like so:
+
+![empty region 2](http://www.renoproject.org/habitat/emptyRegion2.png)
+
 # Region Porting using Regionator
 
 Regionator is a tool that converts riddle format region files into JSON for use in Neohabitat. Riddle was the format used in Habitat for region creation and we have an archive of these files from the original world. Regionator is handy for translating these into something usable for our project.
