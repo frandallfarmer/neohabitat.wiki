@@ -56,9 +56,12 @@ If you copy this example into your empty.json region file and recompile it, you 
 That is pretty much all creating NeoHabitat regions consists of. Find an existing object in the other JSON files, copy it into your file and modify the properties as necessary in order to place/color it.
 
 Here are a couple of common issues to look out for when creating a region:
+
 * Ensure your JSON is correct by using something like [JSONLint](https://jsonlint.com/)
+
 * When you want to fill in the port_dir or town_dir for a region, you can write in UP, DOWN, LEFT or RIGHT and the NeoHabitat server will parse it for you. However, it will not be JSONLint compliant as you do not need to enclose the direction in quotation marks.
-* Ensure that each object's ref is unique. We recommend using the following as a naming scheme: "item-objectClass.letterNumberLetterNumber.regionName" so if we had a door in a region named foon, the object ref for the door could be "item-door.n2m5.foon".
+
+* Ensure that each object's ref is unique. We recommend using the following as a naming scheme: **"item-objectClass.letterNumberLetterNumber.regionName"** so if we had a door in a region named foon, the object ref for the door could be **"item-door.n2m5.foon"**.
 
 # Region Porting using Regionator
 
