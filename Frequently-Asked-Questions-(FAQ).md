@@ -55,6 +55,8 @@ YouTube has a few Habitat / Club Caribe related videos.
 
 [Room 321 Club Caribe Page](https://textfiles.meulie.net/artifacts/Large%20Commercial%20Networks/Quantum%20Link/The%20Squirrel's%20Nest%20-%20Remembering%20Q-Link%20(071904)(Archive)/www2.ari.net/jpurkey/caribe.html)
 
+[Reno Project](http://www.renoproject.org)
+
 # What are some of the technical details of the Commodore 64 computer that Habitat was designed for?
 Habitat is truly an amazing technical feat when you consider that it was all stuffed into a Commodore 64, which is a 64K computer running at 1 MHZ!
 
