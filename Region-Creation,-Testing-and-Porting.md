@@ -57,7 +57,7 @@ If you copy this example into your empty.json region file and recompile it, you 
 
 That is pretty much all creating NeoHabitat regions consists of. Find an existing object in the other JSON files, copy it into your file and modify the properties as necessary in order to place/color it.
 
-Here are a couple of common issues to look out for when creating a region:
+Here are a few common issues to bear in mind when creating a region:
 
 * Ensure your JSON is correct by using something like [JSONLint](https://jsonlint.com/)
 
