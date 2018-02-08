@@ -1,7 +1,7 @@
 # Neoclassical Habitat Server Project Wiki
 
 * **SPECIAL PROJECT UNDERWAY:** MADE Permanent Public Exhibit Station to debut at GDC 2018, March 19-23
-  * There are [Exhibit Tasks](https://github.com/frandallfarmer/neohabitat/wiki/Exibit-Tasks) to be completed!
+  * There are [Exhibit Tasks](https://github.com/frandallfarmer/neohabitat/wiki/Exhibit-Tasks) to be completed!
 
 * If you want to try it out: See the detailed instructions in the [README.md](https://github.com/frandallfarmer/neohabitat/blob/master/README.md)
 * [Developers Documentation](https://github.com/frandallfarmer/neohabitat/wiki/Developers-Documentation)
