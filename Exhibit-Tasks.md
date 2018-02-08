@@ -15,9 +15,15 @@ We need to get some things done in order to make Habitat an always-on, always in
 
 ### TEAM STATION
 
-Until he otherwise delegates this task, Alex will lead this team
+It has been determined that Jeremy will lead this team.
 
-(TBD) So far we know we are going to be emulator based, to avoid difficult to diagnose and repair hardware problems using 30 year old OEM. Lots of stuff to unpack here, but some thoughts Randy has: Include photos from the original Habitat video showing one of the frames of someone "using" habitat that include the C64.
+There is going to be work for 2 displays going on.  One for GDC (March 19 - 23), and another for the permanent exhibit at The MADE.  Some work will likely overlap between the two.  Work for GDC should take priority considering there's a hard deadline.
+
+Here is a link to the current tasks available.
+[https://docs.google.com/document/d/1cdI2uQrdSlaMTLr8Q0mmD7-swptUI3lc4zHT1i_RCnA/edit?usp=sharing](https://docs.google.com/document/d/1cdI2uQrdSlaMTLr8Q0mmD7-swptUI3lc4zHT1i_RCnA/edit?usp=sharing)
+
+For editing rights, please contact Jeremy on SLACK.  All project suggestions and discussions are also welcome.
+
 
 ### TEAM STABILITY
 
