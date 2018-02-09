@@ -2,28 +2,28 @@ We are looking for people who would like to become a part of the NeoHabitat comm
 
 ![habiWelcome](http://www.renoproject.org/habitat/habiWelcome.png)
 
-# What do I need to get involved?
+## What do I need to get involved?
 
 You do not need to have any technical ability or prior experience to do so. All that's required is the desire to interact with people and the ability to use Slack.
 
-# What will I be able to do that a standard avatar can't?
+## What will I be able to do that a standard avatar can't?
 
 As part of the team, you will be able to:
  - Have the ability to operate as the "Oracle" via the fountains inworld (most notably in the Populopolis plaza and the Back 40). This lets you answer avatars questions and ponderings completely anonymously
  - Be able to use bureaucrats to start inworld events with ease (to be expanded on)
  - Help bring NeoHabitat to life!
 
-# Would I have to police things inworld?
+## Would I have to police things inworld?
 
 Typically in other communities you tend to find things like guidelines or set rules. NeoHabitat doesn't have any rules regarding conduct as such. Much like the original world, we intend to let the community decide on the rules and enforce them themselves. As a member of the community team, this means it's important to have your ear to the ground as to what these social norms are.
 
 If you do experience something inworld you feel goes against these norms, bring it up to Stu and it will be looked into further.
 
-# What about time? Do I have to be on a schedule?
+## What about time? Do I have to be on a schedule?
 
 There is no solid time commitment required but we would prefer that if you do wish to come aboard that you want to be an active part of the team. We realize that things can be quiet but it's our hope over time that will change.
 
-# Is this for me?
+## Is this for me?
 
 If you've been watching this project but felt unable to contribute but you want to get involved, this is the best time to get involved.
 
