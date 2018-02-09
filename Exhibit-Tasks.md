@@ -2,6 +2,8 @@ We are going to GDC again this year (March 19-23 2018), unveil the Habitat Perma
 
 We need to get some things done in order to make Habitat an always-on, always interesting historical exhibit.
 
+[Public Exhibit Release (GDC 2018) Milestone page](https://github.com/frandallfarmer/neohabitat/milestone/7)
+
 ## Proposed: Three project teams
 
   Team Station: The Physical Exhibit (station details - manufacture, hardware, configuration, etc.)
