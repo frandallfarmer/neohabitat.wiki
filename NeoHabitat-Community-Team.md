@@ -9,7 +9,7 @@ You do not need to have any technical ability or prior experience to do so. All 
 ## What will I be able to do that a standard avatar can't?
 
 As part of the team, you will be able to:
- - Have the ability to operate as the "Oracle" via the fountains inworld (most notably in the Populopolis plaza and the Back 40). This lets you answer avatars questions and ponderings completely anonymously
+ - Have the ability to operate as the "Oracle" via the fountains inworld. This lets you answer avatars questions and ponderings completely anonymously
  - Be able to use bureaucrats to start inworld events with ease (to be expanded on)
  - Help bring NeoHabitat to life!
 
