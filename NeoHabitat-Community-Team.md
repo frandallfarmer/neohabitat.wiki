@@ -10,7 +10,7 @@ You do not need to have any technical ability or prior experience to do so. All 
 
 As part of the team, you will be able to:
  - Have the ability to operate as the "Oracle" via the fountains inworld. This lets you answer avatars questions and ponderings completely anonymously
- - Be able to use bureaucrats to start inworld events with ease (to be expanded on)
+ - Be able to use bureaucrats to start inworld events with ease (_to be expanded on_)
  - Help bring NeoHabitat to life!
 
 ## Would I have to police things inworld?
