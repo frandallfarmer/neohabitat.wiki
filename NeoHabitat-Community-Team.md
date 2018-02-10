@@ -27,6 +27,6 @@ There is no solid time commitment required. We would prefer that if you do wish 
 
 If you've been watching this project but felt unable to contribute but you want to get involved, this is the best time to get involved.
 
-NeoHabitat is going to be running permanently from March 19th and so we're planning for the future. It's the first ever MMO created and whilst it serves as a history lesson in one aspect, we would love to see a new community flourish. NeoHabitat may be 30 years old but the underlying thing that works is timless and that is community. People bring the world to life, interactions can create memories that last a lifetime and NeoHabitat still has the power to do that, despite its age.
+NeoHabitat is going to be running permanently from March 19th and so we're planning for the future. It's the first ever MMO created and whilst it serves as a history lesson in one aspect, we would love to see a new community flourish. NeoHabitat may be 30 years old but the power of community is still as relevant now as it was then, if not more so. People bring the world to life, interactions can create memories that last a lifetime and NeoHabitat still has the ability to do that, despite its age.
 
 If this is something you feel a passion for then please contact Stu via the [Slack](https://neohabitat.slack.com).
