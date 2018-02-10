@@ -21,7 +21,7 @@ If you do experience something inworld you feel goes against these norms, bring 
 
 ## What about time? Do I have to be on a schedule?
 
-There is no solid time commitment required but we would prefer that if you do wish to come aboard that you want to be an active part of the team. We realize that things can be quiet but it's our hope over time that will change.
+There is no solid time commitment required. We would prefer that if you do wish to join us, you would want to be an active part of the team. We realize that things can be quiet but it's our hope over time that will change.
 
 ## Is this for me?
 
