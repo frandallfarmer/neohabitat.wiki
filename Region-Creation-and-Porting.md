@@ -125,9 +125,7 @@ Ubuntu users can use the following commands to set up the necessary stuff for th
 
 `sudo apt-get install python-pip`
 
-`sudo pip install pyparsing`
-
-`sudo pip install pyyaml`
+`sudo pip install pyparsing pyyaml`
 
 Once these have been installed, change to the regionator directory if you aren't already there and type the following:
 
