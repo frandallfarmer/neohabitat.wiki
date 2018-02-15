@@ -23,6 +23,10 @@ It was Janet Hunter, the lead developer on the Q-Link side, who on a whim named 
 
 **Randy**: They were originally intended only as a work around for traffic jams, hence the limited options. I revisited those choices when designing WorldsAway. Special consideration was given to Habitat beta feedback.
 
+## Following up on that, whose idea was it to base the Ghost design on the Eye of Horus?
+
+**Randy**: I came up with the idea of the ghost/observer mode. Chip was the one that chose the eye, I think.
+
 ## How were Habitat regions usually created back in development? Was Fred always the tool of choice or did some people write riddle/griddle by hand to build regions, upload and test?
 
 **Randy**: FRED was the way - it let us move the objects around and change state in an entirely offline environment, then just suck the data (via fastlink) into griddle (I think it was griddle). Things like super_traps might have required more iteration, I'm not sure.
