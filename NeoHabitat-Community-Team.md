@@ -4,6 +4,7 @@ We are looking for people who would like to become a part of the NeoHabitat comm
 
 ## Current Team members
 **Stu**
+
 **Rassilon**
 
 ## What do I need to get involved?
