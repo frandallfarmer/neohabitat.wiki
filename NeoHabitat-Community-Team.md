@@ -2,7 +2,7 @@ We are looking for people who would like to become a part of the NeoHabitat comm
 
 ![habiWelcome](http://www.renoproject.org/habitat/habiWelcome.png)
 
-## Current Team members
+### Current Team members
 **Stu**
 
 **Rassilon**
