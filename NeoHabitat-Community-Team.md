@@ -2,6 +2,10 @@ We are looking for people who would like to become a part of the NeoHabitat comm
 
 ![habiWelcome](http://www.renoproject.org/habitat/habiWelcome.png)
 
+## Current Team members
+**Stu**
+**Rassilon**
+
 ## What do I need to get involved?
 
 You do not need to have any technical ability or prior experience to do so. All that's required is the desire to interact with people and the ability to use Slack.
