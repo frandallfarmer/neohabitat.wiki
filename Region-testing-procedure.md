@@ -2,10 +2,9 @@ To test a region that you have created, we recommend the use of Telko to test th
 
 Perform the following commands inside your neohabitat VM:
 
-* Use `node Telko.js --context=context-library` when you start the bridge it will put any c64 users into that region.
 * Bring the server and bridge up with your changes.
 * `cd /test`  
-* `node Telko.js --context=context-library`
+* `node Telko.js --context=context-library` (or whatever your region/context is named)
 * type `<chip` to login the chip bot.
 * Look at the log by hand to see if all your objects were sent or not. If not, look closely at the bridge and server logs for clues.
 * If you have SSH'ed into your VM, you can use `journalctl -f` to watch stdout in real time.
