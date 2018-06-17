@@ -3,7 +3,7 @@ To test a region that you have created, we recommend the use of Telko to test th
 Perform the following commands inside your neohabitat VM:
 
 * Bring the server and bridge up with your changes.
-* `cd /test`  
+* From the NeoHabitat root directory type `cd /test`  
 * `node Telko.js --context=context-library` (or whatever your region/context is named)
 * type `<chip` to login the chip bot.
 * Look at the log by hand to see if all your objects were sent or not. If not, look closely at the bridge and server logs for clues.
