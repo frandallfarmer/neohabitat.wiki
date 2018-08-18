@@ -48,3 +48,5 @@ Habitat took years longer than planned.
 BTW, the Kerner office park was not marked as ILM or Lucasfilm with any signage. It was something like "The Kerner Company"
 
 ![Habitat](http://www.renoproject.org/habitat/Kerner.png)
+
+There were several building clusters. I recall one at a different address, and Z-building was stand-alone a block or so away from that. Kinda like the early days of Facebook strewn around Palo Alto, except higher ceilings, stealth naming, and of course being in Marin County.
