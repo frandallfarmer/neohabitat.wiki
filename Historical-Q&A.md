@@ -38,3 +38,13 @@ It was Janet Hunter, the lead developer on the Q-Link side, who on a whim named 
 **Randy**: That was a prototype region for the Long Road, which wrapped around the world at the N-S equator. It was meant to be mostly procedural, with periodic exits for other towns, area's of interest, etc.
 
 This was before we'd worked out that there would be no "fast" per-region travel (aka vehicles). It was set aside early on - the Quantumgrad release would have provided a walkable path between towns, this might have been it.
+
+## Was Habitat developed entirely at Skywalker Ranch? Or was it also developed at the Kerner Company building (ILM).
+
+**Randy**: In the late 1980s Lucasfilm offices were split between San Rafael (Aka the Kerner Complex) and Skywalker Ranch. I worked both places. :slightly_smiling_face: I'm pretty sure it was developed at both places. I remember being at Z bld (Kerner) when we started. Then we moved to the Carriage House out at "the Ranch".
+
+Habitat took years longer than planned.
+
+BTW, the Kerner office park was not marked as ILM or Lucasfilm with any signage. It was something like "The Kerner Company"
+
+![Habitat](http://www.renoproject.org/habitat/Kerner.png)
