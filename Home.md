@@ -9,6 +9,6 @@
 * What needs done? See [Issues](https://github.com/frandallfarmer/neohabitat/issues) for priority items, and the [class list](https://github.com/frandallfarmer/neohabitat/wiki/Habitat-Types-aka-NeoHabitat-Classes) for some additional options.
 * See the [Contact List](https://github.com/frandallfarmer/neohabitat/wiki/Contact-List) for a list (or to add to the list) of people we should contact about this project 
 * We couldn't do it without our wonderful [contributors](https://github.com/frandallfarmer/neohabitat/wiki/Contributors-List).
-* Join us! [Neoclassical Habitat Slack](https://neohabitat.slack.com)
+* Join us! [Neoclassical Habitat Slack](http://slack.neohabitat.org)
 * Need a hand getting to grips with Habitat? Check out our [Habitat Quick Reference](https://github.com/frandallfarmer/neohabitat/wiki/Habitat-Quick-Reference) guide!
 
