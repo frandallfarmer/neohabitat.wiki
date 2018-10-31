@@ -28,6 +28,7 @@
 * ### Supporting Platform and Tools
  * [Q-Link Reloaded, NeoHabitat fork](https://github.com/frandallfarmer/qlink) handles legacy xmit protocol and QLink front door/registration
  * [Manual/Docs for Elko](http://fudco.github.io/Elko/), the open source platform underpinning the Neoclassical Habitat Server Project
+ * [VICEjs](https://github.com/Sgeo/vice32.js) - An Emscripten port of the Commodore 64 emulator VICE, version 3.2 by [Sgeo](https://github.com/Sgeo) which we use for our browser client
 
 
 * ### 1988 Lucasfilm/Fujitsu Tech Transfer Documentation
