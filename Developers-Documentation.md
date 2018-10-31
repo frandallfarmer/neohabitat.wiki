@@ -3,7 +3,7 @@
 # API Documents for NeoHabitat
 
 * ### Get, Run and Develop NeoHabitat
-  * Play <i>Neo</i>Habitat:
+  * Play <i>Neo</i>Habitat: [Getting Started](https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/getting_started.md)
     * UI [Quick Reference](https://github.com/frandallfarmer/neohabitat/wiki/Habitat-Quick-Reference)
     * [Habitat Manual](https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/historical/Habitat_Manual_1988.pdf)
     * [Club Caribe Guidebook](https://github.com/frandallfarmer/neohabitat-doc/blob/master/docs/historical/Club_Caribe_Guidebook.pdf) 
