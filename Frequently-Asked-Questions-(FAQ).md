@@ -31,31 +31,33 @@ YouTube has a few Habitat / Club Caribe related videos.
 
 [Live footage of Habitat / Club Caribe from Summer of 1988](https://www.youtube.com/watch?v=l7KwdqyyUO8)
 
+[Live footage/documentary of Club Caribe from 1994](https://www.youtube.com/watch?v=liQ_H1FXTlA&list=PL6o_B0g-S4Mdcd3AIuRUJnIPcHIwiihSx)
+
 [LGR Tech Tales - Quantum Link: Origins of AOL (Mentions Habitat)](https://www.youtube.com/watch?v=x7jLBOIvxhg)
 
 # What about other places online that have Habitat info?
 
-[The C64 Games That Weren't Site](http://www.gamesthatwerent.com/gtw64/habitat/)
-
-[Habitat Chronicles](http://habitatchronicles.com/2004/07/the-birth-of-habitat-with-many-digressions-on-the-early-history-of-lucasfilm-games-and-all-that/)
+[The Lessons of LucasFilm's Habitat by Chip Morningstar and F. Randall Farmer (Paper from 1990)](http://www.fudco.com/chip/lessons.html)
 
 [Habitat Anecdotes](http://www.crockford.com/ec/anecdotes.html)
 
-[Eurogamer article on Habitat](http://www.eurogamer.net/articles/2012-08-05-retrospective-habitat)
+[Habitat Chronicles](http://habitatchronicles.com/2004/07/the-birth-of-habitat-with-many-digressions-on-the-early-history-of-lucasfilm-games-and-all-that/)
 
-[The Lessons of LucasFilm's Habitat by Chip Morningstar and F. Randall Farmer (Paper from 1990)](http://www.fudco.com/chip/lessons.html)
+[Room 321 Club Caribe Page](https://textfiles.meulie.net/artifacts/Large%20Commercial%20Networks/Quantum%20Link/The%20Squirrel's%20Nest%20-%20Remembering%20Q-Link%20(071904)(Archive)/www2.ari.net/jpurkey/caribe.html)
+
+[Reno Project](http://www.renoproject.org)
+
+[VZones Network's Guide to Club Caribe](http://vzn.eddcoates.com/clubcaribe/index.html)
+
+[Wikipedia has a page on Habitat](https://en.wikipedia.org/wiki/Habitat_(video_game))
+
+[Eurogamer article on Habitat](http://www.eurogamer.net/articles/2012-08-05-retrospective-habitat)
 
 [Engadget article](https://www.engadget.com/2012/01/10/the-game-archaeologist-moves-into-lucasfilms-habitat-part-1/)
 
 [The Digital Antiquarian article](http://www.filfre.net/2015/07/a-new-force-in-games-part-2-a-habitat-in-cyberspace/)
 
-[Wikipedia has a page on Habitat](https://en.wikipedia.org/wiki/Habitat_(video_game))
-
-[VZones Network's Guide to Club Caribe](http://vzn.eddcoates.com/clubcaribe/index.html)
-
-[Room 321 Club Caribe Page](https://textfiles.meulie.net/artifacts/Large%20Commercial%20Networks/Quantum%20Link/The%20Squirrel's%20Nest%20-%20Remembering%20Q-Link%20(071904)(Archive)/www2.ari.net/jpurkey/caribe.html)
-
-[Reno Project](http://www.renoproject.org)
+[The C64 Games That Weren't Site](http://www.gamesthatwerent.com/gtw64/habitat/)
 
 # What are some of the technical details of the Commodore 64 computer that Habitat was designed for?
 Habitat is truly an amazing technical feat when you consider that it was all stuffed into a Commodore 64, which is a 64K computer running at 1 MHZ!
