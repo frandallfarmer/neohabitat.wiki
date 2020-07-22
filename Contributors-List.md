@@ -17,5 +17,5 @@
 | Taylor Nodell| nodes777 | WebDev |
 | Christian Schindler | Herpes | Area mapper |
 | Michael Fraley | Lucky_Strikez | Raspberry Pi Tester |
-| Pedro Urán | Naibor | minor repairman and maximum playerman of real C64 |
+| Pedro Urán | Naibor | Minor repairman and maximum playerman of real C64 |
 ADD YOURSELF!
