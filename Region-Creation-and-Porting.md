@@ -20,7 +20,7 @@ Break down what objects your region will consist of. For example, every region w
 
 Currently, the fastest way to build a region is to copy pre-existing JSON for an object and copy it into your regions JSON file.
 
-If you would like an empty region to use as a base, we have included an empty region JSON file in the repo aptly named "empty.json" which you can grab [here](https://github.com/frandallfarmer/neohabitat/tree/master/db/Empty/empty.json). If you teleport to this region ingame, it'll look like this:
+If you would like an empty region to use as a base, we have included an empty region JSON file in the repo aptly named "empty.json" which you can grab [here](https://github.com/frandallfarmer/neohabitat/blob/master/db/Empty/context-empty.json). If you teleport to this region ingame, it'll look like this:
 
 ![empty region](http://www.renoproject.org/habitat/emptyRegion.png)
 
