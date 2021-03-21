@@ -4,7 +4,7 @@
 
 Work is also underway to format plain text documents from the original Habitat archives into troff typeset files, so they can be presented as PDF’s in the original Lucasfilm style.
 
-* **UPDATE 9/2/2020**: @ssalevan has created a project that can compile the original c64 client from original source! A fork of that is now part of the Neohabitat project, and can be found at frandallfarmer/habiclient. Note that approved PRs for the NeoHabitat client will be very rare, as the goal of the project is to work with the original software as closely as possible. But we encourage experimentation for other uses, so please fork his original repository at ssalevan/habiclient.
+* **UPDATE 9/2/2020**: @ssalevan has created a project that can compile the original c64 client from original source! A fork of that is now part of the Neohabitat project, and can be found at [Steve's Habiclient GitHub repository](https://github.com/ssalevan/habiclient). Note that approved PRs for the NeoHabitat client will be very rare, as the goal of the project is to work with the original software as closely as possible. But we encourage experimentation for other uses, so please fork his original repository at ssalevan/habiclient.
 
 * **SPECIAL PROJECT UNDERWAY:** The first iteration of the MADE Permanent Public Exhibit Station debuted at GDC 2018. We are working on making it a permanent exhibit at the MADE. Come help us with the [Exhibit Tasks](https://github.com/frandallfarmer/neohabitat/wiki/Exhibit-Tasks) at hand!
 
