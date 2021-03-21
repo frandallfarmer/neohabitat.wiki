@@ -100,16 +100,16 @@ The header byte has the following form:
 
 `01c0xxxx`
 
-<p>where c is the _message continued_ flag bit. A 0 bit means that this is the final packet of a message while a 1
-bit means that more packets follow. The xxxx is a sequence number in the range 0 to 15 (it wraps around
+<p>where `c` is the _message continued_ flag bit. A `0` bit means that this is the final packet of a message while a `1`
+bit means that more packets follow. The `xxxx` is a sequence number in the range 0 to 15 (it wraps around
 at 15).  The resulting codes are printable ASCII:</p>
 
-**@ABCDEFGHIJKLMNO** for ‘‘not continued’’ packets
+`@ABCDEFGHIJKLMNO` for ‘‘not continued’’ packets
 
-**‘abcdefghijklmno** for ‘‘continued’’ packets
+`‘abcdefghijklmno` for ‘‘continued’’ packets
 
 <p>The special header byte for responses to the phantom request (asynchronous notification messages) uses the
-sequence number 26 (decimal) so that the header byte is ‘‘Z’’ or ‘‘z’’.</p>
+sequence number 26 (decimal) so that the header byte is ‘‘`Z`’’ or ‘‘`z`’’.</p>
 
 <p>The sequence number is only four bits.  This means that there may be no more than 16 unrespondent requests pending at any given time.  In actual practice, this limit may be even smaller, say 4 or 8.  Even with the smaller limit, the full space of 16 request numbers should be available to give greater time separation between uses of any one number. Such separation may help in error recovery when things get _really_ messed up.</p>
 
@@ -119,9 +119,9 @@ sequence number 26 (decimal) so that the header byte is ‘‘Z’’ or ‘‘z
 
 **4. Request numbers**
 
-<p>The request number is a single byte.  This means that there can be no more than 256 distinct requests that you can give to a particular object.  That’s a hard limit and the objects themselves will have to be designed with this in mind.  In practice this should not be an important constraint, because the objects themselves will be quite simple (and thus so will their behavior). In fact, we are setting aside the first 128 request numbers for _generic requests_. Generic requests are requests that all objects in the universe are expected to be able to respond to, and they will all have conventional, pre-assigned meanings that are the same across objects.  These requests will include things like ‘‘transmit the image set describing this object’’, ‘‘transmit a complete copy of this object’s current state data’’, ‘‘send me this object’s noid’’, and so on. The second 128 request numbers are reserved for object-specific requests.  These are requests that relate to the particular characteristics of the object, such as ‘‘open this object’’ (directed at an object which is a container), ‘‘turn this object color X’’ (directed at an object which can change color), or ‘‘shoot at player Y’’ (directed at a weapon object).</p>
+<p>The request number is a single byte.  This means that there can be no more than 256 distinct requests that you can give to a particular object.  That’s a hard limit and the objects themselves will have to be designed with this in mind.  In practice this should not be an important constraint, because the objects themselves will be quite simple (and thus so will their behavior). In fact, we are setting aside the first 128 request numbers for _generic requests_. Generic requests are requests that all objects in the universe are expected to be able to respond to, and they will all have conventional, pre-assigned meanings that are the same across objects.  These requests will include things like ‘‘transmit the image set describing this object’’, ‘‘transmit a complete copy of this object’s current state data’’, ‘‘send me this object’s noid’’, and so on. The second 128 request numbers are reserved for object-specific requests.  These are requests that relate to the particular characteristics of the object, such as ‘‘open this object’’ (directed at an object which is a container), ‘‘turn this object color X’’ (directed at an object which can change color), or ‘‘shoot at player `Y`’’ (directed at a weapon object).</p>
 
-<p>There are actually two interpretations of the request numbers for any given object: one for requests and one for responses.  Most of the above discussion concerns requests.  The request numbers in responses also must be dealt with.  In most response messages, a request number R simply means ‘‘response to a request of type R’’. The relevant information, if any, is contained in the request parameters, and the object behavior code associated with the object in the home system should know what to do.  Sometimes, though, a response contains a different request number than the corresponding request.  This means that the object behavior code is being directed in some fashion by the host, and the home system must comply appropriately. Consistent with the rest of the object model, the appropriate action in such a case is a function of the object and the request number.</p>
+<p>There are actually two interpretations of the request numbers for any given object: one for requests and one for responses.  Most of the above discussion concerns requests.  The request numbers in responses also must be dealt with.  In most response messages, a request number `R` simply means ‘‘response to a request of type `R`’’. The relevant information, if any, is contained in the request parameters, and the object behavior code associated with the object in the home system should know what to do.  Sometimes, though, a response contains a different request number than the corresponding request.  This means that the object behavior code is being directed in some fashion by the host, and the home system must comply appropriately. Consistent with the rest of the object model, the appropriate action in such a case is a function of the object and the request number.</p>
 
 5. Request parameters
 
