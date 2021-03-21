@@ -66,23 +66,12 @@ Thus, a message consists of three parts: 1) a _header byte_ for sorting out asyn
 # Message Format
 The format of a message is thus:
 
-{| class="wikitable"
-|-
-!Byte
-!Contents
-|-
-|0
-|header byte
-|-
-|1
-|object identifier
-|-
-|2
-|request number 
-|-
-|3-N
-|parameters
-|}
+| Byte |    Contents       |
+|------|-------------------|
+|  0   |   header byte     |
+|  1   | object identifier |
+|  2   | request number    |
+| 3-N  |   parameters      |
 
 This format does not address lower level protocols which may have to wrap additional information around
 this packet to insure that the bits travel successfully from one place to another. These will undoubtedly tack
