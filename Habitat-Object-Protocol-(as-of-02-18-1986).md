@@ -100,9 +100,9 @@ The header byte has the following form:
 
 `01c0xxxx`
 
-<p>where c is the _message continued_ flag bit. A 0 bit means that this is the final packet of a message while a 1
+where c is the _message continued_ flag bit. A 0 bit means that this is the final packet of a message while a 1
 bit means that more packets follow. The xxxx is a sequence number in the range 0 to 15 (it wraps around
-at 15).  The resulting codes are printable ASCII:</p>
+at 15).  The resulting codes are printable ASCII:
 
 `@ABCDEFGHIJKLMNO` for ‘‘not continued’’ packets
 
