@@ -1,5 +1,7 @@
 This text was originally taken from: [https://github.com/StuBlad/habitatdocs/blob/main/itr/protocols.pdf](https://github.com/StuBlad/habitatdocs/blob/main/itr/protocols.pdf). It was created early on during the development process so may not match the finished Habitat product 1:1, but it's still potentially useful.
 
+MicroCosm was the original name for Habitat.
+
 <div align="center">
 
 **MicroCosm™ Object Protocol**
