@@ -90,11 +90,11 @@ of this document.
 
 A few comments are in order.
 
-**1. Bidirectionality**
+## **1. Bidirectionality**
 
 <p>This protocol serves messages traveling in both directions: requests _and_ responses. The home systems assign _sequence numbers_ (contained in the header byte) to outgoing requests however they like (probably using a ring counter, but I don’t _think_ it really matters). Each home system has its own set of sequence numbers — the numbers one player’s system uses have no effect on any other player’s system.  A response message contains the sequence number of the request that it is a response to.  A special sequence number is reserved for the phantom request, that is, for asynchronous notification messages.</p>
 
-**2. Header bytes**
+## **2. Header bytes**
 
 The header byte has the following form:
 
@@ -113,16 +113,16 @@ sequence number 26 (decimal) so that the header byte is ‘‘Z’’ or ‘‘z
 
 <p>The sequence number is only four bits.  This means that there may be no more than 16 unrespondent requests pending at any given time.  In actual practice, this limit may be even smaller, say 4 or 8.  Even with the smaller limit, the full space of 16 request numbers should be available to give greater time separation between uses of any one number. Such separation may help in error recovery when things get _really_ messed up.</p>
 
-**3. Object identifiers**
+## **3. Object identifiers**
 
 <p>The object identifier is a single byte.  This will be the byte identifier for objects which the host established when the player’s avatar entered the region that it currently occupies.</p>
 
-**4. Request numbers**
+## **4. Request numbers**
 
 <p>The request number is a single byte.  This means that there can be no more than 256 distinct requests that you can give to a particular object.  That’s a hard limit and the objects themselves will have to be designed with this in mind.  In practice this should not be an important constraint, because the objects themselves will be quite simple (and thus so will their behavior). In fact, we are setting aside the first 128 request numbers for _generic requests_. Generic requests are requests that all objects in the universe are expected to be able to respond to, and they will all have conventional, pre-assigned meanings that are the same across objects.  These requests will include things like ‘‘transmit the image set describing this object’’, ‘‘transmit a complete copy of this object’s current state data’’, ‘‘send me this object’s noid’’, and so on. The second 128 request numbers are reserved for object-specific requests.  These are requests that relate to the particular characteristics of the object, such as ‘‘open this object’’ (directed at an object which is a container), ‘‘turn this object color X’’ (directed at an object which can change color), or ‘‘shoot at player Y’’ (directed at a weapon object).</p>
 
 <p>There are actually two interpretations of the request numbers for any given object: one for requests and one for responses.  Most of the above discussion concerns requests.  The request numbers in responses also must be dealt with.  In most response messages, a request number R simply means ‘‘response to a request of type R’’. The relevant information, if any, is contained in the request parameters, and the object behavior code associated with the object in the home system should know what to do.  Sometimes, though, a response contains a different request number than the corresponding request.  This means that the object behavior code is being directed in some fashion by the host, and the home system must comply appropriately. Consistent with the rest of the object model, the appropriate action in such a case is a function of the object and the request number.</p>
 
-**5. Request parameters**
+## **5. Request parameters**
 
 <p>These parameters are provided because some requests require arguments. For example, moving an object is accomplished by a ‘‘move’’ request, but you must specify the location to move to in the request parameters. Whether the request parameters are interpreted as single byte values, character strings, noids, multiple precision numbers, or anything else, and what these values in turn ''mean'', depends entirely on the object to which the request is directed and what the request is.  There may be any number of bytes of request parameter information, up to the limits imposed by the link-level communications protocol (i.e., maximum packet length minus the number of overhead bytes in a message).</p>
