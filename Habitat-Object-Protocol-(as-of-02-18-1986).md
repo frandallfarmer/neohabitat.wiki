@@ -1,3 +1,5 @@
+This text was originally taken from: [https://github.com/StuBlad/habitatdocs/blob/main/itr/protocols.pdf](https://github.com/StuBlad/habitatdocs/blob/main/itr/protocols.pdf). It was created early on during the development process so may not match the finished Habitat product 1:1, but it's still potentially useful.
+
 **MicroCosm™ Object Protocol**
 
 **how MicroCosm simulates the world using objects**
