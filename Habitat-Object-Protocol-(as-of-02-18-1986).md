@@ -1,16 +1,22 @@
 This text was originally taken from: [https://github.com/StuBlad/habitatdocs/blob/main/itr/protocols.pdf](https://github.com/StuBlad/habitatdocs/blob/main/itr/protocols.pdf). It was created early on during the development process so may not match the finished Habitat product 1:1, but it's still potentially useful.
 
+<div align="center">
+
 **MicroCosm™ Object Protocol**
 
-**how MicroCosm simulates the world using objects**
-**and messages betwixt players and host**
-**by**
-**Chip Morningstar**
+_how MicroCosm simulates the world using objects_
 
-_The Protocols of The Elders of MicroCosm_
+_and messages betwixt players and host_
+
+_by_
+
+_Chip Morningstar_
+
+**_The Protocols of The Elders of MicroCosm_**
 
 Lucasfilm Ltd. Games Division
-February 18, 1986
+
+February 18, 1986</div>
 
 # Introduction
 This document presents the object model used to simulate reality in the **MicroCosm** system together
