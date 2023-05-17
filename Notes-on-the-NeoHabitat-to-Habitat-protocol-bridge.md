@@ -10,3 +10,18 @@ This was written by Randy Farmer on the NeoHabitat Slack during the time we were
 > When using the Telko.js script on the default port, it will connect to the bridge, acting as a legit client and having the bridge keep the game session open across region transitions.
 
 > When using Telko.js on port 2018 (the push server) the bridge-keeps-session-alive semantics don't apply. If a bot/script tries to change regions, the bot/script will be shutdown as soon as Elko approves the region change and hangs up the connection.
+
+Telko allows you to test against the NeoHabitat server without having to log a user in. To connect to port 2018 and test using Telko, enter the `test` directory in the NeoHabitat folder and use the following command which logs the Randy avatar in:
+
+`node Telko.js -p 2018 -f randy`
+
+This command will log the Randy user in and make them walk.
+
+`node Telko.js -f randy,walk`
+
+This command will log the Randy user in, perform a region change and walk.
+
+`node Telko.js -f randy,region,walk`
+
+
+
