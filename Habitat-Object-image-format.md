@@ -106,6 +106,10 @@ afro0_start_end:
 // Here is the data for the first cel
 
 
+| Cel Width | Height | Horizontal Run Index | Vert Run Index | Cel X Offset | Cel Y Offset |
+|-----------|--------|----------------------|----------------|--------------|--------------|
+|    0x04   |  0x1e  |        0x00          |      0x08      |     0x00     |     0x00     |
+
 afro0_data_a:
 
 
