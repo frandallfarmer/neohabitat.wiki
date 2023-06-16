@@ -59,28 +59,23 @@ A few more points.  The cels are drawn from the bottom up.   The first byte in t
 # Object Header
 The object image data is not well documented within the file.  Inside the ‘Heads’ folder I found a file named Object_data.  It appears to contain just the header info from most of the head files along with some info on what the header bytes contain.   Here’s a bit of that file…
 
-Object		x_fix	y_fix	how	 disk	  width	  walkto location
-				held	/expres	  
-		container?		/nobend
-		gr_states	rght/frnt/down/back
+| Object | x_fix | y_fix | how held |    disk   | width |    walkto location   | container? |    gr_states    | /expres/nobend/rght/frnt/down/back |
+|--------|-------|-------|----------|-----------|-------|----------------------|------------|-----------------|------------------------------------|
+| afro0	 |	0|     63|   swing  |	11000000|   3   | 244+right,28+left,255|   no_cont  | 0,0,1,1,0,0,2,2 |	10000000 01000000 01100000         |
 
+`X_fix` and `y_fix` may be the position of the start of the cel in relation to the base of the object.  Honestly, I’m not really sure.
 
-afro0		0	63	swing	11000000   3   244+right,28+left,255		no_cont   0,0,1,1,0,0,2,2		10000000 01000000 01100000
+`How Held` indicates how the object is held when the Avatar is walking.   Do your arms swing when carrying it, or do you need to hold your arms straight out, like when carrying a box.
 
-X_fix and y_fix may be the position of the start of the cel in relation to the base of the object.  Honestly, I’m not really sure.
+Not sure about `disk` or `width`.
 
-How Held indicates how the object is held when the Avatar is walking.   Do your arms swing when carrying it, or do you need to hold your arms straight out, like when carrying a box.
+`Walkto Location` I believe indicates where the Avatar will walk to in relation to the object when it is on the ground.  This depends on the direction the Avatar is facing.
 
-Not sure about disk or width.
+The `container` flag is 0 if this is object is `no_cont` or not a container, and presumably non-zero if it is.
 
-Walkto Location I believe indicates where the Avatar will walk to in relation to the object when it is on the ground.  This depends on the direction the Avatar is facing.
+`Gr_states` I think should be right/left/down/back.  This must control what animation is done based on the orientation of the object.
 
-The container flag is 0 if this is object is no_cont or not a container, and presumably non-zero if it is.
-
-Gr_states I think should be right/left/down/back.  This must control what animation is done based on the orientation of the object.
-
-
-I have tried to map that info over the afro0 file.  Not perfect, but it is a close match
+I have tried to map that info over the afro0 file.  Not perfect, but it is a close match.
 
 
 
