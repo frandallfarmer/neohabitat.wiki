@@ -1,4 +1,4 @@
-# Habitat Object image format
+## Habitat Object image format
 
 These notes were written by Aric Wilmunder, original creator of Habitats animation engine. They were written on 06/16/2023 based on looking at the following image from Habitat:
 
@@ -38,7 +38,7 @@ Same info in Hex where each Hex value represents two colors and Binary:
 
 So a Byte containing Hex `0x75` would be Blue Pink for the upper `0x70` hex value, and  Blue Blue for the lower `0x05` hex value.
 
-# The Cel compression format
+## The Cel compression format
 
 The cel compression format is very simplistic.
 
@@ -56,7 +56,7 @@ A `0x00` (run) followed by 14 (the run length) followed by the pattern 149 (`0x9
 
 A few more points.  The cels are drawn from the bottom up.   The first byte in the cel data header is the width (a 0x04 indicates 4 bytes wide) and the next value indicates the height (a `0x1e` indicates the cel is 30 pixels high)  When you hit the height of the cel, move over four pixels and start back at the bottom of the cel.
 
-# Object Header
+## Object Header
 The object image data is not well documented within the file.  Inside the ‘Heads’ folder I found a file named Object_data.  It appears to contain just the header info from most of the head files along with some info on what the header bytes contain.   Here’s a bit of that file…
 
 | Object | x_fix | y_fix | how held |    disk   | width |    walkto location   | container? |    gr_states    | /expres/nobend/rght/frnt/down/back |
