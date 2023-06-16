@@ -103,33 +103,30 @@ afro0_start_end:
 	byte	0,0,1,1,0,0,2,2 // Graphical states?  Animation data?  right, left, down, back?
 ```
 
-// Here is the data for the first cel
+Here is the data for the first cel
 
+afro0_data_a:
 
+`byte`
 | Cel Width | Height | Horizontal Run Index | Vert Run Index | Cel X Offset | Cel Y Offset |
 |-----------|--------|----------------------|----------------|--------------|--------------|
 |    0x04   |  0x1e  |        0x00          |      0x08      |     0x00     |     0x00     |
 
-afro0_data_a:
+The first two bytes of the header indicate that this cel is 4 strips wide, and 0x1e or 30 pixels tall.   
 
+` byte	run,0x80+4 // a run (0x00) followed by High bit=indicates transparent + length of four bytes`
 
-	byte	0x04, 0x1e, 0x00, 0x08, 0x00, 0x00	//Header (cel width, height, horizontal run index, vert run index, cel x offset, cel y offset
-
-// The first two bytes of the header indicate that this cel is 4 strips wide, and 0x1e or 30 pixels tall.   
-
-
-	byte	run,0x80+4		// a run (0x00) followed by High bit=indicates transparent + length of four bytes
-
-// This is the start of literal or raw data
-	byte	2			// 0x02 transparent transparent transparent black
-	byte	10			// 0x0a transparent transparent black black
+This is the start of literal or raw data:
+```
+	byte	2 // 0x02 transparent transparent transparent black
+	byte	10 // 0x0a transparent transparent black black
 	byte	9
 	byte	9
 	byte	41
 	byte	165
 
 
-	byte	run,14,149		// a run (0x00) followed by a run length of 14 of the pattern 149 (0x95) or Black Blue Blue Blue
+	byte	run,14,149 // a run (0x00) followed by a run length of 14 of the pattern 149 (0x95) or Black Blue Blue Blue
 
 	byte	165
 	byte	41
@@ -186,6 +183,7 @@ afro0_data_a:
 	byte	160
 	byte	128
 	byte	run,0x80+1
+```
 
 # So, what does this data look like decompressed?
 I had to flip the image because I forgot that Cels start at the bottom.  Also C64 pixels are not square, so adding the empty columns helps correct the aspect ratio.  Eyes and mouths are added at a second pass to give the character expressions.
