@@ -36,27 +36,25 @@ Same info in Hex where each Hex value represents two colors and Binary:
  | 0xE | 0b 11 10 | Pink Black |
  | 0xF | 0b 11 11 | Pink Pink |
 
-So a Byte containing Hex 0x75 would be Blue Pink for the upper 0x70 hex value, and  Blue Blue for the lower 0x05 hex value.
+So a Byte containing Hex `0x75` would be Blue Pink for the upper `0x70` hex value, and  Blue Blue for the lower `0x05` hex value.
 
 # The Cel compression format
 
 The cel compression format is very simplistic.
 
-A non-zero value indicates raw data, so just convert the hex values into the pattern using the table above.  A 0xA7 would represent a pattern of Black Black Blue Pink.
+A non-zero value indicates raw data, so just convert the hex values into the pattern using the table above.  A `0xA7` would represent a pattern of Black Black Blue Pink.
 
-A zero value (0x00) indicates a run will follow.  A run is a repeated pattern.
+A zero value (`0x00`) indicates a run will follow.  A run is a repeated pattern.
 
-If the byte following the run indicator has the high bit set (0x80)  this is a transparent run, and the low 7 bits are the number of repeats of transparency.
+If the byte following the run indicator has the high bit set (`0x80`)  this is a transparent run, and the low 7 bits are the number of repeats of transparency.
 
-A 0x00 (run) followed by 0x80 + 4  indicates four rows of transparency four pixels wide.
+A `0x00` (run) followed by `0x80` + 4  indicates four rows of transparency four pixels wide.
 
 If the high bit is NOT set, the next byte represents the length of the run, and the third byte indicates the pattern of the run.
 
-A 0x00 (run) followed by 14 (the run length) followed by the pattern 149 (0x95) means the pattern of Black Blue Blue Blue repeated 14 times.
+A `0x00` (run) followed by 14 (the run length) followed by the pattern 149 (`0x95`) means the pattern of Black Blue Blue Blue repeated 14 times.
 
-A few more points.  The cels are drawn from the bottom up.   The first byte in the cel data header is the width (a 0x04 indicates 4 bytes wide) and the next value indicates the height (a 0x1e indicates the cel is 30 pixels high)  When you hit the height of the cel, move over four pixels and start back at the bottom of the cel.
-
-
+A few more points.  The cels are drawn from the bottom up.   The first byte in the cel data header is the width (a 0x04 indicates 4 bytes wide) and the next value indicates the height (a `0x1e` indicates the cel is 30 pixels high)  When you hit the height of the cel, move over four pixels and start back at the bottom of the cel.
 
 # Object Header
 The object image data is not well documented within the file.  Inside the ‘Heads’ folder I found a file named Object_data.  It appears to contain just the header info from most of the head files along with some info on what the header bytes contain.   Here’s a bit of that file…
