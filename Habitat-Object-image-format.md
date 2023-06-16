@@ -185,5 +185,7 @@ This is the start of literal or raw data:
 	byte	run,0x80+1
 ```
 
-# So, what does this data look like decompressed?
+## So, what does this data look like decompressed?
 I had to flip the image because I forgot that Cels start at the bottom.  Also C64 pixels are not square, so adding the empty columns helps correct the aspect ratio.  Eyes and mouths are added at a second pass to give the character expressions.
+
+![A piece of graph paper with a head from Lucasfilm's Habitat mapped out onto it](https://renoproject.org/habitat_cel.jpg)
