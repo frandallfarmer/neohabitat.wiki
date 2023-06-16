@@ -17,7 +17,7 @@ Let’s start with the cel data itself.  This cels can contain one of four color
 
 Same info in Hex where each Hex value represents two colors and Binary:
 
- | Hex |    Hex   |         Color             |
+ | Hex |   Binary |         Color             |
  |-----|----------|---------------------------|
  | 0x0 | 0b 00 00 | Transparent, Transparent |
  | 0x1 | 0b 00 01 | Transparent, Blue |
