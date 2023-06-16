@@ -77,36 +77,31 @@ The `container` flag is 0 if this is object is `no_cont` or not a container, and
 
 I have tried to map that info over the afro0 file.  Not perfect, but it is a close match.
 
-
-
-
-
+```
 ;---------------------------------------
 ;
 ;	animation cel data
 ;
 
 afro0_data::
-	byte	swing	+ 2					// How object is held (arms swinging or straight out?)
-	byte	0b11000000					// Unknown
-	byte	afro0_start_end - afro0_data			// offset to end of header
-	byte	no_cont						// Not a container (0)   I’m presuming objects that are containers are set true
+	byte	swing	+ 2 // How object is held (arms swinging or straight out?)
+	byte	0b11000000 // Unknown
+	byte	afro0_start_end - afro0_data // offset to end of header
+	byte	no_cont // Not a container (0)   I’m presuming objects that are containers are set true
 
-	byte	244+right,28+left,255				// Walk to location and face (where to stand when picking up right=1, left=0)
+	byte	244+right,28+left,255 // Walk to location and face (where to stand when picking up right=1, left=0)
 
-	byte	0b10000000					// Unknown at this time
+	byte	0b10000000 // Unknown at this time
 	byte	0b01000000
 	byte	0b01100000
 
-	word	afro0_data_a - afro0_data			// Offsets to the start of each cel
+	word	afro0_data_a - afro0_data // Offsets to the start of each cel
 	word	afro0_data_b - afro0_data
 	word	afro0_data_c - afro0_data
 
 afro0_start_end:
-	byte	0,0,1,1,0,0,2,2					// Graphical states?  Animation data?  right, left, down, back?
-
-
-
+	byte	0,0,1,1,0,0,2,2 // Graphical states?  Animation data?  right, left, down, back?
+```
 
 // Here is the data for the first cel
 
@@ -187,7 +182,6 @@ afro0_data_a:
 	byte	160
 	byte	128
 	byte	run,0x80+1
-
 
 # So, what does this data look like decompressed?
 I had to flip the image because I forgot that Cels start at the bottom.  Also C64 pixels are not square, so adding the empty columns helps correct the aspect ratio.  Eyes and mouths are added at a second pass to give the character expressions.
