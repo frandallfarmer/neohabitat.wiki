@@ -1,6 +1,6 @@
 We are looking for people who would like to become a part of the NeoHabitat community team from March 19th onwards.
 
-![habiWelcome](http://www.renoproject.org/habitat/habiWelcome.png)
+![habiWelcome](https://github.com/frandallfarmer/neohabitat/assets/25211663/133d0fa8-a8d2-4b23-a832-c8064a7f08ad)
 
 ## Current Team members
 **Stu**
