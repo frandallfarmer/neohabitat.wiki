@@ -26,26 +26,26 @@ In order to ensure a region is setup properly, the following checks also need to
 
 * **Connections**
 
-![connections](http://www.renoproject.org/habitat/connections.gif)
+![connections](https://github.com/frandallfarmer/neohabitat/assets/25211663/5885bf00-7c19-4497-8611-d001a0124b4e)
 
 
 Is the region linked up to the correct places? Does it make sense logically? Are you using an appropriate orientation for it? Does it match the original connections as listed in the Riddle file for that region if applicable?
 
 * **Region Help**
 
-![regionhelp](http://www.renoproject.org/habitat/regionhelp.png)
+![regionhelp](https://github.com/frandallfarmer/neohabitat/assets/25211663/dcb4bab3-4c00-46a4-be6b-7b15a03ff080)
 
 When you press F7 on the ground, you get a message telling you the name of the region, the direction to the nearest town and the direction to the nearest teleporter. We need to make sure everything is named appropriately and has the correct port_dir and town_dir.
 
 * **Doors**
 
-![connections](http://www.renoproject.org/habitat/doors.gif)
+![connections](https://github.com/frandallfarmer/neohabitat/assets/25211663/f4ae317f-aa0a-48b3-90da-79764df3882e)
 
 Is the door in the region open or locked? If it's locked, is it meant to be? Check where the door is meant to be connected to and make sure that it works.
 
 * **Vending Machines**
 
-![connections](http://www.renoproject.org/habitat/vendos.gif)
+![connections](https://github.com/frandallfarmer/neohabitat/assets/25211663/c7550408-51d9-4b8a-ac19-88929ceaf0ed)
 
 Check that you can use a vending machine and cycle all the way through it twice. Often, if a vendo is setup incorrectly you will either get a "This machine is out of order." message immediately, or after cycling through its contents one time. If the pricing of items seems odd to you as well, please make a note of it (for example, a vendroid containing two items of the same class but wildly different prices might seem out of place).
 
