@@ -22,7 +22,8 @@ Currently, the fastest way to build a region is to copy pre-existing JSON for an
 
 If you would like an empty region to use as a base, we have included an empty region JSON file in the repo aptly named "empty.json" which you can grab [here](https://github.com/frandallfarmer/neohabitat/blob/master/db/Empty/context-empty.json). If you teleport to this region ingame, it'll look like this:
 
-![empty region](http://www.renoproject.org/habitat/emptyRegion.png)
+![empty region](https://github.com/frandallfarmer/neohabitat/assets/25211663/b699a73b-e5a5-460a-acda-f229e6fd6d83)
+
 
 Say we would like to add a choke machine to this region, search the [db](https://github.com/frandallfarmer/neohabitat/tree/master/db) folder using the class name of the object to find it. Here is an example of a Choke Machine object:
 
@@ -56,7 +57,8 @@ This list follows the same order as the object, so although a couple of names ar
 
 If you copy this example into your empty.json region file and recompile it, you should see it inworld like so:
 
-![empty region 2](http://www.renoproject.org/habitat/emptyRegion2.png)
+![empty region 2](https://github.com/frandallfarmer/neohabitat/assets/25211663/788a9954-6a30-42cd-a6f4-0c0b25f3602d)
+
 
 That is pretty much all creating NeoHabitat regions consists of. Find an existing object in the other JSON files, copy it into your file and modify the properties as necessary in order to place/color it.
 
