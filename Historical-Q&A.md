@@ -5,7 +5,7 @@ Here are a selection of questions and answers from the Neohabitat slack, answere
 
 **Randy**: This is a retouched screen shot, distributed as part of a press kit about Lucasfilm's Habitat. Chip might be able to provide details of exactly how it was created, but I do know we captured pixel-perfect images using our FastLink technology - there were screen dumps that were not distorted. I don't ever use this image. Though it is finer resolution, at least it is color-true. There are shots of shark-headed people in purple jumpsuits that we much more synthetic (and colorful).
 
-![Habitat](http://www.renoproject.org/habitat/habitatdemo.jpg)
+![Habitat](https://github.com/frandallfarmer/neohabitat/assets/25211663/664cca87-37fa-4193-b982-1f35cb5546d2)
 
 **Chip**: The very sharp picture above was done to produce an illustration for the print version of The Lessons of Lucasfilm's Habitat. It started out as a photograph shot off of a CRT of the live game, but going from CRT->photo->prepress resulted in a really crappy image. So I manually cleaned it up in Studio 8. I tried to preserve the pixel boundaries accurately, but since it was a manual edit this was less than perfect.
 
@@ -33,7 +33,8 @@ It was Janet Hunter, the lead developer on the Q-Link side, who on a whim named 
 
 ## What region is this? It's from the archives and listed as "Hyway1".
 
-![Habitat](http://www.renoproject.org/habitat/Hyway1.png)
+![Hyway1](https://github.com/frandallfarmer/neohabitat/assets/25211663/8b16fc9e-e80f-401e-beac-464fb7269f75)
+
 
 **Randy**: That was a prototype region for the Long Road, which wrapped around the world at the N-S equator. It was meant to be mostly procedural, with periodic exits for other towns, area's of interest, etc.
 
@@ -47,6 +48,6 @@ Habitat took years longer than planned.
 
 BTW, the Kerner office park was not marked as ILM or Lucasfilm with any signage. It was something like "The Kerner Company"
 
-![Habitat](http://www.renoproject.org/habitat/Kerner.png)
+![Habitat](https://github.com/frandallfarmer/neohabitat/assets/25211663/c45f3e5e-aa4d-4475-84aa-2ed59e5613c1)
 
 There were several building clusters. I recall one at a different address, and Z-building was stand-alone a block or so away from that. Kinda like the early days of Facebook strewn around Palo Alto, except higher ceilings, stealth naming, and of course being in Marin County.
