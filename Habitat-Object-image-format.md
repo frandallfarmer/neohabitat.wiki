@@ -188,9 +188,8 @@ This is the start of literal or raw data:
 ## So, what does this data look like decompressed?
 I had to flip the image because I forgot that Cels start at the bottom.  Also C64 pixels are not square, so adding the empty columns helps correct the aspect ratio.  Eyes and mouths are added at a second pass to give the character expressions.
 
-![A piece of graph paper with a head from Lucasfilm's Habitat mapped out onto it](https://renoproject.org/habitat_cel.jpg)
-
+![A piece of graph paper with a head from Lucasfilm's Habitat mapped out onto it](https://github.com/frandallfarmer/neohabitat/assets/25211663/ffef824e-e56c-4b71-b379-68729b5c5edc)
 
 This is how the head actually looks when rendered ingame with the facial features.
 
-![An image of the Afro head in Lucasfilm's Habitat](https://renoproject.org/afrohab.png)
+![An image of the Afro head in Lucasfilm's Habitat](https://github.com/frandallfarmer/neohabitat/assets/25211663/081f2bfd-8daf-4fce-b00d-b80b1207df2f)
