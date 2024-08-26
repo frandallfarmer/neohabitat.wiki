@@ -1,5 +1,7 @@
 # Neoclassical Habitat Server Project Wiki
 
+* **UPDATE August 2024**: The C64 Client font has been converted for use in browsers so the in-world documents can be displayed. This also allows all of the text to be fully web indexed/searchable! Stu is leading the effort at converting all the original documents and you can see the current set here: https://frandallfarmer.github.io/neohabitat-doc/docs/historical/HabitatDocuments.html
+
 * **UPDATE 12/28/20**: A large chunk of the original Habitat development documentation has been converted into PDF and made available here: https://github.com/StuBlad/habitatdocs
 
 * **UPDATE 9/2/2020**: @ssalevan has created a project that can compile the original c64 client from original source! A fork of that is now part of the Neohabitat project, and can be found at the [Habiclient GitHub repository](https://github.com/frandallfarmer/habiclient). Note that approved PRs for the NeoHabitat client will be very rare, as the goal of the project is to work with the original software as closely as possible. But we encourage experimentation for other uses, so please fork his [original repository](https://github.com/ssalevan/habiclient).
