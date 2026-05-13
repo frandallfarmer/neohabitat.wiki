@@ -1,5 +1,7 @@
 Here you will find a guide on how to create new regions and how to perform the translation of original Habitat regions from their source files.
 
+**2026 update** - We _**highly**_ recommend using the "[Inspector](https://frandallfarmer.github.io/neohabitat-doc/inspector/edit.html?)" tool to create new regions in your browser. You can very easily create NeoHabitat compatible regions using this visual editor. It also has built in safeguards, to help reduce the likelihood of errors once your region is live inworld. The rest of this wiki page is still worth reading so you understand the process, but the Inspector tool makes life a lot easier.
+
 # Region Creation
 Creating a new region from scratch is pretty simple, all you need is a little imagination and a text editor of your choice!
 
@@ -136,3 +138,14 @@ Once these have been installed, change to the regionator directory if you aren't
 Replacing "yourRegionName.rdl" with the name of the source file which should be in the same directory as regionator.
 
 You now have a converted Riddle file in JSON format. You should always manually check the output however as regionator is currently incomplete and may parse certain fields incorrectly.
+
+# Historical region design
+As of 2026, the original region editing tools for Habitat have been restored and are usable. They aren't 100% fully functional and require further testing, but they do load and you can import .gri (griddle) and .raw files into it.
+
+<img width="372" height="351" alt="reno1" src="https://github.com/user-attachments/assets/c31611eb-bdea-4da6-8035-1bcf5cda6c1c" />
+
+These are really only good for people wanting to experience how it would've been during development, as it's very cumbersome to use in this day and age. Previously, Habitat developers would run the "Fred" tool on a Sun workstation that was connected to a C64 via specialised hardware and software called Fastlink. Fred worked in conjunction with Reno, which was a modified version of the Habitat client. Using this combination, you could create objects, move them around, change how they looked and once happy, export your region back to a file that was usable by the Habitat server.
+
+<img width="313" height="209" alt="reno2" src="https://github.com/user-attachments/assets/7ab0001e-1bfd-4044-85d2-a265c9a2ab8b" />
+
+The "fredvice" tool is available at [https://github.com/StuBlad/fredvice](https://github.com/StuBlad/fredvice)
